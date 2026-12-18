@@ -250,6 +250,41 @@ final class Flora {
         return null;
     }
 
+    static final BlockState BLACKBERRY = b(Blocks.SWEET_BERRY_BUSH).with(net.minecraft.block.SweetBerryBushBlock.AGE, 2),
+            FIELD_STONE = b(Blocks.MOSSY_COBBLESTONE);
+
+    /**
+     * Cover for open ground outside the woods. The High Country's hayfields and cattle pasture are thick fescue and
+     * orchardgrass, uneven where one strip went uncut, with ox-eye daisies, buttercups and bluets through it, blackberry
+     * along the old fencerows and a grey field stone where the plough never reached. Meadows and parks are the same but
+     * lighter. Town lawns, ball fields, golf courses and churchyards are mown. Returns null for bare grass.
+     */
+    static BlockState open(String area, int x, int z, int h) {
+        int r = h % 1000;
+        switch (area) {
+            case "farm", "grass" -> {
+                boolean hay = area.equals("farm");
+                if (hay && r < 2) return FIELD_STONE;
+                if (noise(x, z, 9, 0xB1AC) > (hay ? 0.84 : 0.88)) return (h >>> 5) % 3 == 0 ? null : BLACKBERRY;
+                double uncut = noise(x, z, 11, 0xFE5C);     // 0..1: patches of long grass between mown or grazed ground
+                int cover = (int) ((hay ? 55 : 40) + uncut * 40);
+                if ((h >>> 3) % 100 >= cover) return null;
+                int k = (h >>> 10) % 100;
+                int tall = 4 + (int) (uncut * uncut * 60);
+                if (k < tall) return TALL_GRASS;
+                if (k < tall + 4) return ASTER;
+                if (k < tall + 10) return RAGWORT;
+                if (k < tall + (hay ? 12 : 15)) return BLUET;
+                return SHORT;
+            }
+            case "developed", "pitch", "golf", "cemetery" -> {
+                if (r < 15) return (h >>> 12) % 4 == 0 ? RAGWORT : SHORT;
+                return null;
+            }
+            default -> { return r < 80 ? SHORT : null; }
+        }
+    }
+
     static boolean tall(BlockState s) { return s.getBlock() instanceof TallPlantBlock; }
 
     static BlockState upper(BlockState s) { return s.with(TallPlantBlock.HALF, DoubleBlockHalf.UPPER); }

@@ -198,7 +198,7 @@ public final class Palette {
             case "plaza" -> Blocks.SMOOTH_STONE.getDefaultState();
             case "bridge" -> Blocks.GRAY_CONCRETE.getDefaultState();
             case "flowerbed" -> Blocks.ROOTED_DIRT.getDefaultState();
-            case "farm" -> ((x * 7 + z * 3) & 15) == 0 ? Blocks.COARSE_DIRT.getDefaultState() : Blocks.GRASS_BLOCK.getDefaultState();
+            case "farm" -> Flora.noise(x, z, 5, 0xC0A5) > 0.9 ? Blocks.COARSE_DIRT.getDefaultState() : Blocks.GRASS_BLOCK.getDefaultState();   // trodden ground at gates and troughs
             case "treefarm" -> Math.floorMod(z, 3) == 0 ? Blocks.COARSE_DIRT.getDefaultState() : Blocks.GRASS_BLOCK.getDefaultState();
             default -> Blocks.GRASS_BLOCK.getDefaultState();
         };

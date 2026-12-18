@@ -450,7 +450,14 @@ public final class CorinthioWorld {
                 int h = hash(x * 92837111 ^ z * 689287499);
                 boolean woods = at[i] == null || at[i].equals("wood") || at[i].equals("scrub");
                 if (!woods) {
-                    if (h % 100 < 8) buf.set(lx, gy + 1, lz, SHORT_GRASS);
+                    if (top != GRASS) continue;
+                    BlockState p = Flora.open(at[i], x, z, h);
+                    if (p == null) continue;
+                    if (Flora.tall(p)) {
+                        if (!buf.empty(lx, gy + 2, lz)) continue;
+                        buf.set(lx, gy + 2, lz, Flora.upper(p));
+                    }
+                    buf.set(lx, gy + 1, lz, p);
                     continue;
                 }
                 Flora.C c = comm[(lz >> 2) * 4 + (lx >> 2)];
