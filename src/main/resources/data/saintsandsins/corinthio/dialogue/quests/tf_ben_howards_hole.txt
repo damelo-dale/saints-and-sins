@@ -1,0 +1,14 @@
+# Ben Howard's Hole  (quest id: tf_ben_howards_hole, given by: tf_reeve_councill)
+
+[offer]
+Ben Howard was a Tory. When the realm came for the old loyalists, he hid in a cave under the Knob and his daughter carried food up to him every night until the trouble passed. The Knob is named for him, and so is the cave.
+
+Riddle's letter said "until the Hole is ready." Something is being made ready in Howard's Hole, and men who use a Tory seal are doing it. I need you to find the mouth of the cave and tell me what you see there. Go armed, and don't go in alone.
+
+[progress]
+The cave is on the Knob's north flank, in the chestnut oaks.
+
+[complete]
+Fresh-cut timbers and a cold fire at the entrance. They're digging. A body would have to go deep to learn why, and not alone.
+
+The Hole will keep. The question is what they're digging toward.

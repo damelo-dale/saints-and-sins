@@ -1,0 +1,5 @@
+# Elder Ambrosius, The Wheel  (npc id: elder_ambrosius)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+The spirits told me you would come, $N. They also told me it would rain on Tuesday, so do not let it go to your head. Still, the Wheel turns, and it is turning towards you.

@@ -1,0 +1,10 @@
+# Bounty: Road Thieves  (quest id: tf_bounty_footpads, given by: tf_constable_greene)
+
+[offer]
+Riddle's dead, but there's always another footpad on the roads round Three Forks. The bounty stands. Six more, and the crown pays.
+
+[progress]
+Any road will do. The thieves aren't particular, and neither am I.
+
+[complete]
+Six fewer thieves on the King's roads. Not that the King will notice. Here.

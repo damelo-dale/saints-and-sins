@@ -1,0 +1,44 @@
+[
+  { "id": "squires_arming_sword", "name": "Squire's Arming Sword", "base": "minecraft:iron_sword", "quality": "common",
+    "ilvl": 2, "slot": "one_hand", "weapon": "sword", "dmg": [2, 4], "speed": 2.2, "sell": 9, "drop": false },
+  { "id": "squires_heater_shield", "name": "Squire's Heater Shield", "base": "minecraft:shield", "quality": "common",
+    "ilvl": 2, "slot": "shield", "weapon": "shield", "armor_type": "", "armor": 2, "sell": 7, "drop": false },
+  { "id": "dented_breastplate", "name": "Dented Breastplate", "base": "minecraft:iron_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "mail", "armor": 4, "sell": 8, "drop": false,
+    "flavor": "Someone else's dent." },
+  { "id": "pilgrims_boots", "name": "Pilgrim's Boots", "base": "minecraft:chainmail_boots", "quality": "common",
+    "ilvl": 2, "slot": "feet", "armor_type": "mail", "armor": 2, "sell": 5, "drop": false },
+
+  { "id": "rusty_shiv", "name": "Rusty Shiv", "base": "minecraft:stone_sword", "quality": "common",
+    "ilvl": 2, "slot": "one_hand", "weapon": "dagger", "dmg": [1.5, 3], "speed": 1.6, "sell": 8, "drop": false,
+    "flavor": "Tetanus is a weapon too." },
+  { "id": "patched_jerkin", "name": "Patched Jerkin", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "leather", "armor": 2, "sell": 6, "drop": false },
+  { "id": "soft_soled_boots", "name": "Soft-Soled Boots", "base": "minecraft:leather_boots", "quality": "common",
+    "ilvl": 2, "slot": "feet", "armor_type": "leather", "armor": 1, "sell": 4, "drop": false },
+
+  { "id": "crooked_hazel_staff", "name": "Crooked Hazel Staff", "base": "minecraft:stick", "quality": "common",
+    "ilvl": 2, "slot": "two_hand", "weapon": "staff", "dmg": [3, 5], "speed": 2.9, "stats": { "intellect": 1 }, "sell": 9, "drop": false },
+  { "id": "hedge_robe", "name": "Hedge Robe", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "cloth", "armor": 1, "sell": 6, "drop": false,
+    "flavor": "Smells of woodsmoke and something you'd rather not name." },
+  { "id": "rag_slippers", "name": "Rag Slippers", "base": "minecraft:leather_boots", "quality": "common",
+    "ilvl": 2, "slot": "feet", "armor_type": "cloth", "armor": 1, "sell": 3, "drop": false },
+
+  { "id": "speakers_short_staff", "name": "Speaker's Short Staff", "base": "minecraft:blaze_rod", "quality": "common",
+    "ilvl": 2, "slot": "two_hand", "weapon": "staff", "dmg": [3, 5], "speed": 2.9, "stats": { "intellect": 1 }, "sell": 9, "drop": false },
+  { "id": "speakers_robe", "name": "Speaker's Robe", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "cloth", "armor": 1, "sell": 6, "drop": false },
+
+  { "id": "oak_cudgel", "name": "Oak Cudgel", "base": "minecraft:wooden_shovel", "quality": "common",
+    "ilvl": 2, "slot": "one_hand", "weapon": "mace", "dmg": [2, 4], "speed": 2.4, "sell": 8, "drop": false },
+  { "id": "bundle_of_dried_herbs", "name": "Bundle of Dried Herbs", "base": "minecraft:dried_kelp", "quality": "common",
+    "ilvl": 2, "slot": "off_hand", "weapon": "held", "stats": { "spirit": 1 }, "sell": 5, "drop": false },
+  { "id": "barkweave_vest", "name": "Barkweave Vest", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "leather", "armor": 2, "sell": 6, "drop": false },
+
+  { "id": "pilgrims_token", "name": "Pilgrim's Token", "base": "minecraft:heart_of_the_sea", "quality": "common",
+    "ilvl": 1, "bind": "pickup", "sell": 0, "drop": false, "use": { "type": "hearth", "cast": 10, "cooldown": 900, "consume": false },
+    "use_text": "Returns you to your home inn. Speak with no one while you hold it to your heart. (15 min cooldown)",
+    "flavor": "A lead badge stamped with the Cross. Every pilgrim carries one home." }
+]

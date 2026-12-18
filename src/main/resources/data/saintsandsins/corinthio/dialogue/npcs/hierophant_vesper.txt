@@ -1,0 +1,5 @@
+# Hierophant Vesper, Mishi  (npc id: hierophant_vesper)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+Seven doors, $N, and behind each one a god who already knows your name. You need not choose today. But you will choose.

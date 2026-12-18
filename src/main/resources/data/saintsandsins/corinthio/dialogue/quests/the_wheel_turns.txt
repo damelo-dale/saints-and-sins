@@ -1,0 +1,14 @@
+# The Wheel Turns  (quest id: the_wheel_turns, given by: elder_ambrosius)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The spirits want to know what is in Lord Simon Hern's heart. Since they cannot ask him, you will. Speak with him. Be pleasant and be curious. He loves to talk about himself, as all Herns do.
+
+Then come back and tell me everything. Every wheel turns, $N, and the bottom of it is already rising.
+
+[progress]
+Well? What did the Hern say?
+
+[complete]
+Walls and bridges and arguments over stone. A family so busy scheming against itself that it does not see the wheel beneath its feet. Good. Very good.

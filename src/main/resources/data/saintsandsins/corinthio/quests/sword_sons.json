@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ascalon_rests", "title": "Where Ascalon Rests", "giver": "brother_aldric", "faction": "sons_of_st_george",
+    "requires": ["the_knob_split"], "min_level": 3,
+    "objectives": [ { "type": "kill", "count": 1, "label": "Grave-Robber Moll slain",
+      "spawn": { "entity": "minecraft:zombie", "name": "Grave-Robber Moll", "at": "36.22745,-81.69310", "level": 7, "health": 140, "head": "minecraft:iron_shovel" } } ],
+    "rewards": { "choice": ["homespun_cuffs_owl", "rawhide_bracers_fox", "rawhide_bracers_owl", "ring_knit_bracers_ox", "ring_knit_bracers_raven"], "xp": 100, "items": [ { "id": "corinthio:coin", "count": 60 } ], "rep": { "sons_of_st_george": 250, "mishi": -50 } }
+  },
+  {
+    "id": "tongs_of_st_dunstan", "title": "The Tongs of St. Dunstan", "giver": "brother_aldric", "faction": "sons_of_st_george",
+    "requires": ["ascalon_rests"], "min_level": 8,
+    "objectives": [ { "type": "collect", "target": "corinthio:dunstan_tong_half", "count": 2, "label": "Halves of St. Dunstan's Tongs",
+      "from": "minecraft:zombie|minecraft:skeleton|minecraft:husk|minecraft:stray|minecraft:zombie_villager", "chance": 0.2 } ],
+    "rewards": { "xp": 160, "items": [ { "id": "corinthio:dunstan_tongs", "count": 1 }, { "id": "corinthio:abbey_pauldrons", "count": 1 } ],
+      "rep": { "sons_of_st_george": 300 } }
+  },
+  {
+    "id": "worm_of_the_south_fork", "title": "The Worm of the South Fork", "giver": "brother_aldric", "faction": "sons_of_st_george",
+    "requires": ["tongs_of_st_dunstan"], "min_level": 14,
+    "objectives": [ { "type": "kill", "count": 1, "label": "The Worm of the South Fork slain",
+      "spawn": { "entity": "minecraft:silverfish", "name": "The Worm of the South Fork", "at": "36.2035,-81.6420", "level": 16, "health": 420, "scale": 5 } } ],
+    "rewards": { "xp": 240, "items": [ { "id": "corinthio:templars_kite_shield", "count": 1 }, { "id": "corinthio:coin", "count": 300 } ],
+      "rep": { "sons_of_st_george": 400 } }
+  },
+  {
+    "id": "the_bell_witch", "title": "The Witch Who Rang the Bell", "giver": "brother_aldric", "faction": "sons_of_st_george",
+    "requires": ["worm_of_the_south_fork"], "min_level": 21,
+    "objectives": [
+      { "type": "kill", "count": 1, "label": "The Bell Witch cast out",
+        "spawn": { "entity": "minecraft:witch", "name": "The Bell Witch", "at": "36.2095,-81.7785", "level": 24, "health": 600 } },
+      { "type": "collect", "target": "corinthio:bell_clapper", "count": 1, "label": "Clapper of the Mission Bell", "from": "minecraft:witch", "chance": 1 }
+    ],
+    "rewards": { "choice": ["hedgeweave_mantle_owl", "ridgehide_shoulderpads_fox", "ridgehide_shoulderpads_owl", "brigand_pauldrons_ox", "brigand_pauldrons_raven"], "xp": 320, "items": [ { "id": "corinthio:coin", "count": 600 } ], "rep": { "sons_of_st_george": 450, "mishi": -100 } }
+  },
+  {
+    "id": "ascalon_drawn", "title": "Ascalon Drawn", "giver": "brother_aldric", "faction": "sons_of_st_george",
+    "requires": ["the_bell_witch"], "min_level": 30,
+    "objectives": [
+      { "type": "collect", "target": "corinthio:dunstan_tongs", "count": 1, "label": "St. Dunstan's Tongs" },
+      { "type": "kill", "count": 1, "label": "The Knob-Wyrm slain",
+        "spawn": { "entity": "minecraft:silverfish", "name": "The Knob-Wyrm", "at": "36.22752,-81.69305", "level": 32, "health": 2400, "scale": 9 } }
+    ],
+    "rewards": { "xp": 450, "items": [ { "id": "corinthio:ascalons_sister", "count": 1 }, { "id": "corinthio:coin", "count": 2000 } ],
+      "rep": { "sons_of_st_george": 1000, "aquillar": 250, "mishi": -500, "wheel": -250, "ashen": -250 } }
+  }
+]

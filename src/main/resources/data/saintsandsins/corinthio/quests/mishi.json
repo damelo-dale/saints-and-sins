@@ -1,0 +1,13 @@
+[
+  {
+    "id": "feast_unending", "title": "The Feast Unending", "giver": "hierophant_vesper", "faction": "mishi",
+    "objectives": [ { "type": "collect", "target": "minecraft:rotten_flesh", "count": 10, "label": "Rotten flesh" } ],
+    "rewards": { "choice": ["homespun_leggings_owl", "rawhide_breeches_fox", "rawhide_breeches_owl", "ring_knit_legguards_ox", "ring_knit_legguards_raven"], "xp": 70, "items": [ { "id": "minecraft:cooked_beef", "count": 8 } ], "rep": { "mishi": 300, "sons_of_st_george": -100 } }
+  },
+  {
+    "id": "wager_with_greed", "title": "A Wager You Cannot Win", "giver": "hierophant_vesper", "faction": "mishi",
+    "requires": ["feast_unending"],
+    "objectives": [ { "type": "collect", "target": "minecraft:gold_ingot", "count": 3, "label": "Gold ingots (staked)" } ],
+    "rewards": { "choice": ["homespun_mantle_owl", "rawhide_shoulderpads_fox", "rawhide_shoulderpads_owl", "ring_knit_pauldrons_ox", "ring_knit_pauldrons_raven"], "xp": 160, "rep": { "mishi": 600, "sons_of_st_george": -200 } }
+  }
+]

@@ -1,0 +1,14 @@
+# Where's Biscuit?  (quest id: tf_biscuit, given by: tf_pip_hartley)
+
+[offer]
+Biscuit went after a hog in the bottoms down by the creek this morning, and the hog turned round and went after Biscuit, and now Biscuit's up on a stump and won't come down. I could hear him crying from the bridge.
+
+It's Ol' Ornery. Everybody knows Ol' Ornery. He took a bite out of the parson's mule. Will you run him off? I'd do it, only my mam says I'm not allowed to fight hogs any more.
+
+[progress]
+Is Biscuit all right? Is he crying?
+
+[complete]
+You found him! He's not even sorry. Look at him.
+
+Here, I've been saving these. They're only a little bit broken.

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "fire_on_rich_mountain", "title": "Fire on Rich Mountain", "giver": "simon_hern", "faction": "aquillar", "min_level": 8,
+    "objectives": [ { "type": "use", "item": "beacon_torch", "target": "xz:5500,-10600", "radius": 10, "label": "Rich Mountain Beacon lit" } ],
+    "rewards": { "xp": 600, "items": [ { "id": "minecraft:emerald", "count": 2 } ], "rep": { "aquillar": 250 } }
+  },
+  {
+    "id": "hush_the_haints", "title": "Hush the Haints", "giver": "elder_ambrosius", "faction": "wheel", "min_level": 6,
+    "objectives": [ { "type": "use", "item": "witch_bottle", "target": "minecraft:zombie|minecraft:husk|minecraft:zombie_villager", "count": 5, "radius": 6, "label": "Restless dead bottled" } ],
+    "rewards": { "xp": 550, "items": [ { "id": "minecraft:emerald", "count": 2 } ], "rep": { "wheel": 250 } }
+  },
+  {
+    "id": "the_pot_must_boil", "title": "The Pot Must Boil", "giver": "mother_commons", "faction": "ashen", "min_level": 10,
+    "objectives": [ { "type": "defend", "target": "xz:808,-336", "radius": 18, "count": 90, "every": 25, "label": "Hold the Common Pot",
+      "waves": [
+        { "entity": "minecraft:pillager", "name": "Company Bailiff", "level": 11, "count": 3 },
+        { "entity": "minecraft:vindicator", "name": "Company Bruiser", "level": 12, "count": 2 } ] } ],
+    "rewards": { "xp": 800, "items": [ { "id": "minecraft:bread", "count": 8 } ], "rep": { "ashen": 300, "aquillar": -50 } }
+  },
+  {
+    "id": "the_pilgrim_road", "title": "The Pilgrim Road", "giver": "brother_aldric", "faction": "sons_of_st_george", "min_level": 12,
+    "objectives": [ { "type": "escort", "target": "xz:-1890,-4285", "radius": 10, "label": "Agnes Whitby brought to Holy Cross",
+      "spawn": { "entity": "corinthio:npc", "name": "Agnes Whitby", "at": "xz:-1760,-4080", "health": 120, "skin": "looks:saxon:1,0,3,1,2,0,9,1,1,0" },
+      "waves": [
+        { "entity": "minecraft:vindicator", "name": "Wyrm-Cultist", "level": 13, "count": 2 },
+        { "entity": "minecraft:pillager", "name": "Cult Bowman", "level": 13, "count": 2 } ] } ],
+    "rewards": { "xp": 900, "items": [ { "id": "minecraft:emerald", "count": 3 } ], "rep": { "sons_of_st_george": 300, "aquillar": 100 } }
+  },
+  {
+    "id": "shadow_over_linn_cove", "title": "Shadow over Linn Cove", "giver": "brother_aldric", "faction": "sons_of_st_george", "min_level": 18,
+    "objectives": [ { "type": "progress", "target": "xz:-4898,9426", "radius": 200, "label": "Grandfather's shadow driven back",
+      "parts": [
+        { "target": "minecraft:zombie|minecraft:husk|minecraft:zombie_villager", "value": 5 },
+        { "target": "minecraft:skeleton|minecraft:stray", "value": 5 },
+        { "target": "minecraft:spider|minecraft:cave_spider", "value": 4 },
+        { "target": "minecraft:witch", "value": 15 } ] } ],
+    "rewards": { "xp": 1400, "items": [ { "id": "minecraft:emerald", "count": 4 } ], "rep": { "sons_of_st_george": 350 } }
+  },
+  {
+    "id": "the_couriers_letter", "title": "The Courier's Letter", "giver": "", "turn_in": "nan_coggins", "min_level": 6,
+    "starter": "courier_letter", "starter_from": "minecraft:pillager|minecraft:vindicator", "starter_chance": 0.08,
+    "objectives": [],
+    "rewards": { "xp": 400, "items": [ { "id": "minecraft:emerald", "count": 2 } ] }
+  },
+  {
+    "id": "daily_restless_dead", "title": "Contract: The Restless Dead", "giver": "nan_coggins", "min_level": 10, "repeat": "daily",
+    "objectives": [ { "type": "kill", "target": "minecraft:zombie|minecraft:husk|minecraft:zombie_villager|minecraft:drowned", "count": 12, "label": "Restless dead put down" } ],
+    "rewards": { "xp": 450, "items": [ { "id": "minecraft:emerald", "count": 1 } ] }
+  },
+  {
+    "id": "weekly_long_hunt", "title": "Contract: The Long Hunt", "giver": "nan_coggins", "min_level": 15, "repeat": "weekly",
+    "objectives": [
+      { "type": "kill", "target": "minecraft:skeleton|minecraft:stray", "count": 20, "label": "Walking bones broken" },
+      { "type": "kill", "target": "minecraft:spider|minecraft:cave_spider", "count": 15, "label": "Spiders burned out" },
+      { "type": "kill", "target": "minecraft:witch", "count": 3, "label": "Hedge-witches stopped" } ],
+    "rewards": { "xp": 2500, "items": [ { "id": "minecraft:emerald", "count": 5 } ] }
+  },
+  {
+    "id": "nan_hiring_aquillar", "title": "Nan Coggins Pays in Silver", "giver": "warden_osric", "turn_in": "nan_coggins", "faction": "aquillar",
+    "min_level": 7, "requires": ["the_stag_seal"], "breadcrumb": true, "objectives": [], "rewards": { "xp": 150 }
+  },
+  {
+    "id": "nan_hiring_ashen", "title": "Nan Coggins Pays in Silver", "giver": "nell_grey", "turn_in": "nan_coggins", "faction": "ashen",
+    "min_level": 7, "requires": ["jack_coins_market"], "breadcrumb": true, "objectives": [], "rewards": { "xp": 150 }
+  },
+  {
+    "id": "nan_hiring_sons", "title": "Nan Coggins Pays in Silver", "giver": "corporal_allen", "turn_in": "nan_coggins", "faction": "sons_of_st_george",
+    "min_level": 7, "requires": ["the_brother_captain"], "breadcrumb": true, "objectives": [], "rewards": { "xp": 150 }
+  },
+  {
+    "id": "nan_hiring_wheel", "title": "Nan Coggins Pays in Silver", "giver": "acolyte_hesper", "turn_in": "nan_coggins", "faction": "wheel",
+    "min_level": 7, "requires": ["before_the_elders"], "breadcrumb": true, "objectives": [], "rewards": { "xp": 150 }
+  },
+  {
+    "id": "nan_hiring_mishi", "title": "Nan Coggins Pays in Silver", "giver": "priest_pride", "turn_in": "nan_coggins", "faction": "mishi",
+    "min_level": 7, "breadcrumb": true, "objectives": [], "rewards": { "xp": 150 }
+  }
+]

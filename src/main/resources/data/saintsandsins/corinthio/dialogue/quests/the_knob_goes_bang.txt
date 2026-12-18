@@ -1,0 +1,16 @@
+# quest id: the_knob_goes_bang, given by: jack_coin, turned in to: mother_commons
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+This is it, $N. Tonight Spring-heeled Jack leads the Watch off over the ridge, and we go up the Knob. You'll have the sledge and the keg. Captain Hale won't fall for the trick; he never leaves the Stone. Deal with him.
+
+Then: keg under the Stone, sledge to the sword, and run like a tax man was after you. Report to Mother afterwards. She wants to see your face when you tell her.
+
+[progress]
+Sledge, keg, Captain Hale. Then a very loud noise.
+
+[complete]
+We heard it from here. Half of Boone thought it was the end of the world. And so it was, for the crown.
+
+Gravel, $N. The sword in a hundred pieces and the Stone in a thousand. No king can claim it, no saint can bless it, no Wheel can use it, no gods can eat it. Now, what shall we do with the steel?

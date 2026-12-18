@@ -1,0 +1,14 @@
+# Bad Blood at the Mill  (quest id: tf_bad_blood, given by: tf_ezra_coffey)
+
+[offer]
+Somebody opened my mill-race gate in the night and let the water run off until the wheel stood dry. A day's grinding lost. And who drives his cattle past my race every morning, and laughs about it at the inn every night?
+
+Asa Moretz. Tell him I know. Tell him the next time I find that gate open, I'll take it to the reeve, and the reeve will take it to the Tower.
+
+[progress]
+Have you told him?
+
+[complete]
+Ezra says I opened his race. Ezra says a lot of things.
+
+You want to know what's really going on? Sit down.

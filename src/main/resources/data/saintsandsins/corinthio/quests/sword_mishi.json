@@ -1,0 +1,62 @@
+[
+  {
+    "id": "seven_doors_one_key", "title": "Seven Doors, One Key", "giver": "hierophant_vesper", "faction": "mishi",
+    "requires": ["the_knob_split"], "min_level": 3,
+    "objectives": [
+      { "type": "explore", "target": "36.2275,-81.6930", "radius": 20, "label": "Look upon the Seven's tithe" },
+      { "type": "talk", "target": "hermit_silas", "count": 1, "label": "Hear what the hermit knows" }
+    ],
+    "rewards": { "choice": ["homespun_leggings_owl", "rawhide_breeches_fox", "rawhide_breeches_owl", "ring_knit_legguards_ox", "ring_knit_legguards_raven"], "xp": 100, "items": [ { "id": "corinthio:coin", "count": 60 } ], "rep": { "mishi": 250, "sons_of_st_george": -50 } }
+  },
+  {
+    "id": "a_night_gluttony_remembers", "title": "A Night Gluttony Remembers", "giver": "hierophant_vesper", "faction": "mishi",
+    "requires": ["seven_doors_one_key"], "min_level": 8,
+    "objectives": [
+      { "type": "explore", "target": "36.1705,-81.6505", "radius": 40, "label": "Find where you left the ox-cart" },
+      { "type": "talk", "target": "goodwife_emmet", "count": 1, "label": "Apologise to Goodwife Emmet" },
+      { "type": "collect", "target": "minecraft:cooked_porkchop", "count": 4, "label": "Ham, to replace the ham" }
+    ],
+    "rewards": { "xp": 160, "items": [ { "id": "corinthio:sweet_cider", "count": 5 } ], "rep": { "mishi": 300 } }
+  },
+  {
+    "id": "wraths_quiet_contract", "title": "Wrath's Quiet Contract", "giver": "hierophant_vesper", "faction": "mishi",
+    "requires": ["a_night_gluttony_remembers"], "min_level": 14,
+    "objectives": [ { "type": "kill", "count": 1, "label": "Sir Edmund Vale, Hern envoy",
+      "spawn": { "entity": "minecraft:vindicator", "name": "Sir Edmund Vale", "at": "36.2240,-81.6450", "level": 15, "health": 450 } } ],
+    "rewards": { "xp": 240, "items": [ { "id": "corinthio:highwaymans_dirk", "count": 1 } ], "rep": { "mishi": 400, "aquillar": -200 } }
+  },
+  {
+    "id": "sloths_long_nap", "title": "Sloth's Long Nap", "giver": "hierophant_vesper", "faction": "mishi",
+    "requires": ["wraths_quiet_contract"], "min_level": 21,
+    "objectives": [
+      { "type": "kill", "count": 5, "label": "Ninepin-men woken (permanently)",
+        "spawn": { "entity": "minecraft:husk", "name": "Ninepin Sleeper", "at": "36.1550,-81.7370", "level": 23 } },
+      { "type": "collect", "target": "corinthio:ninepin_flask", "count": 1, "label": "The ninepin-men's flask", "from": "minecraft:husk", "chance": 0.4 }
+    ],
+    "rewards": { "choice": ["hedgeweave_leggings_owl", "ridgehide_breeches_fox", "ridgehide_breeches_owl", "brigand_legguards_ox", "brigand_legguards_raven"], "xp": 320, "items": [ { "id": "corinthio:coin", "count": 600 } ], "rep": { "mishi": 450 } }
+  },
+  {
+    "id": "tithe_of_the_stone", "title": "The Tithe of the Stone", "giver": "hierophant_vesper", "faction": "mishi",
+    "requires": ["sloths_long_nap"], "min_level": 30,
+    "objectives": [
+      { "type": "collect", "target": "corinthio:ninepin_flask", "count": 1, "label": "The ninepin-men's flask" },
+      { "type": "kill", "count": 1, "label": "Brother-Knight Gaheris, Warden of the Stone",
+        "spawn": { "entity": "minecraft:vindicator", "name": "Brother-Knight Gaheris", "at": "36.22755,-81.69290", "level": 32, "health": 2400 } },
+      { "type": "explore", "target": "36.1430,-81.8100", "radius": 60, "label": "Carry the sword to the Seven Devils" }
+    ],
+    "rewards": { "xp": 450, "items": [ { "id": "corinthio:tithe_knife_of_the_seven", "count": 1 }, { "id": "corinthio:coin", "count": 2000 } ],
+      "rep": { "mishi": 1000, "sons_of_st_george": -500, "aquillar": -250 } }
+  },
+  {
+    "id": "what_if", "title": "What If?", "giver": "hierophant_vesper", "faction": "mishi", "min_level": 5,
+    "objectives": [ { "type": "collect", "target": "corinthio:love_apple", "count": 3, "label": "Suspiciously shiny apples",
+      "from": "minecraft:zombie|minecraft:skeleton|minecraft:spider", "chance": 0.3 } ],
+    "rewards": { "choice": ["iron_longsword_ox", "iron_dirk_fox", "ash_staff_owl", "iron_maul_might"], "xp": 120, "items": [ { "id": "corinthio:coin", "count": 90 } ], "rep": { "mishi": 200 } }
+  },
+  {
+    "id": "clean_hands", "title": "Clean Hands", "giver": "hierophant_vesper", "faction": "mishi",
+    "requires": ["what_if"], "min_level": 10,
+    "objectives": [ { "type": "talk", "target": "simon_hern", "count": 1, "label": "Deliver Pride's anonymous letter to Lord Simon" } ],
+    "rewards": { "xp": 180, "items": [ { "id": "corinthio:book_of_small_lies", "count": 1 } ], "rep": { "mishi": 300, "aquillar": -100 } }
+  }
+]

@@ -1,0 +1,35 @@
+{ "calling": "fiddler", "trees": [
+    { "id": "fiddler_reels", "name": "Reels", "icon": "minecraft:note_block", "talents": [
+      { "id": "fiddler_rosin", "name": "Rosin", "icon": "minecraft:honeycomb", "tier": 1, "col": 1, "max": 5, "v": 0.1, "desc": "Sawing Reel plays {v} sec faster.", "per_rank": {"ability":{"ids":["sawing_reel"],"cast":-0.1}} },
+      { "id": "fiddler_sharp_bow", "name": "Sharp Bow", "icon": "minecraft:string", "tier": 1, "col": 2, "max": 5, "v": 3, "desc": "Sawing Reel deals {v}% more damage.", "per_rank": {"ability":{"ids":["sawing_reel"],"damage":3}} },
+      { "id": "fiddler_double_stops", "name": "Double Stops", "icon": "minecraft:music_disc_cat", "tier": 2, "col": 1, "max": 3, "v": 2, "desc": "Your arcane Songs have {v}% more chance to critically strike.", "per_rank": {"ability":{"school":"arcane","crit":2}} },
+      { "id": "fiddler_cross_tuning", "name": "Cross Tuning", "icon": "minecraft:tripwire_hook", "tier": 2, "col": 2, "max": 5, "v": 2, "desc": "Your arcane Songs deal {v}% more damage.", "per_rank": {"ability":{"school":"arcane","damage":2}} },
+      { "id": "fiddler_light_touch", "name": "Light Touch", "icon": "minecraft:feather", "tier": 3, "col": 1, "max": 3, "v": 1, "desc": "Sawing Reel costs {v} less Mana.", "per_rank": {"ability":{"ids":["sawing_reel"],"cost":-1}} },
+      { "id": "fiddler_breakneck", "name": "Breakneck", "icon": "minecraft:blaze_powder", "tier": 4, "col": 1, "max": 3, "v": 1, "desc": "Reduces the cooldown of Breakdown by {v} sec.", "per_rank": {"ability":{"ids":["breakdown"],"cooldown":-1}}, "requires": "fiddler_light_touch" },
+      { "id": "fiddler_ear_for_it", "name": "Ear for It", "icon": "minecraft:amethyst_shard", "tier": 5, "col": 1, "max": 3, "v": 2, "desc": "Increases your Intellect by {v}%.", "per_rank": {"stat_pct":{"intellect":2}} },
+      { "id": "fiddler_hot_fiddle", "name": "Hot Fiddle", "icon": "minecraft:fire_charge", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "Increases your critical strike chance with Songs by {v}%.", "per_rank": {"bonus":{"spell_crit":2}} },
+      { "id": "fiddler_t_devils_own_tune", "name": "Devil's Own Tune", "icon": "minecraft:music_disc_13", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Devil's Own Tune: a tune so wicked it tears at every enemy near you.", "per_rank": {}, "requires": "fiddler_hot_fiddle", "grants": "devils_own_tune" }
+    ] },
+    { "id": "fiddler_dance", "name": "Dance", "icon": "minecraft:jukebox", "talents": [
+      { "id": "fiddler_long_set", "name": "Long Set", "icon": "minecraft:jukebox", "tier": 1, "col": 1, "max": 5, "v": 3, "desc": "Increases your Spirit by {v}%.", "per_rank": {"stat_pct":{"spirit":3}} },
+      { "id": "fiddler_toe_tapping", "name": "Toe-Tapping", "icon": "minecraft:leather_boots", "tier": 1, "col": 2, "max": 5, "v": 1, "desc": "Increases your speed by {v}%.", "per_rank": {"bonus":{"speed":1}} },
+      { "id": "fiddler_grand_march", "name": "Grand March", "icon": "minecraft:white_banner", "tier": 2, "col": 1, "max": 3, "v": 5, "desc": "Reduces the cooldown of Sally Goodin by {v} sec.", "per_rank": {"ability":{"ids":["sally_goodin"],"cooldown":-5}} },
+      { "id": "fiddler_swing_your_partner", "name": "Swing Your Partner", "icon": "minecraft:rabbit_foot", "tier": 2, "col": 2, "max": 5, "v": 1, "desc": "Increases your chance to dodge by {v}%.", "per_rank": {"bonus":{"dodge":1}} },
+      { "id": "fiddler_quick_retreat", "name": "Quick Retreat", "icon": "minecraft:leather", "tier": 3, "col": 1, "max": 3, "v": 5, "desc": "Reduces the cooldown of Bonaparte's Retreat by {v} sec.", "per_rank": {"ability":{"ids":["bonapartes_retreat"],"cooldown":-5}} },
+      { "id": "fiddler_square_dance", "name": "Square Dance", "icon": "minecraft:oak_planks", "tier": 4, "col": 1, "max": 3, "v": 2, "desc": "Increases your Stamina by {v}%.", "per_rank": {"stat_pct":{"stamina":2}}, "requires": "fiddler_quick_retreat" },
+      { "id": "fiddler_shady_rest", "name": "Shady Rest", "icon": "minecraft:oak_sapling", "tier": 5, "col": 1, "max": 3, "v": 5, "desc": "Shady Grove heals {v}% more.", "per_rank": {"ability":{"ids":["shady_grove"],"heal":5}} },
+      { "id": "fiddler_fiddlers_green", "name": "Fiddler's Green", "icon": "minecraft:grass_block", "tier": 6, "col": 1, "max": 3, "v": 3, "desc": "Your heals are {v}% stronger.", "per_rank": {"ability":{"all":true,"heal":3}} },
+      { "id": "fiddler_t_barn_dance", "name": "Barn Dance", "icon": "minecraft:hay_block", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Barn Dance: everyone near you dances faster and hits harder.", "per_rank": {}, "requires": "fiddler_fiddlers_green", "grants": "barn_dance" }
+    ] },
+    { "id": "fiddler_ballads", "name": "Ballads", "icon": "minecraft:writable_book", "talents": [
+      { "id": "fiddler_murder_ballad", "name": "Murder Ballad", "icon": "minecraft:wither_rose", "tier": 1, "col": 1, "max": 5, "v": 2, "desc": "Reduces the cooldown of Hangman's Reel by {v} sec.", "per_rank": {"ability":{"ids":["hangmans_reel"],"cooldown":-2}} },
+      { "id": "fiddler_lonesome", "name": "Lonesome", "icon": "minecraft:ghast_tear", "tier": 1, "col": 2, "max": 5, "v": 1, "desc": "Increases your chance to hit with Songs by {v}%.", "per_rank": {"bonus":{"spell_hit":1}} },
+      { "id": "fiddler_old_hen", "name": "Old Hen", "icon": "minecraft:feather", "tier": 2, "col": 1, "max": 3, "v": 1, "desc": "Reduces the cooldown of Cluck Old Hen by {v} sec.", "per_rank": {"ability":{"ids":["cluck_old_hen"],"cooldown":-1}} },
+      { "id": "fiddler_high_lonesome", "name": "High Lonesome", "icon": "minecraft:snowball", "tier": 2, "col": 2, "max": 5, "v": 2, "desc": "Increases your spell power by {v}.", "per_rank": {"bonus":{"spell_power":2}} },
+      { "id": "fiddler_child_ballad", "name": "Child Ballad", "icon": "minecraft:book", "tier": 3, "col": 1, "max": 3, "v": 2, "desc": "Increases your Intellect by {v}%.", "per_rank": {"stat_pct":{"intellect":2}} },
+      { "id": "fiddler_tune_memory", "name": "Tune Memory", "icon": "minecraft:clock", "tier": 4, "col": 1, "max": 3, "v": 1, "desc": "Your Songs cost {v} less Mana.", "per_rank": {"ability":{"all":true,"cost":-1}}, "requires": "fiddler_child_ballad" },
+      { "id": "fiddler_long_ago", "name": "Long Ago", "icon": "minecraft:ancient_debris", "tier": 5, "col": 1, "max": 3, "v": 2, "desc": "Increases your Spirit by {v}%.", "per_rank": {"stat_pct":{"spirit":2}} },
+      { "id": "fiddler_ballads_end", "name": "Ballad's End", "icon": "minecraft:skeleton_skull", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "All your abilities deal {v}% more damage.", "per_rank": {"ability":{"all":true,"damage":2}} },
+      { "id": "fiddler_t_the_last_verse", "name": "The Last Verse", "icon": "minecraft:writable_book", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches The Last Verse: a song that holds an enemy spellbound and wounds it.", "per_rank": {}, "requires": "fiddler_ballads_end", "grants": "the_last_verse" }
+    ] }
+] }

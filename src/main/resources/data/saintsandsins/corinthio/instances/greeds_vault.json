@@ -1,0 +1,536 @@
+{
+   "bosses" : {
+      "hoard_warden" : {
+         "abilities" : [
+            {
+               "dmg" : 1.9,
+               "every" : 7,
+               "name" : "Gilded Claw",
+               "r" : 5,
+               "type" : "cleave"
+            },
+            {
+               "angle" : 70,
+               "cast" : 1.5,
+               "dmg" : 3,
+               "every" : 18,
+               "first" : 10,
+               "name" : "Molten Gold",
+               "particle" : "minecraft:wax_on",
+               "r" : 14,
+               "type" : "breath"
+            },
+            {
+               "count" : 5,
+               "dmg" : 1.2,
+               "dur" : 6,
+               "every" : 13,
+               "name" : "Avalanche of Coin",
+               "particle" : "minecraft:wax_on",
+               "r" : 3,
+               "type" : "eruption"
+            },
+            {
+               "dmg" : 1.4,
+               "every" : 17,
+               "name" : "Tail Sweep",
+               "power" : 2,
+               "r" : 7,
+               "type" : "knock"
+            },
+            {
+               "at" : 20,
+               "mult" : 1.5,
+               "name" : "Hoard-Rage",
+               "type" : "enrage"
+            }
+         ],
+         "berserk" : 420,
+         "dmg" : 3,
+         "drops" : 3,
+         "entity" : "minecraft:ravager",
+         "hp" : 52,
+         "kind" : "dragonkin",
+         "loot" : [
+            "hoard_wardens_scale",
+            "gilded_wyrm_fang",
+            "oathsworn_helm",
+            "highwaymans_tricorne",
+            "bargainers_cowl",
+            "silver_tongue_circlet",
+            "rootbinders_coif",
+            "oathsworn_breastplate",
+            "highwaymans_greatcoat",
+            "bargainers_robe",
+            "silver_tongue_vestments",
+            "rootbinders_hauberk",
+            "circuit_hood",
+            "krak_helm",
+            "hallguard_coif",
+            "overmountain_coif",
+            "stillkeeper_hood",
+            "deepseam_coif",
+            "fairday_hood",
+            "runecaster_cowl",
+            "anchorhold_cowl",
+            "steelbonnet_coif",
+            "circuit_jerkin",
+            "krak_breastplate",
+            "hallguard_hauberk",
+            "overmountain_hauberk",
+            "stillkeeper_jerkin",
+            "deepseam_hauberk",
+            "fairday_jerkin",
+            "runecaster_robe",
+            "anchorhold_robe",
+            "steelbonnet_hauberk"
+         ],
+         "name" : "The Hoard-Warden",
+         "scale" : 1.6,
+         "tier_slots" : [
+            "head",
+            "chest"
+         ],
+         "title" : "Wyrm of the Vault",
+         "yell" : {
+            "aggro" : "MINE. ALL OF IT IS MINE. HERS. MINE.",
+            "berserk" : "NOT ONE COIN LEAVES THIS VAULT.",
+            "death" : "Count... it... again..."
+         }
+      },
+      "tallyman" : {
+         "abilities" : [
+            {
+               "dmg" : 1.7,
+               "every" : 7,
+               "name" : "Ledger Smash",
+               "r" : 4,
+               "type" : "cleave"
+            },
+            {
+               "dmg" : 1.2,
+               "every" : 10,
+               "name" : "Thrown Coins",
+               "particle" : "minecraft:wax_on",
+               "targets" : 3,
+               "type" : "volley"
+            },
+            {
+               "adds" : [
+                  "debtor"
+               ],
+               "at" : 50,
+               "count" : 3,
+               "name" : "Call in the Debts",
+               "type" : "summon"
+            }
+         ],
+         "dmg" : 2.7,
+         "drops" : 2,
+         "entity" : "minecraft:vindicator",
+         "hp" : 36,
+         "kind" : "humanoid",
+         "loot" : [
+            "tallymans_abacus",
+            "ledger_bound_bracers",
+            "oathsworn_vambraces",
+            "highwaymans_cuffs",
+            "bargainers_cuffs",
+            "silver_tongue_cuffs",
+            "rootbinders_bracers",
+            "oathsworn_waistguard",
+            "highwaymans_bandolier",
+            "bargainers_sash",
+            "silver_tongue_sash",
+            "rootbinders_girdle",
+            "circuit_belt",
+            "krak_waistguard",
+            "hallguard_girdle",
+            "overmountain_girdle",
+            "stillkeeper_belt",
+            "deepseam_girdle",
+            "fairday_belt",
+            "runecaster_sash",
+            "anchorhold_sash",
+            "steelbonnet_girdle",
+            "circuit_bracers",
+            "krak_vambraces",
+            "hallguard_wristguards",
+            "overmountain_wristguards",
+            "stillkeeper_bracers",
+            "deepseam_wristguards",
+            "fairday_bracers",
+            "runecaster_cuffs",
+            "anchorhold_cuffs",
+            "steelbonnet_wristguards",
+            "bottomless_purse_of_usury"
+         ],
+         "name" : "The Tallyman",
+         "scale" : 1.2,
+         "tier_slots" : [
+            "waist",
+            "wrist"
+         ],
+         "yell" : {
+            "aggro" : "Your account is overdrawn. I am here to collect.",
+            "death" : "The books... don't... balance..."
+         }
+      },
+      "usury" : {
+         "abilities" : [
+            {
+               "dmg" : 1,
+               "dur" : 14,
+               "every" : 9,
+               "icon" : "minecraft:gold_nugget",
+               "name" : "Compound Interest",
+               "targets" : 2,
+               "type" : "dot"
+            },
+            {
+               "every" : 15,
+               "name" : "Collateral",
+               "pct" : 3,
+               "type" : "pilfer"
+            },
+            {
+               "cast" : 2.5,
+               "dmg" : 2.4,
+               "every" : 24,
+               "first" : 16,
+               "name" : "Foreclosure",
+               "r" : 9,
+               "type" : "nova"
+            }
+         ],
+         "dmg" : 2.5,
+         "drops" : 2,
+         "entity" : "minecraft:witch",
+         "hp" : 34,
+         "kind" : "humanoid",
+         "loot" : [
+            "usurers_rings",
+            "compound_interest_cloak",
+            "oathsworn_gauntlets",
+            "highwaymans_gloves",
+            "bargainers_gloves",
+            "silver_tongue_gloves",
+            "rootbinders_gauntlets",
+            "oathsworn_sabatons",
+            "highwaymans_jackboots",
+            "bargainers_slippers",
+            "silver_tongue_boots",
+            "rootbinders_greaves",
+            "circuit_gloves",
+            "krak_gauntlets",
+            "hallguard_gauntlets",
+            "overmountain_gauntlets",
+            "stillkeeper_gloves",
+            "deepseam_gauntlets",
+            "fairday_gloves",
+            "runecaster_gloves",
+            "anchorhold_gloves",
+            "steelbonnet_gauntlets",
+            "circuit_boots",
+            "krak_sabatons",
+            "hallguard_boots",
+            "overmountain_boots",
+            "stillkeeper_boots",
+            "deepseam_boots",
+            "fairday_boots",
+            "runecaster_slippers",
+            "anchorhold_slippers",
+            "steelbonnet_boots"
+         ],
+         "name" : "Mistress Usury",
+         "scale" : 1.2,
+         "tier_slots" : [
+            "hands",
+            "feet"
+         ],
+         "yell" : {
+            "aggro" : "A little loan? At very reasonable terms.",
+            "death" : "Default... you... defaulted..."
+         }
+      },
+      "wager_keeper" : {
+         "abilities" : [
+            {
+               "delay" : 5,
+               "dmg" : 2.6,
+               "every" : 16,
+               "first" : 8,
+               "name" : "Loaded Dice",
+               "r" : 5,
+               "targets" : 1,
+               "type" : "bomb"
+            },
+            {
+               "delay" : 6,
+               "dmg" : 7,
+               "every" : 26,
+               "first" : 18,
+               "name" : "A Wager Lost",
+               "safe" : 16,
+               "type" : "mark"
+            },
+            {
+               "dmg" : 1.3,
+               "every" : 9,
+               "name" : "Snake Eyes",
+               "particle" : "minecraft:enchanted_hit",
+               "targets" : 2,
+               "type" : "volley"
+            }
+         ],
+         "dmg" : 2.6,
+         "drops" : 2,
+         "entity" : "minecraft:illusioner",
+         "hp" : 38,
+         "kind" : "humanoid",
+         "loot" : [
+            "loaded_dice",
+            "wager_keepers_rapier",
+            "oathsworn_spaulders",
+            "highwaymans_epaulets",
+            "bargainers_mantle",
+            "silver_tongue_mantle",
+            "rootbinders_pauldrons",
+            "oathsworn_legplates",
+            "highwaymans_breeches",
+            "bargainers_leggings",
+            "silver_tongue_trousers",
+            "rootbinders_legguards",
+            "circuit_breeches",
+            "krak_legplates",
+            "hallguard_legguards",
+            "overmountain_legguards",
+            "stillkeeper_breeches",
+            "deepseam_legguards",
+            "fairday_breeches",
+            "runecaster_leggings",
+            "anchorhold_leggings",
+            "steelbonnet_legguards",
+            "circuit_shoulderpads",
+            "krak_pauldrons",
+            "hallguard_spaulders",
+            "overmountain_spaulders",
+            "stillkeeper_shoulderpads",
+            "deepseam_spaulders",
+            "fairday_shoulderpads",
+            "runecaster_mantle",
+            "anchorhold_mantle",
+            "steelbonnet_spaulders"
+         ],
+         "name" : "The Wager-Keeper",
+         "scale" : 1.15,
+         "tier_slots" : [
+            "legs",
+            "shoulder"
+         ],
+         "yell" : {
+            "aggro" : "Double or nothing? I insist.",
+            "death" : "Impossible... the dice... were LOADED..."
+         }
+      }
+   },
+   "entrance" : [
+      -5340,
+      2416
+   ],
+   "id" : "greeds_vault",
+   "kind" : "dungeon",
+   "levels" : [
+      55,
+      60
+   ],
+   "lore" : "Inside the knob, Greed's followers keep everything she has ever won and never shared. The champions' regalia of five orders hang in her galleries, taken on wagers nobody could have won.",
+   "mobs" : {
+      "clerk" : {
+         "dmg" : 1.2,
+         "entity" : "minecraft:witch",
+         "hp" : 3,
+         "kind" : "humanoid",
+         "name" : "Greed's Clerk"
+      },
+      "collector" : {
+         "dmg" : 1.3,
+         "entity" : "minecraft:pillager",
+         "hp" : 3,
+         "kind" : "humanoid",
+         "name" : "Debt-Collector"
+      },
+      "debtor" : {
+         "dmg" : 1.2,
+         "entity" : "minecraft:zombie",
+         "hp" : 2.5,
+         "kind" : "undead",
+         "name" : "Soul-Debtor"
+      },
+      "hound" : {
+         "dmg" : 1.3,
+         "entity" : "minecraft:wolf",
+         "hp" : 3,
+         "kind" : "beast",
+         "name" : "Coin-Hound"
+      },
+      "warden" : {
+         "dmg" : 1.4,
+         "entity" : "minecraft:vindicator",
+         "hp" : 3.5,
+         "kind" : "humanoid",
+         "name" : "Vault Warden"
+      }
+   },
+   "name" : "Greed's Vault",
+   "palette" : {
+      "accent" : "minecraft:gold_block",
+      "ceiling" : [
+         "minecraft:polished_blackstone",
+         "minecraft:chiseled_polished_blackstone"
+      ],
+      "deco" : [
+         "minecraft:raw_gold_block",
+         "minecraft:barrel",
+         "minecraft:gold_block",
+         "minecraft:chain",
+         "minecraft:candle[lit=true,candles=4]"
+      ],
+      "floor" : [
+         "minecraft:polished_blackstone",
+         "minecraft:polished_blackstone_bricks",
+         "minecraft:gilded_blackstone"
+      ],
+      "light" : "minecraft:shroomlight",
+      "wall" : [
+         "minecraft:polished_blackstone_bricks",
+         "minecraft:cracked_polished_blackstone_bricks"
+      ]
+   },
+   "req" : 50,
+   "rooms" : [
+      {
+         "size" : [
+            14,
+            8,
+            12
+         ]
+      },
+      {
+         "packs" : [
+            [
+               "warden",
+               "collector"
+            ],
+            [
+               "warden",
+               "warden"
+            ],
+            [
+               "debtor",
+               "debtor",
+               "collector"
+            ]
+         ],
+         "size" : [
+            26,
+            10,
+            22
+         ]
+      },
+      {
+         "boss" : "tallyman",
+         "size" : [
+            26,
+            12,
+            26
+         ]
+      },
+      {
+         "packs" : [
+            [
+               "clerk",
+               "warden"
+            ],
+            [
+               "hound",
+               "hound",
+               "warden"
+            ],
+            [
+               "debtor",
+               "debtor",
+               "clerk"
+            ]
+         ],
+         "size" : [
+            26,
+            10,
+            22
+         ]
+      },
+      {
+         "boss" : "usury",
+         "size" : [
+            26,
+            12,
+            26
+         ]
+      },
+      {
+         "packs" : [
+            [
+               "warden",
+               "clerk",
+               "collector"
+            ],
+            [
+               "hound",
+               "hound"
+            ]
+         ],
+         "size" : [
+            24,
+            10,
+            22
+         ]
+      },
+      {
+         "boss" : "wager_keeper",
+         "size" : [
+            28,
+            12,
+            28
+         ]
+      },
+      {
+         "packs" : [
+            [
+               "warden",
+               "warden",
+               "clerk"
+            ],
+            [
+               "debtor",
+               "debtor",
+               "debtor"
+            ]
+         ],
+         "size" : [
+            24,
+            10,
+            22
+         ]
+      },
+      {
+         "boss" : "hoard_warden",
+         "size" : [
+            36,
+            16,
+            34
+         ]
+      }
+   ],
+   "size" : 5,
+   "style" : "built"
+}

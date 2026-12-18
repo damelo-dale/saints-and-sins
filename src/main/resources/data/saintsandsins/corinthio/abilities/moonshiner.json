@@ -1,0 +1,41 @@
+[
+  { "id": "jar_of_white_lightning", "name": "Jar of White Lightning", "calling": "moonshiner", "level": 1, "icon": "minecraft:glass_bottle",
+    "cost": 35, "range": 20, "target": "enemy", "melee": false, "school": "fire",
+    "desc": "Throw a lit jar of the clear stuff: 4 to 6 fire damage, and the enemy catches fire.",
+    "effects": [ { "type": "damage", "min": 4, "max": 6, "ap_coef": 0.05 } ] },
+
+  { "id": "kettle_clout", "name": "Kettle Clout", "calling": "moonshiner", "level": 1, "icon": "minecraft:cauldron",
+    "cost": 30, "range": 4, "target": "enemy",
+    "desc": "A swing from the hip: weapon damage plus 2.",
+    "effects": [ { "type": "weapon", "bonus": 2 } ] },
+
+  { "id": "sour_mash", "name": "Sour Mash", "calling": "moonshiner", "level": 4, "icon": "minecraft:wheat",
+    "cost": 30, "range": 20, "target": "enemy", "melee": false, "school": "nature",
+    "desc": "Splash a bucket of souring mash: 12 nature damage over 12 seconds.",
+    "effects": [ { "type": "dot", "per_tick": 3, "ticks": 4, "interval": 3, "ap_coef": 0.01 } ] },
+
+  { "id": "kick_the_still", "name": "Kick the Still", "calling": "moonshiner", "level": 6, "icon": "minecraft:copper_block",
+    "cost": 25, "cooldown": 15, "target": "none", "school": "fire",
+    "desc": "Kick the still over: 3 to 4 fire damage to enemies within 5 yards, throwing them back.",
+    "effects": [ { "type": "damage", "min": 3, "max": 4, "ap_coef": 0.02, "radius": 5 }, { "type": "knockback", "strength": 1.0, "radius": 5 } ] },
+
+  { "id": "firewater_bomb", "name": "Firewater Bomb", "calling": "moonshiner", "level": 8, "icon": "minecraft:fire_charge",
+    "cost": 45, "cooldown": 10, "range": 20, "target": "enemy", "melee": false, "school": "fire",
+    "desc": "A crock of the strongest you have, corked with a burning rag: 5 to 7 fire damage to all enemies within 4 yards of the target.",
+    "effects": [ { "type": "damage", "min": 5, "max": 7, "ap_coef": 0.05, "radius": 4, "around": "target" } ] },
+
+  { "id": "medicinal_dose", "name": "Medicinal Dose", "calling": "moonshiner", "level": 10, "icon": "minecraft:honey_bottle",
+    "cost": 20, "cooldown": 30, "target": "self", "gcd": false,
+    "desc": "Strictly for your health. Heals you for 12 to 16.",
+    "effects": [ { "type": "heal", "self": true, "min": 12, "max": 16 } ] },
+
+  { "id": "still_smoke", "name": "Still-Smoke", "calling": "moonshiner", "level": 12, "icon": "minecraft:campfire",
+    "cost": 20, "cooldown": 30, "target": "self", "gcd": false, "keeps_stealth": true,
+    "desc": "Vanish into the smoke of the still. Enemies lose track of you for 10 seconds or until you act.",
+    "effects": [ { "type": "stealth", "duration": 10, "self": true } ] },
+
+  { "id": "bad_batch", "name": "Bad Batch", "calling": "moonshiner", "level": 14, "icon": "minecraft:fermented_spider_eye",
+    "cost": 25, "cooldown": 20, "range": 15, "target": "enemy", "melee": false,
+    "desc": "A swallow from the wrong jar: the enemy staggers about in a blind panic for 4 seconds.",
+    "effects": [ { "type": "fear", "duration": 4 } ] }
+]

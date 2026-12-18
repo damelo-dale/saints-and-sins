@@ -1,0 +1,14 @@
+# quest id: hernes_hunt, given by: nan_coggins
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+There's a deer park at the old manor on Flat Top. Lately, on windy nights, there's horns blowing and hounds baying and a rider in the trees with a stag's antlers on his head. Herne the Hunter, and the Wild Hunt behind him.
+
+They say if you meet the Hunt you join it, and ride with it till Judgment Day. Three grooms have joined it so far. I'd rather nobody else did. Kill the hounds first. Then the huntsman.
+
+[progress]
+Flat Top. The hounds first; Herne won't come out until they're down.
+
+[complete]
+The horns have stopped. The grooms' families thank you, and so does the man who owns the deer. Here's your coin, and the huntsman's crown. I'd keep it out of the rain.

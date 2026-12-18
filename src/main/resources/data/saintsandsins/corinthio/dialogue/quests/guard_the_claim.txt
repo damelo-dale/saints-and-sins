@@ -1,0 +1,14 @@
+# quest id: guard_the_claim, given by: simon_hern
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Word of the Stone has reached the Ashen, and the Ashen respond to anything they cannot own by setting it on fire. A band of their firebrands is camped on the Knob with powder and torches.
+
+A claim nobody defends is not a claim, $N. Go up and see them off. Five of them should make the point.
+
+[progress]
+The firebrands are still on my Knob. Is that not why I am paying you?
+
+[complete]
+Good. Your coat has a hole in it; take this mail, from the Watch's stores. We will put a proper wall round the Stone. My cousin will call it unfriendly. It is meant to be unfriendly.

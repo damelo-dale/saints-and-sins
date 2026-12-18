@@ -1,0 +1,16 @@
+# quest id: lady_of_the_court, given by: petra_hern
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+There is a woman at court, $N, a Lady Wyvetta Morrow. She arrived from nowhere last spring and now she has my cousin's ear. She whispers to him that the sword should be taken by force, the Stone broken, the Sons sent away. She is always warm. She never eats in company. And her footmen's buttons are made of scale.
+
+I think she is a wyrm wearing a woman. If I am wrong, I will look a fool in front of the whole court. If I am right, Simon is being led by a dragon. Go to the old manor on Flat Top where she keeps house. Take three of her buttons from her footmen. And if she shows her true shape, kill her.
+
+[progress]
+Flat Top Manor, south of town by the lakes. Mind her temper.
+
+[complete]
+A dragon at our table, and my cousin pouring her wine. I will not say "I told him so" to his face. I will say it behind his back, at length.
+
+Whatever Simon and I disagree about, we are both grateful. The Brothers of St. George send their thanks too, which is something you will rarely hear me say.

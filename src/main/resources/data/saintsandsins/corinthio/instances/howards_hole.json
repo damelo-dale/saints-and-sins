@@ -1,0 +1,57 @@
+{
+  "id": "howards_hole", "name": "Howard's Hole", "kind": "dungeon", "size": 5, "levels": [14, 18], "req": 10,
+  "entrance": [6150, -5650], "style": "cave",
+  "lore": "Benjamin Howard hid from the Patriots in this cave under the Knob. His King's men never left it, and behind the walled-up tunnel something pale has started to stir.",
+  "palette": {"floor": ["minecraft:stone", "minecraft:andesite", "minecraft:gravel", "minecraft:cobblestone"], "wall": ["minecraft:stone", "minecraft:andesite", "minecraft:tuff"],
+              "ceiling": ["minecraft:stone", "minecraft:dripstone_block"], "light": "minecraft:shroomlight", "accent": "minecraft:mossy_stone_bricks",
+              "deco": ["minecraft:cobweb", "minecraft:barrel", "minecraft:cobblestone_slab", "minecraft:skeleton_skull"]},
+  "rooms": [
+    {"size": [14, 7, 12]},
+    {"size": [24, 9, 20], "packs": [["raider", "raider"], ["raider", "marksman"], ["marksman", "raider"]]},
+    {"size": [26, 10, 24], "boss": "pell", "packs": [["raider", "marksman"]]},
+    {"size": [22, 8, 22], "packs": [["hole_spider", "hole_spider", "hole_spider"], ["hole_spider", "hole_spider"]]},
+    {"size": [24, 10, 24], "boss": "loom_mother"},
+    {"size": [22, 9, 20], "packs": [["raider", "raider", "marksman"], ["kings_shade", "kings_shade"]]},
+    {"size": [24, 11, 24], "boss": "howards_shade"},
+    {"size": [20, 8, 18], "packs": [["skulker", "skulker"], ["skulker", "seer"], ["skulker", "skulker", "seer"]]},
+    {"size": [30, 14, 30], "boss": "watcher"}
+  ],
+  "mobs": {
+    "raider": {"entity": "minecraft:vindicator", "name": "Tory Raider", "hp": 3, "dmg": 1.3, "kind": "humanoid"},
+    "marksman": {"entity": "minecraft:pillager", "name": "Tory Marksman", "hp": 2.5, "dmg": 1.2, "kind": "humanoid"},
+    "hole_spider": {"entity": "minecraft:cave_spider", "name": "Hole Spider", "hp": 2, "dmg": 1.1, "kind": "beast"},
+    "kings_shade": {"entity": "minecraft:skeleton", "name": "Shade of the King's Men", "hp": 3, "dmg": 1.3, "kind": "undead"},
+    "skulker": {"entity": "minecraft:zombie_villager", "name": "Moon-eyed Skulker", "hp": 3, "dmg": 1.4},
+    "seer": {"entity": "minecraft:witch", "name": "Moon-eyed Seer", "hp": 2.5, "dmg": 1.2}
+  },
+  "bosses": {
+    "pell": {"name": "Quartermaster Ezra Pell", "entity": "minecraft:pillager", "hp": 28, "dmg": 2.2, "scale": 1.2, "kind": "humanoid",
+      "yell": {"aggro": "Rebels! In the King's own cellar!", "death": "Keep... the powder... dry..."},
+      "abilities": [
+        {"type": "volley", "name": "Buck and Ball", "every": 9, "dmg": 1.3, "targets": 2, "particle": "minecraft:smoke"},
+        {"type": "summon", "name": "To Me, King's Men", "at": 50, "adds": ["raider"], "count": 2, "yell": "To me, King's men! Hold the stores!"}],
+      "loot": ["pells_powder_horn", "quartermasters_buff_coat"], "drops": 1},
+    "loom_mother": {"name": "The Loom-Mother", "entity": "minecraft:spider", "hp": 30, "dmg": 2.2, "scale": 2.2, "kind": "beast",
+      "abilities": [
+        {"type": "dot", "name": "Loom Venom", "every": 11, "dmg": 0.5, "dur": 10, "targets": 1, "icon": "minecraft:spider_eye"},
+        {"type": "slow", "name": "Web Spray", "every": 15, "r": 9, "dur": 5},
+        {"type": "summon", "name": "Hatchlings", "at": 60, "adds": ["hole_spider"], "count": 3},
+        {"type": "summon", "name": "Hatchlings", "at": 30, "adds": ["hole_spider"], "count": 3}],
+      "loot": ["loom_mother_silk_wraps", "spider_eye_signet"], "drops": 1},
+    "howards_shade": {"name": "Benjamin Howard's Shade", "entity": "minecraft:vindicator", "hp": 32, "dmg": 2.4, "scale": 1.15, "kind": "undead",
+      "yell": {"aggro": "I swore to the King, and I'll not be dragged out of my own hole for it!", "death": "God save... King George..."},
+      "abilities": [
+        {"type": "cleave", "name": "Tory Cleave", "every": 7, "dmg": 1.6, "r": 4},
+        {"type": "charge", "name": "Bayonet Rush", "every": 16, "dmg": 2},
+        {"type": "enrage", "name": "Last Stand", "at": 25, "mult": 1.4, "yell": "You'll not have it! None of it!"}],
+      "loot": ["howards_redcoat", "shade_of_the_kings_man"], "drops": 1},
+    "watcher": {"name": "The Moon-eyed Watcher", "title": "Behind the Carvings", "entity": "minecraft:zombie_villager", "hp": 42, "dmg": 2.4, "scale": 1.5,
+      "yell": {"aggro": "Light... you bring the light... put it OUT.", "death": "The dark... is older... than you..."},
+      "abilities": [
+        {"type": "pool", "name": "Pale Fire", "every": 13, "dmg": 0.9, "r": 2.5, "dur": 10, "targets": 2, "particle": "minecraft:soul_fire_flame"},
+        {"type": "stun", "name": "Blinding Dark", "every": 21, "targets": 1, "dur": 3},
+        {"type": "nova", "name": "Moon-eyed Shriek", "every": 25, "first": 15, "cast": 2.5, "dmg": 2.2, "r": 9},
+        {"type": "summon", "name": "The Skulkers Wake", "at": 40, "adds": ["skulker"], "count": 2, "yell": "Children of the dark, come up!"}],
+      "loot": ["moon_eyed_carving", "pale_watchers_hood", "tunnel_wardens_greaves"], "drops": 2}
+  }
+}

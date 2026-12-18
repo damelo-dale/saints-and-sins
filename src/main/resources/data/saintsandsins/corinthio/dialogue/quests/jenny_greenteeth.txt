@@ -1,0 +1,14 @@
+# quest id: jenny_greenteeth, given by: nan_coggins
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Price Lake, up on the Parkway. Calm water, lily pads, pretty as a painting. And under the lily pads, a hag with green skin and green teeth and arms long enough to reach the bank. Jenny Greenteeth, the mothers call her, so their little ones keep away from the water.
+
+Only it isn't a story any more. Two children this summer. Drag her out, $N, and kill her on dry land. She's weaker out of the water.
+
+[progress]
+Price Lake. Watch the pondweed. The pondweed watches you.
+
+[complete]
+Dead, and dried out in the sun like old kelp. The mothers of the Parkway took up a collection. Here's that, and her wrap, if you can stand the damp.

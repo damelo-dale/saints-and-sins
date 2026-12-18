@@ -1,0 +1,34 @@
+[
+  {
+    "id": "old_shuck", "title": "Contract: Old Shuck", "giver": "nan_coggins", "min_level": 7,
+    "objectives": [
+      { "type": "kill", "count": 1, "label": "Old Shuck put down",
+        "spawn": { "entity": "minecraft:wolf", "name": "Old Shuck", "at": "36.2050,-81.6560", "level": 10, "health": 380, "scale": 1.8, "nbt": "{variant:\"minecraft:black\"}" } },
+      { "type": "collect", "target": "corinthio:shuck_collar", "count": 1, "label": "Old Shuck's collar, for proof", "from": "minecraft:wolf", "chance": 1 }
+    ],
+    "rewards": { "choice": ["black_dog_hide_cloak"], "xp": 180, "items": [ { "id": "corinthio:shucks_eye_pendant", "count": 1 }, { "id": "corinthio:coin", "count": 150 } ] }
+  },
+  {
+    "id": "jenny_greenteeth", "title": "Contract: Jenny Greenteeth", "giver": "nan_coggins", "min_level": 22,
+    "objectives": [ { "type": "kill", "count": 1, "label": "Jenny Greenteeth drowned in her own pond",
+      "spawn": { "entity": "minecraft:drowned", "name": "Jenny Greenteeth", "at": "36.1355,-81.7350", "level": 26, "health": 800, "head": "minecraft:lily_pad" } } ],
+    "rewards": { "choice": ["barghest_hauberk", "wampus_jerkin", "thunderbird_jerkin", "whippoorwill_robe"], "xp": 320, "items": [ { "id": "corinthio:greenteeth_wrap", "count": 1 }, { "id": "corinthio:coin", "count": 700 } ] }
+  },
+  {
+    "id": "hernes_hunt", "title": "Contract: The Wild Hunt", "giver": "nan_coggins", "min_level": 22,
+    "objectives": [
+      { "type": "kill", "count": 4, "label": "Hounds of the Hunt",
+        "spawn": { "entity": "minecraft:wolf", "name": "Hound of the Hunt", "at": "36.1490,-81.6950", "level": 24, "nbt": "{variant:\"minecraft:black\"}" } },
+      { "type": "kill", "count": 1, "label": "Herne the Hunter",
+        "spawn": { "entity": "minecraft:stray", "name": "Herne the Hunter", "at": "36.1488,-81.6955", "level": 26, "health": 900, "scale": 1.3, "head": "minecraft:dead_bush" } }
+    ],
+    "rewards": { "choice": ["barghest_coif", "wampus_cap", "thunderbird_cap", "whippoorwill_cowl", "hernes_antlered_crown"], "xp": 340, "items": [ { "id": "corinthio:hernes_antlers", "count": 1 }, { "id": "corinthio:coin", "count": 800 } ] }
+  },
+  {
+    "id": "the_snallygaster", "title": "Contract: The Snallygaster", "giver": "nan_coggins", "min_level": 42,
+    "objectives": [ { "type": "kill", "count": 1, "label": "The Snallygaster brought down",
+      "spawn": { "entity": "minecraft:blaze", "name": "The Snallygaster", "at": "36.1120,-81.8120", "level": 46, "health": 3000, "scale": 2.5 } } ],
+    "rewards": { "choice": ["snallygaster_tooth_necklace", "hobs_lucky_horseshoe"], "xp": 600, "items": [ { "id": "corinthio:snallygaster_plume", "count": 1 }, { "id": "corinthio:coin", "count": 3000 } ],
+      "rep": { "sons_of_st_george": 300 } }
+  }
+]

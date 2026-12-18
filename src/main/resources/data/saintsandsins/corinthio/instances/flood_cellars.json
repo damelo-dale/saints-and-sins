@@ -1,0 +1,45 @@
+{
+  "id": "flood_cellars", "name": "The Flood Cellars", "kind": "dungeon", "size": 5, "levels": [22, 26], "req": 17,
+  "entrance": [1300, -950], "style": "built",
+  "lore": "In the 1940 flood the river came through Shulls Mill in the night. The mill-hands in the cellars never came up, and they still keep the wheel turning.",
+  "palette": {"floor": ["minecraft:mud_bricks", "minecraft:packed_mud", "minecraft:mud_bricks", "minecraft:mossy_cobblestone"], "wall": ["minecraft:bricks", "minecraft:mud_bricks", "minecraft:mossy_stone_bricks"],
+              "ceiling": ["minecraft:dark_oak_planks", "minecraft:stripped_dark_oak_log"], "light": "minecraft:sea_lantern", "accent": "minecraft:dark_oak_log",
+              "deco": ["minecraft:barrel", "minecraft:composter", "minecraft:cobweb", "minecraft:hay_block"], "liquid": "minecraft:water"},
+  "rooms": [
+    {"size": [14, 7, 12]},
+    {"size": [24, 8, 20], "packs": [["millhand", "millhand"], ["millhand", "silted"], ["drowner", "millhand"]]},
+    {"size": [24, 9, 24], "boss": "foreman", "packs": [["millhand", "silted"]]},
+    {"size": [22, 8, 22], "water": 1, "packs": [["silted", "silted"], ["drowner", "drowner"]]},
+    {"size": [26, 10, 26], "boss": "silt_mother", "water": 1},
+    {"size": [22, 8, 20], "packs": [["millhand", "millhand", "silted"], ["drowner", "silted"]]},
+    {"size": [32, 14, 30], "boss": "miller", "water": 2}
+  ],
+  "mobs": {
+    "millhand": {"entity": "minecraft:drowned", "name": "Drowned Mill-hand", "hp": 3, "dmg": 1.3, "kind": "undead"},
+    "silted": {"entity": "minecraft:bogged", "name": "Silted Bones", "hp": 2.5, "dmg": 1.2, "kind": "undead"},
+    "drowner": {"entity": "minecraft:zombie", "name": "Bloated Drowner", "hp": 3.5, "dmg": 1.3, "kind": "undead"},
+    "silt_spawn": {"entity": "minecraft:slime", "name": "Silt Spawn", "hp": 1.2, "dmg": 1, "scale": 1, "kind": "monster"}
+  },
+  "bosses": {
+    "foreman": {"name": "Foreman Ruel Shull", "entity": "minecraft:drowned", "hp": 32, "dmg": 2.4, "scale": 1.3, "kind": "undead",
+      "yell": {"aggro": "Shift's not over! Shift's NEVER over!", "death": "Tell the boss... we held the sluice..."},
+      "abilities": [
+        {"type": "cleave", "name": "Sluice-Bar Sweep", "every": 8, "dmg": 1.6, "r": 4},
+        {"type": "knock", "name": "Millrace", "every": 17, "dmg": 1, "r": 7, "power": 1.6}],
+      "loot": ["shulls_sluice_gauntlets", "foremans_tally_stick"], "drops": 1},
+    "silt_mother": {"name": "The Silt Mother", "entity": "minecraft:slime", "hp": 34, "dmg": 2.2, "scale": 3, "kind": "monster",
+      "abilities": [
+        {"type": "pool", "name": "Choking Silt", "every": 11, "dmg": 0.9, "r": 3, "dur": 12, "targets": 2, "particle": "minecraft:squid_ink"},
+        {"type": "summon", "name": "Silt Spawn", "every": 20, "first": 12, "adds": ["silt_spawn"], "count": 2},
+        {"type": "slow", "name": "Mire", "every": 16, "r": 10, "dur": 6}],
+      "loot": ["silt_mothers_mantle", "siltstone_ring"], "drops": 1},
+    "miller": {"name": "The Drowned Miller", "entity": "minecraft:drowned", "hp": 46, "dmg": 2.6, "scale": 1.6, "kind": "undead",
+      "yell": {"aggro": "The water came at midnight. Now it's your turn under the wheel.", "death": "The wheel... stops..."},
+      "abilities": [
+        {"type": "knock", "name": "Millwheel", "every": 15, "dmg": 1.4, "r": 8, "power": 1.8},
+        {"type": "eruption", "name": "High Water", "every": 12, "dmg": 0.9, "r": 3, "dur": 7, "count": 4, "particle": "minecraft:splash"},
+        {"type": "dot", "name": "Waterlogged", "every": 14, "dmg": 0.6, "dur": 10, "targets": 2, "icon": "minecraft:water_bucket"},
+        {"type": "nova", "name": "Undertow", "every": 30, "first": 20, "cast": 3, "dmg": 2.5, "r": 10, "yell": "Down you go!"}],
+      "loot": ["drowned_millers_maul", "millrace_boots", "high_water_mark"], "drops": 2}
+  }
+}

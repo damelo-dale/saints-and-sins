@@ -1,0 +1,14 @@
+# Granny's Simples  (quest id: tf_spider_silk, given by: tf_granny_liddy)
+
+[offer]
+You look like the sort who bleeds. Most young folk do. Here's your lecture, then: spider silk, laid on a cut, stops the bleeding faster than any draught the Tower's physicians sell.
+
+The big wood spiders in the hollows spin it thick. Bring me six good wads of it and I'll make you up some draughts for the road, so you won't need to come crying back to Granny.
+
+[progress]
+Six wads. Mind their fangs, or you'll be needing the silk yourself.
+
+[complete]
+That's good silk. Now, here. And come back when the Tower's physicians fail you. They will.
+
+Ask me about the lake under the Tower some time, when you've an evening to spare. Nobody else will tell you the truth about it.

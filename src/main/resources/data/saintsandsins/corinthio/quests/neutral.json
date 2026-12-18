@@ -1,0 +1,17 @@
+[
+  {
+    "id": "wolf_wolf", "title": "Wolf! Wolf!", "giver": "shepherd_tobias",
+    "objectives": [ { "type": "kill", "target": "minecraft:zombie|minecraft:zombie_villager|minecraft:husk", "count": 5, "label": "Restless dead put down" } ],
+    "rewards": { "choice": ["iron_longsword_ox", "iron_dirk_fox", "ash_staff_owl", "iron_maul_might"], "xp": 60, "items": [ { "id": "minecraft:white_wool", "count": 8 }, { "id": "minecraft:bread", "count": 4 } ] }
+  },
+  {
+    "id": "ant_and_grasshopper", "title": "The Ant and the Grasshopper", "giver": "goodwife_emmet",
+    "objectives": [ { "type": "collect", "target": "minecraft:wheat", "count": 16, "label": "Wheat" } ],
+    "rewards": { "choice": ["iron_longsword_ox", "iron_dirk_fox", "ash_staff_owl", "iron_maul_might"], "xp": 50, "items": [ { "id": "minecraft:bread", "count": 6 }, { "id": "minecraft:cookie", "count": 4 } ] }
+  },
+  {
+    "id": "slow_and_steady", "title": "Slow and Steady", "giver": "hob_slowfoot", "turn_in": "simon_hern",
+    "objectives": [ { "type": "talk", "target": "simon_hern", "count": 1, "label": "Present yourself to Lord Simon Hern" } ],
+    "rewards": { "choice": ["homespun_cowl_owl", "rawhide_cap_fox", "rawhide_cap_owl", "ring_knit_coif_ox", "ring_knit_coif_raven"], "xp": 25, "rep": { "aquillar": 100 } }
+  }
+]

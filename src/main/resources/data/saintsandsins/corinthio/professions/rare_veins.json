@@ -1,0 +1,10 @@
+[
+  {"id": "silver_vein", "name": "Silver Vein", "prof": "mining", "tier": 1, "req": 75, "block": "minecraft:nether_quartz_ore", "item": "silver_ore", "bonus": "coarse_grit",
+   "pulls": [1, 2], "gem": "smoky_quartz", "gem_chance": 0.08, "rare": 0.08, "rare_tiers": [1, 2]},
+  {"id": "gold_vein", "name": "Gold Vein", "prof": "mining", "tier": 2, "req": 155, "block": "minecraft:gold_ore", "item": "gold_ore", "bonus": "heavy_grit",
+   "pulls": [1, 2], "gem": "cowee_ruby", "gem_chance": 0.08, "rare": 0.06, "rare_tiers": [2, 3]},
+  {"id": "rich_star_iron_vein", "name": "Rich Star-Iron Vein", "prof": "mining", "tier": 4, "req": 255, "block": "minecraft:diamond_ore", "item": "star_iron_ore", "bonus": "dense_grit",
+   "pulls": [3, 5], "gem": "star_sapphire", "gem_chance": 0.06, "rare": 0.15, "rare_tiers": [4]},
+  {"id": "mining_silver_bar", "prof": "mining", "product": "silver_bar", "count": 1, "reagents": {"silver_ore": 1}, "skill": [75, 115, 122, 130], "cost": 500, "station": "forge"},
+  {"id": "mining_gold_bar", "prof": "mining", "product": "gold_bar", "count": 1, "reagents": {"gold_ore": 1}, "skill": [155, 170, 177, 185], "cost": 1500, "station": "forge"}
+]

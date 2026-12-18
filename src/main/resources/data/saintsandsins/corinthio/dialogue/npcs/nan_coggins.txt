@@ -1,0 +1,6 @@
+# Old Nan Coggins, Keeper of the Bounty Post
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[greeting]
+Bounties, $N. Beasts, haunts, things with too many teeth. I don't care who you pray to or who you vote for, so long as the thing's dead and you bring me proof. Coin's the same colour for everybody.

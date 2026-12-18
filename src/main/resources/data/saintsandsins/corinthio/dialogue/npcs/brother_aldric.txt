@@ -1,0 +1,5 @@
+# Brother-Captain Aldric, Sons of St. George  (npc id: brother_aldric)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+Peace be with you, $N. Kneel if you will, stand if you must, but do not dawdle. There are wyrms in this land, and every hour we spend idle is an hour they spend feeding.

@@ -1,0 +1,14 @@
+# The Fiddle and the Footpad  (quest id: tf_washs_fiddle, given by: tf_wash_hicks)
+
+[offer]
+His name is Bascom. He stopped me on the Wilkes road with a knife and asked for my purse. I told him I had no purse, only a fiddle. So he took the fiddle.
+
+He can't play it. He'll sell it or burn it, and I don't know which is worse. Bring it back to me, $N, and I'll play at your wedding, or your burying, whichever comes first.
+
+[progress]
+Bascom works the road east of town, out past the footpads' hollow.
+
+[complete]
+Oh, look at her. One string short and the scroll's cracked, but she'll sing.
+
+Listen. That's "Sugar Hill". My daddy played it the night the Tower was finished.

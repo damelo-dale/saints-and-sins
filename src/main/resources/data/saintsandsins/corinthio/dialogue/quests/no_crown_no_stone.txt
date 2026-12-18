@@ -1,0 +1,14 @@
+# quest id: no_crown_no_stone, given by: jack_coin
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+You've heard about the pigsticker up on the Knob? "Whoso pulleth out," and all that. Here's how it goes, $N. A Hern pulls it, and every crown-licker in the realm falls back in line. The Sons pull it, and they think God's handing out dragon-licences. The Wheel takes it, and they've got the one thing that could ever stop them. The Mishi take it, and they hand it to seven gods who'd eat this country for breakfast.
+
+So nobody pulls it. We smash it, Stone and all. No king, no saint, no miracle. Just gravel. Go and look the place over and count the guards. And then, Lord help me, go and ask the old woman to help.
+
+[progress]
+Count the guards. Ask Mother. Try not to let her give you soup; you'll never get away.
+
+[complete]
+She's in? She's in. First thing we've agreed on in eleven years. Don't tell anybody, it'll ruin both our reputations.

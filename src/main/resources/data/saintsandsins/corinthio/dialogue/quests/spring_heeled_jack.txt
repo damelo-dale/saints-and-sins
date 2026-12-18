@@ -1,0 +1,14 @@
+# quest id: spring_heeled_jack, given by: jack_coin
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+We need a distraction on the night. Someone to lead the Watch on a merry chase while we're under the Stone. And there's only one fellow for that: Spring-heeled Jack. Leaps over hedges, breathes blue fire, slaps tax collectors and is gone before they turn round. A free spirit. A cousin, in a way. Every Jack's a cousin.
+
+He won't help just because he's asked, though. He only works with people who can catch him. He's up on Rich Mountain. Knock him flat and he's ours.
+
+[progress]
+Rich Mountain. He'll be the one laughing.
+
+[complete]
+Flat on his back, laughing his head off, and swearing he let you win. He'll be at the Knob on the night, and he left you his spare boots. Says he's got another pair. He hasn't.

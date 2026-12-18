@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.saintsandsins.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["LivingDamageMixin", "PlayerDropMixin", "MobEntityAccessor", "WitchDamageMixin", "PlayerSwingMixin", "ItemUseMixin", "SlotInsertMixin", "BreathMixin"],
+  "client": ["CameraMixin", "MouseMixin", "MouseAccessor", "EntityLookMixin", "KeyboardInputMixin", "GameRendererMixin",
+             "InGameHudMixin", "MinecraftClientMixin", "MinecraftClientAccessor", "KeyboardMixin", "GameOptionsMixin",
+             "FovMixin", "SoundLoaderMixin", "MusicTrackerMixin", "BossBarHudAccessor", "PlayerSkinMixin",
+             "DragonModelAccess", "DragonRendererMixin", "DragonModelScaleMixin", "ChunkRegionGhostMixin", "LivingLeanAccess", "CineEntityCullMixin", "SkyRenderMixin", "SkyTimeMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

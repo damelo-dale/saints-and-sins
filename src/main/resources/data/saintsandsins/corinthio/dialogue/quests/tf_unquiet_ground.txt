@@ -1,0 +1,14 @@
+# Unquiet Ground  (quest id: tf_unquiet_ground, given by: tf_parson_critcher)
+
+[offer]
+The burying ground stands on the hill below Hern Hall, where the Councills and the Shulls and the Hardins have laid their dead for three hundred years. Since the night the Knob split, the dead have come up out of it at dusk.
+
+They don't go far. They stand about and look toward the Knob, and they turn on anyone who comes near. Stand with me tonight on the hill until they lie down again. Old Deacon Shull will come up last. He always did like to have the last word.
+
+[progress]
+The burying ground is on the hillside below Hern Hall. Go up near dusk.
+
+[complete]
+They are lying quiet now. For a few nights.
+
+They were all looking the same way, $N. Every one of them, towards the Knob. Whatever happened up there woke more than the Stone.

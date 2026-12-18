@@ -1,0 +1,18 @@
+[
+  { "id": "ragged_pelt", "name": "Ragged Pelt", "base": "minecraft:rabbit_hide", "quality": "poor", "ilvl": 1, "stack": 10, "sell": 3, "loot": "beast" },
+  { "id": "gnawed_bone", "name": "Gnawed Bone", "base": "minecraft:bone", "quality": "poor", "ilvl": 1, "stack": 10, "sell": 2, "loot": "beast" },
+  { "id": "matted_wool", "name": "Matted Wool", "base": "minecraft:string", "quality": "poor", "ilvl": 3, "stack": 10, "sell": 4, "loot": "beast" },
+  { "id": "broken_antler", "name": "Broken Antler", "base": "minecraft:stick", "quality": "poor", "ilvl": 6, "stack": 10, "sell": 9, "loot": "beast" },
+  { "id": "bear_tooth", "name": "Black Bear Tooth", "base": "minecraft:white_dye", "quality": "poor", "ilvl": 10, "stack": 10, "sell": 16, "loot": "beast" },
+
+  { "id": "grave_dirt", "name": "Pinch of Grave Dirt", "base": "minecraft:brown_dye", "quality": "poor", "ilvl": 1, "stack": 10, "sell": 2, "loot": "monster" },
+  { "id": "rotten_rag", "name": "Rotten Rag", "base": "minecraft:rotten_flesh", "quality": "poor", "ilvl": 1, "stack": 10, "sell": 3, "loot": "monster",
+    "flavor": "Was this a shirt, or a person?" },
+  { "id": "cracked_fetish", "name": "Cracked Bone Fetish", "base": "minecraft:bone_meal", "quality": "poor", "ilvl": 4, "stack": 10, "sell": 7, "loot": "monster" },
+  { "id": "bent_tin_cup", "name": "Bent Tin Cup", "base": "minecraft:bucket", "quality": "poor", "ilvl": 5, "stack": 10, "sell": 8, "loot": "monster" },
+  { "id": "sinners_ledger_page", "name": "Page of a Sinner's Ledger", "base": "minecraft:paper", "quality": "poor", "ilvl": 8, "stack": 10, "sell": 12, "loot": "monster",
+    "flavor": "Owed: one soul. Paid: nothing yet." },
+  { "id": "tarnished_coin_purse", "name": "Tarnished Coin Purse", "base": "minecraft:bundle", "quality": "poor", "ilvl": 10, "stack": 10, "sell": 25, "loot": "monster" },
+  { "id": "rusted_spur", "name": "Rusted Spur", "base": "minecraft:iron_nugget", "quality": "poor", "ilvl": 12, "stack": 10, "sell": 21, "loot": "monster" },
+  { "id": "chipped_wheel_spoke", "name": "Chipped Wheel Spoke", "base": "minecraft:stick", "quality": "poor", "ilvl": 14, "stack": 10, "sell": 30, "loot": "monster" }
+]

@@ -1,0 +1,51 @@
+[
+  { "id": "crusaders_blow", "name": "Crusader's Blow", "calling": "templar", "level": 1, "icon": "minecraft:iron_sword",
+    "cost": 15, "range": 4, "target": "enemy",
+    "desc": "A heavy strike that deals weapon damage plus 3.",
+    "effects": [ { "type": "weapon", "bonus": 3 } ] },
+
+  { "id": "vow_of_arms", "name": "Vow of Arms", "calling": "templar", "level": 2, "icon": "minecraft:goat_horn",
+    "cost": 10, "target": "self",
+    "desc": "Swear an oath aloud. You and allies within 30 yards gain 6 Strength for 2 minutes.",
+    "effects": [ { "type": "buff", "party": true, "duration": 120, "stats": { "strength": 6 } } ] },
+
+  { "id": "paternoster", "name": "Paternoster", "calling": "templar", "level": 3, "icon": "minecraft:string",
+    "cost": 0, "cooldown": 30, "target": "self", "gcd": false, "school": "holy",
+    "desc": "Prayer. Say the Our Father on the run, one bead at a time. Restores 25 Faith.",
+    "effects": [ { "type": "gain", "amount": 25 } ] },
+
+  { "id": "pilgrims_rush", "name": "Pilgrim's Rush", "calling": "templar", "level": 4, "icon": "minecraft:feather",
+    "cost": 0, "cooldown": 15, "range": 24, "target": "enemy", "melee": false, "requires": { "min_distance": 6 },
+    "desc": "Rush at an enemy 6 to 24 yards away, stunning it for 1 second and restoring 15 Faith.",
+    "effects": [ { "type": "charge" }, { "type": "stun", "duration": 1 }, { "type": "gain", "amount": 15 } ] },
+
+  { "id": "lance_wound", "name": "Lance Wound", "calling": "templar", "level": 6, "icon": "minecraft:pointed_dripstone",
+    "cost": 10, "range": 4, "target": "enemy",
+    "desc": "Opens a bleeding wound that deals 12 damage over 15 seconds.",
+    "effects": [ { "type": "dot", "per_tick": 2.4, "ticks": 5, "interval": 3, "ap_coef": 0.01 } ] },
+
+  { "id": "bell_of_judgement", "name": "Bell of Judgement", "calling": "templar", "level": 8, "icon": "minecraft:bell",
+    "cost": 20, "cooldown": 6, "target": "none", "school": "holy",
+    "desc": "Strike the ground like a church bell, dealing 4 to 6 damage to enemies within 6 yards and slowing them for 8 seconds.",
+    "effects": [ { "type": "damage", "min": 4, "max": 6, "ap_coef": 0.02, "radius": 6 }, { "type": "slow", "duration": 8, "radius": 6 } ] },
+
+  { "id": "kyrie_eleison", "name": "Kyrie Eleison", "calling": "templar", "level": 9, "icon": "minecraft:candle",
+    "cost": 0, "cooldown": 120, "cast": 2.0, "target": "self", "school": "holy",
+    "desc": "Prayer. \"Lord, have mercy.\" Kneel for two seconds in the middle of the fight. Restores 50 Faith and heals you for 8 to 10.",
+    "effects": [ { "type": "gain", "amount": 50 }, { "type": "heal", "min": 8, "max": 10, "coef": 0.3 } ] },
+
+  { "id": "ward_of_st_george", "name": "Ward of St. George", "calling": "templar", "level": 10, "icon": "minecraft:shield",
+    "cost": 15, "cooldown": 30, "target": "self", "school": "holy",
+    "desc": "Raise your guard in the saint's name, absorbing 12 damage for 10 seconds.",
+    "effects": [ { "type": "absorb", "amount": 12, "ap_coef": 0.05, "duration": 10 } ] },
+
+  { "id": "final_rite", "name": "Final Rite", "calling": "templar", "level": 12, "icon": "minecraft:netherite_axe",
+    "cost": 15, "range": 4, "target": "enemy", "requires": { "target_below": 0.2 },
+    "desc": "Finish an enemy below 20% health with a blow that deals weapon damage times two plus 8.",
+    "effects": [ { "type": "weapon", "mult": 2, "bonus": 8 } ] },
+
+  { "id": "shield_bash", "name": "Shield Bash", "calling": "templar", "level": 14, "icon": "minecraft:iron_door",
+    "cost": 10, "cooldown": 12, "range": 4, "target": "enemy",
+    "desc": "Bash an enemy with your shield, dealing 3 damage and stunning it for 3 seconds.",
+    "effects": [ { "type": "damage", "min": 3, "max": 3, "ap_coef": 0.02 }, { "type": "stun", "duration": 3 } ] }
+]

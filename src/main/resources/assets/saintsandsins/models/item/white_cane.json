@@ -1,0 +1,23 @@
+{
+  "textures": { "c": "saintsandsins:item/white_cane", "particle": "saintsandsins:item/white_cane" },
+  "elements": [
+    { "from": [7.6, -14, 7.6], "to": [8.4, 24, 8.4], "faces": {
+      "north": {"uv": [2, 0, 3, 16], "texture": "#c"}, "south": {"uv": [2, 0, 3, 16], "texture": "#c"},
+      "east": {"uv": [2, 0, 3, 16], "texture": "#c"}, "west": {"uv": [2, 0, 3, 16], "texture": "#c"},
+      "up": {"uv": [2, 0, 3, 1], "texture": "#c"}, "down": {"uv": [0, 0, 1, 1], "texture": "#c"} } },
+    { "from": [7.55, -14, 7.55], "to": [8.45, -8, 8.45], "faces": {
+      "north": {"uv": [13, 0, 14, 6], "texture": "#c"}, "south": {"uv": [13, 0, 14, 6], "texture": "#c"},
+      "east": {"uv": [13, 0, 14, 6], "texture": "#c"}, "west": {"uv": [13, 0, 14, 6], "texture": "#c"},
+      "down": {"uv": [0, 0, 1, 1], "texture": "#c"} } },
+    { "from": [7.5, 22, 7.5], "to": [8.5, 24, 8.5], "faces": {
+      "north": {"uv": [0, 0, 1, 2], "texture": "#c"}, "south": {"uv": [0, 0, 1, 2], "texture": "#c"},
+      "east": {"uv": [0, 0, 1, 2], "texture": "#c"}, "west": {"uv": [0, 0, 1, 2], "texture": "#c"},
+      "up": {"uv": [0, 0, 1, 1], "texture": "#c"} } }
+  ],
+  "display": {
+    "thirdperson_righthand": { "rotation": [70, 0, 0], "translation": [0, 2, 0], "scale": [1, 1, 1] },
+    "thirdperson_lefthand": { "rotation": [70, 0, 0], "translation": [0, 2, 0], "scale": [1, 1, 1] },
+    "gui": { "rotation": [0, 0, -45], "scale": [0.45, 0.45, 0.45] },
+    "fixed": { "rotation": [0, 0, 0], "scale": [1, 1, 1] }
+  }
+}

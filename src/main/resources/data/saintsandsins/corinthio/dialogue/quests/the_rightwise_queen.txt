@@ -1,0 +1,16 @@
+# quest id: the_rightwise_queen, given by: petra_hern
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The Wheel cannot abide the idea of a Hern the people actually want. Captain Vane of their temple guard has taken the Knob with his men. If I am to draw the sword, he must be moved.
+
+Move him, $N. Then stand beside me. I would like one friendly face in the front row.
+
+[progress]
+Captain Vane holds the Knob. He holds it badly, I hear.
+
+[complete]
+It came out as though it had been waiting for someone to ask nicely. Did you hear them, $N? Not the barons. The people. The Vale sent half its families up the hill to watch.
+
+Corinthio will have bridges, and granaries, and a queen who answers when she is called. This circlet was my grandmother's. The jewels are gone; I sold them for the bridge. Wear it anyway.

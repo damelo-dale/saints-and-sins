@@ -1,0 +1,14 @@
+# Upon This Rock  (quest id: upon_this_rock, given by: simon_hern)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Our forefather Peter was called the Rock, and on the rock a church was built. I propose to build something humbler but no less needed: a wall around Pilgrim's Cross, before the Wheel's fanatics or the Ashen's rabble decide it belongs to them.
+
+Bring me sixty-four cobblestone. Petra wants the same stone for her bridge. Petra is wrong.
+
+[progress]
+A wall is built one stone at a time, $N. I'd prefer more than one.
+
+[complete]
+Splendid. The council will deadlock over where to put it, of course, but the stone is ours, and so is the argument.

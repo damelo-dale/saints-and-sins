@@ -1,0 +1,11 @@
+# Word to Eastwatch  (quest id: tf_word_to_eastwatch, given by: tf_reeve_councill)
+
+[offer]
+Eastwatch never had its cider, and it never had word of why. The fort on the spur above the Wilkes road taxes everything that goes east to the Ashen market. The garrison will want to know a Tory gang worked the road under their noses.
+
+The fort's sutler hears everything first. Tell them what happened, and see what work they have. There's always work at Eastwatch.
+
+[complete]
+Riddle? On our road? We'll be hearing about that from the Tower for a month.
+
+Sit down. If the reeve sent you, you're worth feeding.

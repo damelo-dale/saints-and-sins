@@ -1,0 +1,14 @@
+# quest id: sloths_long_nap, given by: hierophant_vesper
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Sloth offers a gentler way in. Years ago a man went walking up past Shull's Mill and found little grey men bowling ninepins in the hollow, with a thunder in the hills each time a pin fell. He drank from their flask and slept twenty years. When he woke his beard was down to his belt and his wife was buried.
+
+The ninepin-men still play there, under Sloth's blessing. Their flask would put the Stone's guards to sleep until the next century. Go and take it. They are slow to wake, and slower to fight.
+
+[progress]
+Shull's Mill. Do not sit down. Do not accept a drink.
+
+[complete]
+The flask. Sloth sighed when I showed it to her, a soft lovely sigh. She says you would have made a wonderful sleeper. That is a compliment, I think. Do not dwell on it.

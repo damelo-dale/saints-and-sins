@@ -1,0 +1,14 @@
+# quest id: tourney_of_claimants, given by: simon_hern
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The old songs are clear, $N. The first king drew the sword on the day of a great tourney, when every knight in the land came to try his strength. We will hold one. Every claimant who fancies himself rightwise born can come to Blowing Rock and try his lance.
+
+Two of them are troublesome: Sir Roderic, who has never stayed on a horse in his life, and Sir Malbry, who has never come within bowshot of anyone. Both are paid by the Wheel to make a farce of it. Ride for the Herns, unhorse them both, and the field will be ours.
+
+[progress]
+Blowing Rock, where the wind blows everything back up. Except Roderic, apparently.
+
+[complete]
+Unhorsed, both of them, and in front of half the realm. The Herns are champions of the tourney, as we have been for three hundred years. Now we go up the Knob, and I will draw that sword in front of everyone who doubted me.

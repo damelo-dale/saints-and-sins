@@ -1,0 +1,13 @@
+[
+  {
+    "id": "maiden_of_silene", "title": "The Maiden of Silene", "giver": "brother_aldric", "faction": "sons_of_st_george",
+    "objectives": [ { "type": "kill", "target": "minecraft:spider|minecraft:cave_spider", "count": 8, "label": "Brood of the serpent destroyed" } ],
+    "rewards": { "choice": ["homespun_slippers_owl", "rawhide_boots_fox", "rawhide_boots_owl", "ring_knit_greaves_ox", "ring_knit_greaves_raven"], "xp": 90, "items": [ { "id": "minecraft:iron_sword", "count": 1 } ], "rep": { "sons_of_st_george": 350, "mishi": -100 } }
+  },
+  {
+    "id": "bones_of_the_cult", "title": "Bones of the Wyrm-Cult", "giver": "brother_aldric", "faction": "sons_of_st_george",
+    "requires": ["maiden_of_silene"],
+    "objectives": [ { "type": "kill", "target": "minecraft:skeleton|minecraft:stray", "count": 10, "label": "Wyrm-cult skeletons shattered" } ],
+    "rewards": { "choice": ["iron_longsword_ox", "iron_dirk_fox", "ash_staff_owl", "iron_maul_might"], "xp": 140, "items": [ { "id": "minecraft:shield", "count": 1 } ], "rep": { "sons_of_st_george": 500, "mishi": -150 } }
+  }
+]

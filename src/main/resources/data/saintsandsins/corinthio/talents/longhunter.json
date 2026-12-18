@@ -1,0 +1,35 @@
+{ "calling": "longhunter", "trees": [
+    { "id": "longhunter_marksman", "name": "Marksman", "icon": "minecraft:spyglass", "talents": [
+      { "id": "longhunter_patched_ball", "name": "Patched Ball", "icon": "minecraft:iron_nugget", "tier": 1, "col": 1, "max": 5, "v": 4, "desc": "Bark the Squirrel deals {v}% more damage.", "per_rank": {"ability":{"ids":["bark_the_squirrel"],"damage":4}} },
+      { "id": "longhunter_sighting_in", "name": "Sighting In", "icon": "minecraft:spyglass", "tier": 1, "col": 2, "max": 5, "v": 1, "desc": "Increases your chance to hit by {v}%.", "per_rank": {"bonus":{"hit":1}} },
+      { "id": "longhunter_quick_load", "name": "Quick Load", "icon": "minecraft:clock", "tier": 2, "col": 1, "max": 3, "v": 0.2, "desc": "Long Rifle Shot loads {v} sec faster.", "per_rank": {"ability":{"ids":["long_rifle_shot"],"cast":-0.2}} },
+      { "id": "longhunter_dead_eye", "name": "Dead Eye", "icon": "minecraft:ender_eye", "tier": 2, "col": 2, "max": 5, "v": 1, "desc": "Increases your critical strike chance by {v}%.", "per_rank": {"bonus":{"crit":1}} },
+      { "id": "longhunter_curly_maple", "name": "Curly Maple", "icon": "minecraft:stripped_birch_log", "tier": 3, "col": 1, "max": 3, "v": 5, "desc": "Long Rifle Shot deals {v}% more damage.", "per_rank": {"ability":{"ids":["long_rifle_shot"],"damage":5}} },
+      { "id": "longhunter_rifled_barrel", "name": "Rifled Barrel", "icon": "minecraft:iron_ingot", "tier": 4, "col": 1, "max": 3, "v": 5, "desc": "Increases your ranged attack power by {v}.", "per_rank": {"bonus":{"ranged_attack_power":5}}, "requires": "longhunter_curly_maple" },
+      { "id": "longhunter_steady_arm", "name": "Steady Arm", "icon": "minecraft:stick", "tier": 5, "col": 1, "max": 3, "v": 2, "desc": "Increases your Agility by {v}%.", "per_rank": {"stat_pct":{"agility":2}} },
+      { "id": "longhunter_long_shot", "name": "Long Shot", "icon": "minecraft:arrow", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "All your shots deal {v}% more damage.", "per_rank": {"ability":{"all":true,"damage":2}} },
+      { "id": "longhunter_t_hundred_yard_shot", "name": "Hundred-Yard Shot", "icon": "minecraft:crossbow", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Hundred-Yard Shot: the shot they tell stories about.", "per_rank": {}, "requires": "longhunter_long_shot", "grants": "hundred_yard_shot" }
+    ] },
+    { "id": "longhunter_woodcraft", "name": "Woodcraft", "icon": "minecraft:fern", "talents": [
+      { "id": "longhunter_strong_snares", "name": "Strong Snares", "icon": "minecraft:tripwire_hook", "tier": 1, "col": 1, "max": 5, "v": 1, "desc": "Reduces the cooldown of Snare Line by {v} sec.", "per_rank": {"ability":{"ids":["snare_line"],"cooldown":-1}} },
+      { "id": "longhunter_woods_wise", "name": "Woods-Wise", "icon": "minecraft:fern", "tier": 1, "col": 2, "max": 5, "v": 2, "desc": "Increases your Stamina by {v}%.", "per_rank": {"stat_pct":{"stamina":2}} },
+      { "id": "longhunter_light_foot", "name": "Light Foot", "icon": "minecraft:feather", "tier": 2, "col": 1, "max": 3, "v": 1, "desc": "Increases your chance to dodge by {v}%.", "per_rank": {"bonus":{"dodge":1}} },
+      { "id": "longhunter_ranging", "name": "Ranging", "icon": "minecraft:map", "tier": 2, "col": 2, "max": 5, "v": 1, "desc": "Increases your speed by {v}%.", "per_rank": {"bonus":{"speed":1}} },
+      { "id": "longhunter_fall_back_quick", "name": "Fall Back Quick", "icon": "minecraft:rabbit_hide", "tier": 3, "col": 1, "max": 3, "v": 3, "desc": "Reduces the cooldown of Fire and Fall Back by {v} sec.", "per_rank": {"ability":{"ids":["fire_and_fall_back"],"cooldown":-3}} },
+      { "id": "longhunter_possum_sense", "name": "Possum Sense", "icon": "minecraft:dead_bush", "tier": 4, "col": 1, "max": 3, "v": 4, "desc": "Reduces the cooldown of Play Possum by {v} sec.", "per_rank": {"ability":{"ids":["play_possum"],"cooldown":-4}}, "requires": "longhunter_fall_back_quick" },
+      { "id": "longhunter_buckskin", "name": "Buckskin", "icon": "minecraft:leather", "tier": 5, "col": 1, "max": 3, "v": 12, "desc": "Increases your armor by {v}.", "per_rank": {"bonus":{"armor":12}} },
+      { "id": "longhunter_living_off_the_land", "name": "Living Off the Land", "icon": "minecraft:sweet_berries", "tier": 6, "col": 1, "max": 3, "v": 1, "desc": "Increases your health regeneration by {v}.", "per_rank": {"bonus":{"health_regen":1}} },
+      { "id": "longhunter_t_coonhound", "name": "Coonhound", "icon": "minecraft:bone", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Coonhound: your hound bays the quarry, holding it in place while you shoot.", "per_rank": {}, "requires": "longhunter_living_off_the_land", "grants": "coonhound" }
+    ] },
+    { "id": "longhunter_over_mountain", "name": "Over-Mountain", "icon": "minecraft:arrow", "talents": [
+      { "id": "longhunter_massed_fire", "name": "Massed Fire", "icon": "minecraft:arrow", "tier": 1, "col": 1, "max": 5, "v": 5, "desc": "Over-Mountain Volley deals {v}% more damage.", "per_rank": {"ability":{"ids":["over_mountain_volley"],"damage":5}} },
+      { "id": "longhunter_militia", "name": "Militia", "icon": "minecraft:iron_ingot", "tier": 1, "col": 2, "max": 5, "v": 4, "desc": "Increases your attack power by {v}.", "per_rank": {"bonus":{"attack_power":4}} },
+      { "id": "longhunter_ridge_line", "name": "Ridge Line", "icon": "minecraft:stone", "tier": 2, "col": 1, "max": 3, "v": 1, "desc": "Reduces the cooldown of Over-Mountain Volley by {v} sec.", "per_rank": {"ability":{"ids":["over_mountain_volley"],"cooldown":-1}} },
+      { "id": "longhunter_hard_men", "name": "Hard Men", "icon": "minecraft:cooked_beef", "tier": 2, "col": 2, "max": 5, "v": 2, "desc": "Increases your Strength by {v}%.", "per_rank": {"stat_pct":{"strength":2}} },
+      { "id": "longhunter_calm_before", "name": "Calm Before", "icon": "minecraft:clock", "tier": 3, "col": 1, "max": 3, "v": 5, "desc": "Reduces the cooldown of Steady Breath by {v} sec.", "per_rank": {"ability":{"ids":["steady_breath"],"cooldown":-5}} },
+      { "id": "longhunter_sharp_knife", "name": "Sharp Knife", "icon": "minecraft:iron_sword", "tier": 4, "col": 1, "max": 3, "v": 1, "desc": "Increases your critical strike chance with abilities by {v}%.", "per_rank": {"ability":{"all":true,"crit":1}}, "requires": "longhunter_calm_before" },
+      { "id": "longhunter_powder_horn", "name": "Powder Horn", "icon": "minecraft:goat_horn", "tier": 5, "col": 1, "max": 3, "v": 1, "desc": "Your abilities cost {v} less Mana.", "per_rank": {"ability":{"all":true,"cost":-1}} },
+      { "id": "longhunter_kings_mountain", "name": "Kings Mountain", "icon": "minecraft:stone_bricks", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "All your abilities deal {v}% more damage.", "per_rank": {"ability":{"all":true,"damage":2}} },
+      { "id": "longhunter_t_shelbys_muster", "name": "Shelby's Muster", "icon": "minecraft:white_banner", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Shelby's Muster: a volley from every rifle on the ridge.", "per_rank": {}, "requires": "longhunter_kings_mountain", "grants": "shelbys_muster" }
+    ] }
+] }

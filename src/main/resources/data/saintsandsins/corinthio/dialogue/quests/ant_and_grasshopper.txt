@@ -1,0 +1,14 @@
+# The Ant and the Grasshopper  (quest id: ant_and_grasshopper, given by: goodwife_emmet)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Every summer the same fiddler sits on my fence and plays while my family hauls grain. Every winter he knocks on my door. This year I mean to have enough for him too, though he doesn't deserve it.
+
+Bring me sixteen sheaves of wheat for the granary.
+
+[progress]
+The fiddler's still playing. Is the wheat coming in?
+
+[complete]
+Now that's a summer well spent. Off you go, and take a loaf. You've earned it, which is more than I can say for some.

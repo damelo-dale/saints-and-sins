@@ -1,0 +1,116 @@
+[
+  {
+    "id": "tf_gone_down_the_wilkes", "title": "Gone Down the Wilkes Road", "giver": "tf_widow_hardin", "turn_in": "tf_constable_greene", "min_level": 3,
+    "objectives": [ { "type": "explore", "target": "xz:9350,-4700", "radius": 25, "label": "Find Caleb Hardin's cart on the Wilkes road" } ],
+    "rewards": { "xp": 140, "items": [ { "id": "corinthio:coin", "count": 25 } ] }
+  },
+  {
+    "id": "tf_footpads_on_the_road", "title": "Footpads on the Wilkes Road", "giver": "tf_constable_greene", "requires": ["tf_gone_down_the_wilkes"], "min_level": 4,
+    "objectives": [
+      { "type": "kill", "target": "minecraft:pillager", "count": 6, "label": "Wilkes Road Footpads slain",
+        "spawn": { "entity": "minecraft:pillager", "name": "Wilkes Road Footpad", "at": "xz:9620,-4776", "level": 5 } },
+      { "type": "collect", "target": "corinthio:tf_stolen_parcel", "count": 5, "from": "minecraft:pillager", "chance": 0.6, "label": "Stolen Parcels" }
+    ],
+    "rewards": { "choice": ["rawhide_jerkin_fox", "homespun_robe_owl", "ring_knit_hauberk_ox", "iron_dirk_fox", "iron_longsword_ox"], "xp": 320, "items": [ { "id": "corinthio:coin", "count": 40 } ], "rep": { "aquillar": 75 } }
+  },
+  {
+    "id": "tf_a_tory_seal", "title": "A Tory Seal", "giver": "tf_constable_greene", "turn_in": "tf_reeve_councill", "requires": ["tf_footpads_on_the_road"], "min_level": 5,
+    "objectives": [ { "type": "talk", "target": "tf_reeve_councill", "count": 1, "label": "Show the sealed letter to Reeve Councill" } ],
+    "rewards": { "xp": 90 }
+  },
+  {
+    "id": "tf_the_old_triplett_place", "title": "The Old Triplett Place", "giver": "tf_reeve_councill", "requires": ["tf_a_tory_seal"], "min_level": 6,
+    "objectives": [
+      { "type": "kill", "target": "minecraft:pillager|minecraft:vindicator", "count": 6, "label": "Tory raiders slain",
+        "spawn": { "entity": "minecraft:pillager", "name": "Tory Raider", "at": "xz:8830,-5714", "level": 7 } },
+      { "type": "kill", "target": "minecraft:vindicator", "count": 1, "label": "Cap'n Jory Riddle slain",
+        "spawn": { "entity": "minecraft:vindicator", "name": "Cap'n Jory Riddle", "at": "xz:8838,-5722", "level": 9, "health": 320, "scale": 1.15 } }
+    ],
+    "rewards": { "choice": ["holler_wardens_blade", "holler_seers_staff", "holler_cutthroats_dirk", "holler_signet"], "xp": 520, "items": [ { "id": "corinthio:coin", "count": 60 } ], "rep": { "aquillar": 150 } }
+  },
+  {
+    "id": "tf_bring_caleb_home", "title": "Bring Caleb Home", "giver": "tf_reeve_councill", "turn_in": "tf_widow_hardin", "requires": ["tf_the_old_triplett_place"], "min_level": 6,
+    "objectives": [
+      { "type": "escort", "target": "xz:8938,-5360", "radius": 10, "label": "Caleb Hardin brought to the Wilkes road",
+        "spawn": { "at": "xz:8826,-5706", "entity": "corinthio:npc", "health": 90, "name": "Caleb Hardin", "skin": "looks:saxon:1,2,4,1,2,0,0,1,0,0" },
+        "waves": [ { "count": 2, "entity": "minecraft:pillager", "level": 7, "name": "Riddle's Straggler" }, { "count": 2, "entity": "minecraft:wolf", "level": 6, "name": "Tory Hound" } ] }
+    ],
+    "rewards": { "choice": ["rawhide_boots_hawk", "homespun_slippers_wit", "ring_knit_greaves_endurance", "ridgewalker_boots"], "xp": 480, "items": [ { "id": "corinthio:coin", "count": 50 } ], "rep": { "aquillar": 100 } }
+  },
+  {
+    "id": "tf_ben_howards_hole", "title": "Ben Howard's Hole", "giver": "tf_reeve_councill", "requires": ["tf_bring_caleb_home"], "min_level": 12,
+    "objectives": [ { "type": "explore", "target": "xz:6174,-5746", "radius": 20, "label": "Find the mouth of Howard's Hole" } ],
+    "rewards": { "xp": 700, "items": [ { "id": "corinthio:coin", "count": 80 } ], "rep": { "aquillar": 150 } }
+  },
+  {
+    "id": "tf_word_to_eastwatch", "title": "Word to Eastwatch", "giver": "tf_reeve_councill", "turn_in": "eastwatch_general", "requires": ["tf_bring_caleb_home"], "min_level": 10,
+    "breadcrumb": true, "objectives": [],
+    "rewards": { "xp": 250, "rep": { "aquillar": 50 } }
+  },
+
+  {
+    "id": "tf_bad_blood", "title": "Bad Blood at the Mill", "giver": "tf_ezra_coffey", "turn_in": "tf_asa_moretz", "min_level": 4,
+    "objectives": [ { "type": "talk", "target": "tf_asa_moretz", "count": 1, "label": "Carry Ezra Coffey's complaint to Asa Moretz" } ],
+    "rewards": { "xp": 110 }
+  },
+  {
+    "id": "tf_ear_marks", "title": "Ear Marks", "giver": "tf_asa_moretz", "turn_in": "tf_reeve_councill", "requires": ["tf_bad_blood"], "excludes": ["tf_drovers_bill"], "min_level": 5,
+    "objectives": [ { "type": "collect", "target": "corinthio:tf_coffey_ear_notch", "count": 6, "from": "minecraft:hoglin", "chance": 0.5, "label": "Coffey-marked hog ears" } ],
+    "rewards": { "choice": ["hazel_ring", "copper_signet", "bramblewood_bracers"], "xp": 360, "items": [ { "id": "corinthio:coin", "count": 45 } ] }
+  },
+  {
+    "id": "tf_drovers_bill", "title": "The Drover's Bill", "giver": "tf_ezra_coffey", "turn_in": "tf_reeve_councill", "requires": ["tf_bad_blood"], "excludes": ["tf_ear_marks"], "min_level": 5,
+    "objectives": [
+      { "type": "kill", "target": "minecraft:pillager", "count": 4, "label": "Free Fork runners caught",
+        "spawn": { "entity": "minecraft:pillager", "name": "Free Fork Runner", "at": "xz:8682,-4942", "level": 6 } },
+      { "type": "collect", "target": "corinthio:tf_moretz_bill", "count": 1, "from": "minecraft:pillager", "chance": 0.4, "label": "A bill of sale with Asa's mark" }
+    ],
+    "rewards": { "choice": ["hazel_ring", "copper_signet", "bramblewood_bracers"], "xp": 360, "items": [ { "id": "corinthio:coin", "count": 45 } ], "rep": { "aquillar": 100 } }
+  },
+  {
+    "id": "tf_a_drovers_road", "title": "A Drover's Road", "giver": "tf_asa_moretz", "turn_in": "free_fork_innkeeper", "requires": ["tf_ear_marks"], "min_level": 12,
+    "breadcrumb": true, "objectives": [],
+    "rewards": { "xp": 250, "rep": { "ashen": 75 } }
+  },
+
+  {
+    "id": "tf_biscuit", "title": "Where's Biscuit?", "giver": "tf_pip_hartley", "min_level": 2,
+    "objectives": [
+      { "type": "kill", "target": "minecraft:hoglin", "count": 1, "label": "Ol' Ornery run off",
+        "spawn": { "entity": "minecraft:hoglin", "name": "Ol' Ornery", "at": "xz:7536,-4062", "level": 3, "health": 70 } },
+      { "type": "explore", "target": "xz:7536,-4062", "radius": 12, "label": "Find Biscuit in the bottoms" }
+    ],
+    "rewards": { "xp": 100, "items": [ { "id": "corinthio:coin", "count": 12 }, { "id": "minecraft:cookie", "count": 4 } ] }
+  },
+  {
+    "id": "tf_spider_silk", "title": "Granny's Simples", "giver": "tf_granny_liddy", "min_level": 3,
+    "objectives": [ { "type": "collect", "target": "corinthio:tf_cobweb_wad", "count": 6, "from": "minecraft:spider|minecraft:cave_spider", "chance": 0.6, "label": "Wads of spider silk" } ],
+    "rewards": { "xp": 160, "items": [ { "id": "corinthio:minor_healing_draught", "count": 4 }, { "id": "corinthio:coin", "count": 20 } ] }
+  },
+  {
+    "id": "tf_unquiet_ground", "title": "Unquiet Ground", "giver": "tf_parson_critcher", "min_level": 5,
+    "objectives": [ { "type": "defend", "target": "xz:7880,-5150", "radius": 14, "count": 75, "every": 20, "label": "Keep the burying ground",
+      "waves": [ { "count": 3, "entity": "minecraft:zombie", "level": 5, "name": "Restless Dead" }, { "count": 1, "entity": "minecraft:zombie", "level": 7, "name": "Old Deacon Shull" } ] } ],
+    "rewards": { "choice": ["chantry_mantle", "abbey_pauldrons", "wool_cloak"], "xp": 380, "items": [ { "id": "corinthio:coin", "count": 35 } ] }
+  },
+  {
+    "id": "tf_washs_fiddle", "title": "The Fiddle and the Footpad", "giver": "tf_wash_hicks", "min_level": 5,
+    "objectives": [
+      { "type": "kill", "target": "minecraft:pillager", "count": 1, "label": "Bascom the fiddle-thief slain",
+        "spawn": { "entity": "minecraft:pillager", "name": "Bascom the Fiddle-Thief", "at": "xz:9640,-4760", "level": 7, "health": 160 } },
+      { "type": "collect", "target": "corinthio:tf_wash_fiddle", "count": 1, "from": "minecraft:pillager", "chance": 0.35, "label": "Wash Hicks's fiddle" }
+    ],
+    "rewards": { "xp": 300, "items": [ { "id": "corinthio:coin", "count": 60 } ] }
+  },
+
+  {
+    "id": "tf_bounty_wolves", "title": "Bounty: Wolves on the Commons", "giver": "tf_constable_greene", "min_level": 4, "repeat": "daily",
+    "objectives": [ { "type": "kill", "target": "minecraft:wolf", "count": 8, "label": "Wolves killed" } ],
+    "rewards": { "xp": 220, "items": [ { "id": "corinthio:coin", "count": 30 } ], "rep": { "aquillar": 25 } }
+  },
+  {
+    "id": "tf_bounty_footpads", "title": "Bounty: Road Thieves", "giver": "tf_constable_greene", "requires": ["tf_footpads_on_the_road"], "min_level": 6, "repeat": "daily",
+    "objectives": [ { "type": "kill", "target": "minecraft:pillager", "count": 6, "label": "Footpads brought to justice" } ],
+    "rewards": { "xp": 300, "items": [ { "id": "corinthio:coin", "count": 40 } ], "rep": { "aquillar": 25 } }
+  }
+]

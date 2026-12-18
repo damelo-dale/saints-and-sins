@@ -1,0 +1,14 @@
+# Every Man His Own Market  (quest id: every_man_his_market, given by: jack_coin)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Here's how freedom works, $N. You've got something I want, I've got something you want, and nobody with a crown takes a cut. Bring me twelve pieces of leather and I'll pay you fair, more than fair. That's the market. That's liberty.
+
+And if Mother Commons asks, tell her the leather's mine because I paid for it.
+
+[progress]
+No leather, no deal. That's not tyranny, friend, that's arithmetic.
+
+[complete]
+Twelve hides, and here's your coin. See? Nobody forced anybody. Beautiful, isn't it?

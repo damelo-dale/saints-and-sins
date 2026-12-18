@@ -1,0 +1,16 @@
+# quest id: a_night_gluttony_remembers, given by: hierophant_vesper
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Last night you went drinking with an avatar of Gluttony. You do not remember. That is normal. He promised you that his strength would tear the whole Stone out of the Knob, roots and all, if you could find him an ox-cart to carry it in.
+
+You found one. You also stole Goodwife Emmet's ham, sang a song about her that I will not repeat, and left the cart somewhere near the old railway at Tweetsie. Find the cart. Apologise to Emmet. Replace the ham. Gluttony does not like to be kept waiting, but he likes it better than going hungry.
+
+[progress]
+The cart, the apology, the ham. Gluttony is getting peckish.
+
+[complete]
+Gluttony tried the Stone. He pulled until his veins stood out like ropes. The Stone did not move, he ate the ox-cart, and he went home to sleep it off.
+
+Brute strength will not do. But he enjoyed the evening, and he remembers you fondly, which with Gluttony is not always a good thing.

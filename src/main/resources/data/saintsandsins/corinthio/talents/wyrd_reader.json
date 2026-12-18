@@ -1,0 +1,35 @@
+{ "calling": "wyrd_reader", "trees": [
+    { "id": "wyrd_reader_warding", "name": "Warding", "icon": "minecraft:shield", "talents": [
+      { "id": "wyrd_reader_strong_eolh", "name": "Strong Eolh", "icon": "minecraft:shield", "tier": 1, "col": 1, "max": 5, "v": 4, "desc": "Rune of Eolh absorbs {v}% more.", "per_rank": {"ability":{"ids":["rune_of_eolh"],"heal":4}} },
+      { "id": "wyrd_reader_rune_cutter", "name": "Rune-Cutter", "icon": "minecraft:shears", "tier": 1, "col": 2, "max": 5, "v": 1, "desc": "Rune of Eolh costs {v} less Mana.", "per_rank": {"ability":{"ids":["rune_of_eolh"],"cost":-1}} },
+      { "id": "wyrd_reader_foresight", "name": "Foresight", "icon": "minecraft:ender_eye", "tier": 2, "col": 1, "max": 3, "v": 3, "desc": "Increases your Spirit by {v}%.", "per_rank": {"stat_pct":{"spirit":3}} },
+      { "id": "wyrd_reader_patient_weave", "name": "Patient Hand", "icon": "minecraft:string", "tier": 2, "col": 2, "max": 5, "v": 2, "desc": "Your heals are {v}% stronger.", "per_rank": {"ability":{"all":true,"heal":2}} },
+      { "id": "wyrd_reader_clear_sight", "name": "Clear Sight", "icon": "minecraft:glass", "tier": 3, "col": 1, "max": 3, "v": 2, "desc": "Increases your Intellect by {v}%.", "per_rank": {"stat_pct":{"intellect":2}} },
+      { "id": "wyrd_reader_need_rune", "name": "Need-Rune", "icon": "minecraft:lapis_lazuli", "tier": 4, "col": 1, "max": 3, "v": 10, "desc": "Reduces the cooldown of Rune of Nyd by {v} sec.", "per_rank": {"ability":{"ids":["rune_of_nyd"],"cooldown":-10}}, "requires": "wyrd_reader_clear_sight" },
+      { "id": "wyrd_reader_steady_hand", "name": "Steady Hand", "icon": "minecraft:clock", "tier": 5, "col": 1, "max": 3, "v": 1, "desc": "Increases your mana regeneration by {v} per 5 sec.", "per_rank": {"bonus":{"mp5":1}} },
+      { "id": "wyrd_reader_bent_thread", "name": "Bent Fate", "icon": "minecraft:amethyst_shard", "tier": 6, "col": 1, "max": 3, "v": 1, "desc": "Reduces the cooldown of The Wyrd Bends by {v} sec.", "per_rank": {"ability":{"ids":["wyrd_bends"],"cooldown":-1}} },
+      { "id": "wyrd_reader_t_norns_shield", "name": "Norns' Shield", "icon": "minecraft:netherite_chestplate", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Norns' Shield: a great ward that soaks up harm for everyone near you.", "per_rank": {}, "requires": "wyrd_reader_bent_thread", "grants": "norns_shield" }
+    ] },
+    { "id": "wyrd_reader_weaving", "name": "Lots", "icon": "minecraft:string", "talents": [
+      { "id": "wyrd_reader_quick_weave", "name": "Quick Cast", "icon": "minecraft:string", "tier": 1, "col": 1, "max": 5, "v": 0.1, "desc": "Cast the Lots casts {v} sec faster.", "per_rank": {"ability":{"ids":["weave_the_wyrd"],"cast":-0.1}} },
+      { "id": "wyrd_reader_strong_thread", "name": "Long Years", "icon": "minecraft:white_wool", "tier": 1, "col": 2, "max": 5, "v": 4, "desc": "Spoken Years heals {v}% more.", "per_rank": {"ability":{"ids":["thread_of_life"],"heal":4}} },
+      { "id": "wyrd_reader_holy_rune", "name": "Holy Rune", "icon": "minecraft:end_rod", "tier": 2, "col": 1, "max": 3, "v": 1, "desc": "Your holy spells have {v}% more chance to critically strike.", "per_rank": {"ability":{"school":"holy","crit":1}} },
+      { "id": "wyrd_reader_long_life", "name": "Long Life", "icon": "minecraft:golden_apple", "tier": 2, "col": 2, "max": 5, "v": 3, "desc": "Cast the Lots heals {v}% more.", "per_rank": {"ability":{"ids":["weave_the_wyrd"],"heal":3}} },
+      { "id": "wyrd_reader_sound_mind", "name": "Sound Mind", "icon": "minecraft:book", "tier": 3, "col": 1, "max": 3, "v": 2, "desc": "Increases your spell power by {v}.", "per_rank": {"bonus":{"spell_power":2}} },
+      { "id": "wyrd_reader_wide_web", "name": "Wide Doom", "icon": "minecraft:cobweb", "tier": 4, "col": 1, "max": 3, "v": 2, "desc": "Spoken Years costs {v} less Mana.", "per_rank": {"ability":{"ids":["thread_of_life"],"cost":-2}}, "requires": "wyrd_reader_sound_mind" },
+      { "id": "wyrd_reader_long_sight", "name": "Long Sight", "icon": "minecraft:spyglass", "tier": 5, "col": 1, "max": 3, "v": 2, "desc": "Increases your Spirit by {v}%.", "per_rank": {"stat_pct":{"spirit":2}} },
+      { "id": "wyrd_reader_whole_cloth", "name": "Full Reading", "icon": "minecraft:white_carpet", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "Your heals are {v}% stronger.", "per_rank": {"ability":{"all":true,"heal":2}} },
+      { "id": "wyrd_reader_t_spin_again", "name": "Second Casting", "icon": "minecraft:loom", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Second Casting: cast the lots again for a friend and heal them greatly.", "per_rank": {}, "requires": "wyrd_reader_whole_cloth", "grants": "spin_again" }
+    ] },
+    { "id": "wyrd_reader_doom", "name": "Doom", "icon": "minecraft:wither_rose", "talents": [
+      { "id": "wyrd_reader_thorns_point", "name": "Thorn's Point", "icon": "minecraft:sweet_berries", "tier": 1, "col": 1, "max": 5, "v": 4, "desc": "Rune of Thorn deals {v}% more damage.", "per_rank": {"ability":{"ids":["rune_of_thorn"],"damage":4}} },
+      { "id": "wyrd_reader_dark_runes", "name": "Dark Runes", "icon": "minecraft:ink_sac", "tier": 1, "col": 2, "max": 5, "v": 2, "desc": "Your shadow spells deal {v}% more damage.", "per_rank": {"ability":{"school":"shadow","damage":2}} },
+      { "id": "wyrd_reader_read_aloud", "name": "Read Aloud", "icon": "minecraft:writable_book", "tier": 2, "col": 1, "max": 3, "v": 5, "desc": "Doom-Saying deals {v}% more damage.", "per_rank": {"ability":{"ids":["doom_saying"],"damage":5}} },
+      { "id": "wyrd_reader_sharp_doom", "name": "Sharp Doom", "icon": "minecraft:flint", "tier": 2, "col": 2, "max": 5, "v": 1, "desc": "Your shadow spells have {v}% more chance to critically strike.", "per_rank": {"ability":{"school":"shadow","crit":1}} },
+      { "id": "wyrd_reader_wider_web", "name": "Wider Still", "icon": "minecraft:cobweb", "tier": 3, "col": 1, "max": 3, "v": 3, "desc": "Reduces the cooldown of What Must Be by {v} sec.", "per_rank": {"ability":{"ids":["web_of_wyrd"],"cooldown":-3}} },
+      { "id": "wyrd_reader_written", "name": "Written", "icon": "minecraft:paper", "tier": 4, "col": 1, "max": 3, "v": 1, "desc": "Increases your chance to hit with spells by {v}%.", "per_rank": {"bonus":{"spell_hit":1}}, "requires": "wyrd_reader_wider_web" },
+      { "id": "wyrd_reader_weird_sisters", "name": "Weird Sisters", "icon": "minecraft:soul_lantern", "tier": 5, "col": 1, "max": 3, "v": 2, "desc": "Increases your Intellect by {v}%.", "per_rank": {"stat_pct":{"intellect":2}} },
+      { "id": "wyrd_reader_what_must_come", "name": "What Must Come", "icon": "minecraft:wither_skeleton_skull", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "All your abilities deal {v}% more damage.", "per_rank": {"ability":{"all":true,"damage":2}} },
+      { "id": "wyrd_reader_t_wyrd_bith_ful_araed", "name": "Wyrd Bith Ful Araed", "icon": "minecraft:wither_rose", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Wyrd Bith Ful Araed: doom falls on every enemy near your target.", "per_rank": {}, "requires": "wyrd_reader_what_must_come", "grants": "wyrd_bith_ful_araed" }
+    ] }
+] }

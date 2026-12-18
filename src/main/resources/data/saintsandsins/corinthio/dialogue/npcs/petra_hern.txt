@@ -1,0 +1,5 @@
+# Lady Petra Hern, House Hern of Aquillar  (npc id: petra_hern)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+Good day, $N. Whatever my cousin Simon has asked of you, consider that a realm which only builds walls soon has nothing left worth guarding.

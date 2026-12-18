@@ -1,0 +1,75 @@
+[
+  {
+    "id": "rightwise_born", "title": "Rightwise Born", "giver": "simon_hern", "faction": "aquillar",
+    "requires": ["the_knob_split"], "min_level": 3,
+    "objectives": [
+      { "type": "talk", "target": "hob_slowfoot", "count": 1, "label": "Collect the Hern Rolls from Hob Slowfoot" },
+      { "type": "explore", "target": "36.2275,-81.6930", "radius": 20, "label": "Read the words cut in the Stone" }
+    ],
+    "rewards": { "choice": ["homespun_robe_owl", "rawhide_jerkin_fox", "rawhide_jerkin_owl", "ring_knit_hauberk_ox", "ring_knit_hauberk_raven"], "xp": 100, "items": [ { "id": "corinthio:coin", "count": 60 } ], "rep": { "aquillar": 250 } }
+  },
+  {
+    "id": "guard_the_claim", "title": "Guard the Claim", "giver": "simon_hern", "faction": "aquillar",
+    "requires": ["rightwise_born"], "min_level": 8,
+    "objectives": [ { "type": "kill", "count": 5, "label": "Ashen firebrands driven off",
+      "spawn": { "entity": "minecraft:pillager", "name": "Ashen Firebrand", "at": "36.22745,-81.69290", "level": 9 } } ],
+    "rewards": { "xp": 160, "items": [ { "id": "corinthio:chainmail_of_the_watch", "count": 1 } ], "rep": { "aquillar": 300, "ashen": -100 } }
+  },
+  {
+    "id": "lady_of_the_court", "title": "The Lady of the Court", "giver": "petra_hern", "faction": "aquillar",
+    "requires": ["guard_the_claim"], "min_level": 15,
+    "objectives": [
+      { "type": "kill", "count": 3, "label": "Lady Morrow's footmen",
+        "spawn": { "entity": "minecraft:vindicator", "name": "Morrow Footman", "at": "36.1495,-81.6935", "level": 16 } },
+      { "type": "collect", "target": "corinthio:drake_scale_button", "count": 3, "label": "Drake-scale buttons", "from": "minecraft:vindicator", "chance": 1 },
+      { "type": "kill", "count": 1, "label": "Lady Wyvetta Morrow, in her true shape",
+        "spawn": { "entity": "minecraft:ravager", "name": "Lady Wyvetta Morrow", "at": "36.1497,-81.6930", "level": 17, "health": 700, "scale": 1.2 } }
+    ],
+    "rewards": { "xp": 240, "items": [ { "id": "corinthio:hazel_ring", "count": 1 }, { "id": "corinthio:coin", "count": 300 } ],
+      "rep": { "aquillar": 400, "sons_of_st_george": 150 } }
+  },
+  {
+    "id": "tourney_of_claimants", "title": "The Tourney of Claimants", "giver": "simon_hern", "faction": "aquillar",
+    "requires": ["lady_of_the_court"], "excludes": ["crowned_by_the_commons"], "min_level": 21,
+    "objectives": [
+      { "type": "kill", "count": 1, "label": "Sir Roderic the Unhorsed defeated",
+        "spawn": { "entity": "minecraft:vindicator", "name": "Sir Roderic the Unhorsed", "at": "36.1345,-81.6775", "level": 23, "health": 500 } },
+      { "type": "kill", "count": 1, "label": "Sir Malbry of the Long Bow defeated",
+        "spawn": { "entity": "minecraft:pillager", "name": "Sir Malbry of the Long Bow", "at": "36.1352,-81.6768", "level": 23, "health": 450 } }
+    ],
+    "rewards": { "choice": ["silvered_longsword_ox", "silvered_dirk_fox", "witch_hazel_staff_owl", "silvered_maul_might"], "xp": 320, "items": [ { "id": "corinthio:coin", "count": 600 } ], "rep": { "aquillar": 450, "ashen": -150, "wheel": -150 } }
+  },
+  {
+    "id": "crowned_by_the_commons", "title": "Crowned by the Commons", "giver": "petra_hern", "faction": "aquillar",
+    "requires": ["lady_of_the_court"], "excludes": ["tourney_of_claimants"], "min_level": 21,
+    "objectives": [
+      { "type": "explore", "target": "36.2095,-81.7785", "radius": 40, "label": "Hear the valley folk at the Vale of the Cross" },
+      { "type": "talk", "target": "mother_commons", "count": 1, "label": "Ask Mother Commons" },
+      { "type": "talk", "target": "goodwife_emmet", "count": 1, "label": "Ask Goodwife Emmet" },
+      { "type": "talk", "target": "shepherd_tobias", "count": 1, "label": "Ask Shepherd Tobias" }
+    ],
+    "rewards": { "choice": ["hedgeweave_sash_owl", "ridgehide_belt_fox", "ridgehide_belt_owl", "brigand_girdle_ox", "brigand_girdle_raven"], "xp": 320, "items": [ { "id": "corinthio:coin", "count": 400 } ], "rep": { "aquillar": 450, "ashen": 150, "wheel": -100 } }
+  },
+  {
+    "id": "the_rightwise_king", "title": "The Rightwise King", "giver": "simon_hern", "faction": "aquillar",
+    "requires": ["tourney_of_claimants"], "min_level": 30,
+    "objectives": [
+      { "type": "kill", "count": 6, "label": "Jack Coin's powder-monkeys stopped",
+        "spawn": { "entity": "minecraft:pillager", "name": "Powder-Monkey", "at": "36.22755,-81.69290", "level": 30 } },
+      { "type": "explore", "target": "36.2275,-81.6930", "radius": 12, "label": "Stand at Lord Simon's side as he draws the sword" }
+    ],
+    "rewards": { "xp": 450, "items": [ { "id": "corinthio:crownwarden_greathelm", "count": 1 }, { "id": "corinthio:coin", "count": 2000 } ],
+      "rep": { "aquillar": 1000, "sons_of_st_george": 250, "wheel": -500, "ashen": -500 } }
+  },
+  {
+    "id": "the_rightwise_queen", "title": "The Rightwise Queen", "giver": "petra_hern", "faction": "aquillar",
+    "requires": ["crowned_by_the_commons"], "min_level": 30,
+    "objectives": [
+      { "type": "kill", "count": 1, "label": "Captain Vane of the Wheel-Guard defeated",
+        "spawn": { "entity": "minecraft:vindicator", "name": "Captain Vane of the Wheel-Guard", "at": "36.22755,-81.69290", "level": 32, "health": 2200 } },
+      { "type": "explore", "target": "36.2275,-81.6930", "radius": 12, "label": "Stand at Lady Petra's side as she draws the sword" }
+    ],
+    "rewards": { "xp": 450, "items": [ { "id": "corinthio:circlet_of_the_commons", "count": 1 }, { "id": "corinthio:coin", "count": 2000 } ],
+      "rep": { "aquillar": 1000, "ashen": 100, "wheel": -500 } }
+  }
+]

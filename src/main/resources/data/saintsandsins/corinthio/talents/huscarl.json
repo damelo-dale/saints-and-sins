@@ -1,0 +1,35 @@
+{ "calling": "huscarl", "trees": [
+    { "id": "huscarl_dane_axe", "name": "Dane-Axe", "icon": "minecraft:iron_axe", "talents": [
+      { "id": "huscarl_deep_hew", "name": "Deep Hew", "icon": "minecraft:iron_axe", "tier": 1, "col": 1, "max": 5, "v": 4, "desc": "Hew deals {v}% more damage.", "per_rank": {"ability":{"ids":["hew"],"damage":4}} },
+      { "id": "huscarl_two_hands", "name": "Two Hands", "icon": "minecraft:iron_ingot", "tier": 1, "col": 2, "max": 5, "v": 2, "desc": "Increases your Strength by {v}%.", "per_rank": {"stat_pct":{"strength":2}} },
+      { "id": "huscarl_axe_skill", "name": "Axe Skill", "icon": "minecraft:grindstone", "tier": 2, "col": 1, "max": 3, "v": 1, "desc": "Increases your critical strike chance with abilities by {v}%.", "per_rank": {"ability":{"all":true,"crit":1}} },
+      { "id": "huscarl_wide_swing", "name": "Wide Swing", "icon": "minecraft:netherite_axe", "tier": 2, "col": 2, "max": 5, "v": 5, "desc": "Cleave the Line deals {v}% more damage.", "per_rank": {"ability":{"ids":["cleave_the_line"],"damage":5}} },
+      { "id": "huscarl_hungry_axe", "name": "Hungry Axe", "icon": "minecraft:rotten_flesh", "tier": 3, "col": 1, "max": 3, "v": 1, "desc": "Hew costs {v} less Fury.", "per_rank": {"ability":{"ids":["hew"],"cost":-1}} },
+      { "id": "huscarl_split_helms", "name": "Split Helms", "icon": "minecraft:iron_helmet", "tier": 4, "col": 1, "max": 3, "v": 5, "desc": "Helm-Splitter has {v}% more chance to critically strike.", "per_rank": {"ability":{"ids":["helm_splitter"],"crit":5}}, "requires": "huscarl_hungry_axe" },
+      { "id": "huscarl_battle_hardened", "name": "Battle-Hardened", "icon": "minecraft:cooked_beef", "tier": 5, "col": 1, "max": 3, "v": 4, "desc": "Increases your attack power by {v}.", "per_rank": {"bonus":{"attack_power":4}} },
+      { "id": "huscarl_weregild", "name": "Weregild", "icon": "minecraft:gold_ingot", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "All your abilities deal {v}% more damage.", "per_rank": {"ability":{"all":true,"damage":2}} },
+      { "id": "huscarl_t_wyrd_of_hastings", "name": "Wyrd of Hastings", "icon": "minecraft:netherite_axe", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Wyrd of Hastings: a last great blow that strikes every enemy around you.", "per_rank": {}, "requires": "huscarl_weregild", "grants": "wyrd_of_hastings" }
+    ] },
+    { "id": "huscarl_shield_wall", "name": "Shield-Wall", "icon": "minecraft:shield", "talents": [
+      { "id": "huscarl_linden_shield", "name": "Linden Shield", "icon": "minecraft:shield", "tier": 1, "col": 1, "max": 5, "v": 15, "desc": "Increases your armor by {v}.", "per_rank": {"bonus":{"armor":15}} },
+      { "id": "huscarl_thick_necked", "name": "Thick-Necked", "icon": "minecraft:cooked_porkchop", "tier": 1, "col": 2, "max": 5, "v": 2, "desc": "Increases your Stamina by {v}%.", "per_rank": {"stat_pct":{"stamina":2}} },
+      { "id": "huscarl_locked_rims", "name": "Locked Rims", "icon": "minecraft:oak_planks", "tier": 2, "col": 1, "max": 3, "v": 1, "desc": "Increases your chance to block by {v}%.", "per_rank": {"bonus":{"block":1}} },
+      { "id": "huscarl_unyielding", "name": "Unyielding", "icon": "minecraft:iron_bars", "tier": 2, "col": 2, "max": 5, "v": 2, "desc": "Increases your Defense by {v}.", "per_rank": {"bonus":{"defense":2}} },
+      { "id": "huscarl_firm_mind", "name": "Firm Mind", "icon": "minecraft:book", "tier": 3, "col": 1, "max": 3, "v": 10, "desc": "Maldon Stand absorbs {v}% more.", "per_rank": {"ability":{"ids":["maldon_stand"],"heal":10}} },
+      { "id": "huscarl_heart_the_bolder", "name": "Heart the Bolder", "icon": "minecraft:totem_of_undying", "tier": 4, "col": 1, "max": 3, "v": 10, "desc": "Reduces the cooldown of Maldon Stand by {v} sec.", "per_rank": {"ability":{"ids":["maldon_stand"],"cooldown":-10}}, "requires": "huscarl_firm_mind" },
+      { "id": "huscarl_byrnie", "name": "Byrnie", "icon": "minecraft:chainmail_chestplate", "tier": 5, "col": 1, "max": 3, "v": 1, "desc": "Increases your chance to parry by {v}%.", "per_rank": {"bonus":{"parry":1}} },
+      { "id": "huscarl_hearth_guard", "name": "Hearth Guard", "icon": "minecraft:campfire", "tier": 6, "col": 1, "max": 3, "v": 1, "desc": "Increases your health regeneration by {v}.", "per_rank": {"bonus":{"health_regen":1}} },
+      { "id": "huscarl_t_unbroken_wall", "name": "Unbroken Wall", "icon": "minecraft:cobblestone_wall", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Unbroken Wall: you and every ally near you are shielded from harm.", "per_rank": {}, "requires": "huscarl_hearth_guard", "grants": "unbroken_wall" }
+    ] },
+    { "id": "huscarl_mead_hall", "name": "Mead-Hall", "icon": "minecraft:honey_bottle", "talents": [
+      { "id": "huscarl_boasting", "name": "Boasting", "icon": "minecraft:goat_horn", "tier": 1, "col": 1, "max": 5, "v": 2, "desc": "Increases your Stamina by {v}%.", "per_rank": {"stat_pct":{"stamina":2}} },
+      { "id": "huscarl_gold_friend", "name": "Gold-Friend", "icon": "minecraft:gold_nugget", "tier": 1, "col": 2, "max": 5, "v": 2, "desc": "Reduces the cooldown of Ring-Giver's Oath by {v} sec.", "per_rank": {"ability":{"ids":["ring_givers_oath"],"cooldown":-2}} },
+      { "id": "huscarl_far_throw", "name": "Far Throw", "icon": "minecraft:stone_axe", "tier": 2, "col": 1, "max": 3, "v": 5, "desc": "Hurl the Francisca deals {v}% more damage.", "per_rank": {"ability":{"ids":["hurl_the_francisca"],"damage":5}} },
+      { "id": "huscarl_mead_courage", "name": "Mead-Courage", "icon": "minecraft:honey_bottle", "tier": 2, "col": 2, "max": 5, "v": 1, "desc": "Increases your critical strike chance by {v}%.", "per_rank": {"bonus":{"crit":1}} },
+      { "id": "huscarl_loud_cry", "name": "Loud Cry", "icon": "minecraft:bell", "tier": 3, "col": 1, "max": 3, "v": 3, "desc": "Reduces the cooldown of \"Out! Out!\" by {v} sec.", "per_rank": {"ability":{"ids":["out_out"],"cooldown":-3}} },
+      { "id": "huscarl_scops_praise", "name": "Scop's Praise", "icon": "minecraft:writable_book", "tier": 4, "col": 1, "max": 3, "v": 2, "desc": "Increases your Agility by {v}%.", "per_rank": {"stat_pct":{"agility":2}}, "requires": "huscarl_loud_cry" },
+      { "id": "huscarl_oath_bound", "name": "Oath-Bound", "icon": "minecraft:chain", "tier": 5, "col": 1, "max": 3, "v": 1, "desc": "Increases your chance to hit by {v}%.", "per_rank": {"bonus":{"hit":1}} },
+      { "id": "huscarl_lords_favour", "name": "Lord's Favour", "icon": "minecraft:golden_helmet", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "Increases your Strength by {v}%.", "per_rank": {"stat_pct":{"strength":2}} },
+      { "id": "huscarl_t_ring_givers_gift", "name": "Ring-Giver's Gift", "icon": "minecraft:gold_ingot", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Ring-Giver's Gift: fills you with Fury and strength for a short while.", "per_rank": {}, "requires": "huscarl_lords_favour", "grants": "ring_givers_gift" }
+    ] }
+] }

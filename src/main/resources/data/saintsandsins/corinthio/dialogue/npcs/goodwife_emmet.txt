@@ -1,0 +1,5 @@
+# Goodwife Emmet, Granary Keeper  (npc id: goodwife_emmet)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+Summer's for working, $N, and winter's for eating what you worked for. Some folk only learn the second half too late.

@@ -1,0 +1,16 @@
+# quest id: the_knob_split, given by: shepherd_tobias
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Three nights back the ground shook and Howard's Knob split down the middle like a loaf. I was up there with the ewes, $N. I saw a light come out of the crack, and when it faded there was a great stone standing where none stood before, with a sword stuck in it to the hilt.
+
+Nobody in Boone believes me. Why would they, after the wolf business? Go up the Knob and see for yourself. There's a hermit lives up there, Brother Silas. He'll tell you I'm not lying. This time.
+
+[progress]
+Up the Knob, north of town. Follow the goats.
+
+[complete]
+So the shepherd boy sent you. Well, he is telling the truth, for once in his life. There it stands.
+
+The words on it read: "Whoso pulleth out this sword of this stone is rightwise born King of all Corinthio." Every fool in the realm will be up this hill by Sunday. Most of them already are.

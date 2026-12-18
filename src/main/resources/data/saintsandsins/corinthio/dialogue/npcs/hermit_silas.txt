@@ -1,0 +1,6 @@
+# Brother Silas, Hermit of the Knob
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[greeting]
+Forty years I have prayed on this knob, $N, and in forty years nobody climbed it but goats and courting couples. Now the whole realm comes up the path with a crowbar. Mind the Stone. It minds you.

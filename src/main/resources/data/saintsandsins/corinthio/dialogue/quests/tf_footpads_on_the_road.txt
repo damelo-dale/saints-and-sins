@@ -1,0 +1,14 @@
+# Footpads on the Wilkes Road  (quest id: tf_footpads_on_the_road, given by: tf_constable_greene)
+
+[offer]
+The Hardin cart. I knew it. There's a crew working the Wilkes road below Eastwatch, cutting traces and taking whatever rides behind the horse. They've grown bold since the Knob split and half the garrison went up the hill to stare at it.
+
+Thin them out for me. And they've been taking parcels off every carter on that road, so bring back what you find. Half this town has a letter or a bolt of cloth in some footpad's sack.
+
+[progress]
+Still breathing on the Wilkes road, are they?
+
+[complete]
+Good work. Now look at this. One of those parcels was never a carter's. Oilcloth, a wax seal with a crowned oak, and a hand I don't know.
+
+Footpads don't carry sealed letters. Somebody is paying them.

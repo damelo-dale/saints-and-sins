@@ -1,0 +1,17 @@
+# build output and Gradle caches
+build/
+.gradle/
+out/
+bin/
+*.class
+# local game folders (saves, logs, screenshots, previews)
+run/
+run-preview/
+logs/
+# release archives live on the GitHub release page
+share/
+*.zip
+# editor files
+.idea/
+*.iml
+.vscode/

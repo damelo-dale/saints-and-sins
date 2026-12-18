@@ -1,0 +1,14 @@
+# The Old Triplett Place  (quest id: tf_the_old_triplett_place, given by: tf_reeve_councill)
+
+[offer]
+The Triplett homestead sits in a cove south-east of Hern Hall, below the Wilkes road. Good bottom land, and nobody's farmed it in six years. A fine place to keep a stolen boy.
+
+Their captain calls himself Jory Riddle. I don't care what he calls himself. Clear the place out and put him in the ground, and look for the Hardin boy while you're there. If Caleb's alive, he'll be in the house or the springhouse.
+
+[progress]
+Is Riddle dead? Then what are you doing here?
+
+[complete]
+Riddle's dead and you found the boy. The widow will light a candle for you every Sunday until you are old, $N, and she'll mean it.
+
+There's more to this than a gang of footpads, though. I'll want you again. First, get that boy home.

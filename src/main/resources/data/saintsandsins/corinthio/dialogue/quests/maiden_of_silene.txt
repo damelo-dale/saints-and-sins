@@ -1,0 +1,14 @@
+# The Maiden of Silene  (quest id: maiden_of_silene, given by: brother_aldric)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+You know the story. The town of Silene fed a dragon two sheep a day, then their children, until St. George rode in and ended it. What the story does not say is that the dragon left a brood.
+
+It says the serpent's children crept into the dark and took the shape of crawling things. Destroy eight of these spiders, $N, and bring the Order one step closer to finishing what our patron began.
+
+[progress]
+The brood still breeds. Why are you standing here?
+
+[complete]
+Eight fewer of the serpent's spawn. St. George would be satisfied, though he'd not say so. Neither will I.

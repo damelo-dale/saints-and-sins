@@ -1,0 +1,14 @@
+# quest id: clean_hands, given by: hierophant_vesper
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Pride has never broken a law where anyone could see. He would like that to remain true, so he will not be delivering this letter himself.
+
+It is anonymous. It tells Lord Simon that his cousin Petra has been meeting the Wheel in secret. It is beautifully written, perfectly punctuated, and entirely a lie. Pride would like it in Simon's hand by sundown. Pride would also like you to say you found it on the road.
+
+[progress]
+Lord Simon. The letter. "Found it on the road."
+
+[complete]
+Simon read it twice, went white, and shouted for his cousin. Pride is delighted, although he would never say so, and has sent you a book. He says it is a gift between friends. He does not have friends.

@@ -1,0 +1,14 @@
+# quest id: the_iron_chair, given by: jack_coin
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Here's something to make a free man spit. There's a company, the Iron Chair, and they've got a royal charter saying nobody digs, sells or melts iron in Corinthio but them. A monopoly granted by a crown. Prices doubled overnight. Can't buy a nail without kissing a Hern ring.
+
+Their assayers are camped near Tweetsie, weighing everyone's ore and taxing it. Run them off and bring me their charter. I want to frame it. Then I'll burn the frame.
+
+[progress]
+Near the railhead at Tweetsie. Charter's in one of their satchels.
+
+[complete]
+"By royal grant." Look at that wax. Look at that ribbon! We'll read it out at the market and then we'll set it on fire, and everybody will buy iron from whoever they please. That's freedom, $N. Smells like burning paper.

@@ -1,0 +1,14 @@
+# quest id: coin_of_the_realm, given by: jack_coin
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+That's crown steel, $N. The finest in the realm. And every scrap of it belongs to whoever picked it up off the Knob, which happens to be us. Take the pieces to Mags Pennywhistle. She'll pay by the ounce, and she'll sell it on by the ounce, and every free hand in Corinthio can own a bit of the sword that was going to rule them.
+
+That's the joke. That's the whole joke.
+
+[progress]
+Mags will haggle. Let her think she's won.
+
+[complete]
+Sold! Every crumb. Some fellow in Banner Elk bought a pommel-chip for a wedding ring. The crown's sword, on a cobbler's finger. Here's your share, and the best piece; I had it hammered into a shiv. A fitting thing for a free hand.

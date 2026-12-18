@@ -1,0 +1,16 @@
+# quest id: what_if, given by: hierophant_vesper
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Lust has a request, $N. I apologise in advance.
+
+He would like three apples. Shiny ones. He will not say why. When I asked, he leaned in very close and said "what if" about a dozen times, then raised his eyebrows. Then he described what the apples might "get up to". I have bathed twice since.
+
+The restless dead seem to carry such apples in their pockets. Do not ask me why either.
+
+[progress]
+Shiny apples. Do not polish them yourself. Lust will know.
+
+[complete]
+Lust took them, held them up to the light, and said "what if..." in a tone I will hear in my dreams. Then he winked at you. Take the money and do not think about it. That is my advice for most things concerning Lust.

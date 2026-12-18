@@ -1,0 +1,35 @@
+{ "calling": "anchorite", "trees": [
+    { "id": "anchorite_light", "name": "Light", "icon": "minecraft:glowstone_dust", "talents": [
+      { "id": "anchorite_bright_vision", "name": "Bright Vision", "icon": "minecraft:glowstone_dust", "tier": 1, "col": 1, "max": 5, "v": 0.1, "desc": "Vision of Light casts {v} sec faster.", "per_rank": {"ability":{"ids":["vision_of_light"],"cast":-0.1}} },
+      { "id": "anchorite_holy_fire", "name": "Holy Fire", "icon": "minecraft:blaze_powder", "tier": 1, "col": 2, "max": 5, "v": 2, "desc": "Your holy spells deal {v}% more damage.", "per_rank": {"ability":{"school":"holy","damage":2}} },
+      { "id": "anchorite_radiance", "name": "Radiance", "icon": "minecraft:end_rod", "tier": 2, "col": 1, "max": 3, "v": 1, "desc": "Your holy spells have {v}% more chance to critically strike.", "per_rank": {"ability":{"school":"holy","crit":1}} },
+      { "id": "anchorite_desert_sun", "name": "Desert Sun", "icon": "minecraft:sand", "tier": 2, "col": 2, "max": 5, "v": 5, "desc": "Desert Wind deals {v}% more damage.", "per_rank": {"ability":{"ids":["desert_wind"],"damage":5}} },
+      { "id": "anchorite_lit_cell", "name": "Lit Cell", "icon": "minecraft:candle", "tier": 3, "col": 1, "max": 3, "v": 1, "desc": "Vision of Light costs {v} less Mana.", "per_rank": {"ability":{"ids":["vision_of_light"],"cost":-1}} },
+      { "id": "anchorite_rapture", "name": "Rapture", "icon": "minecraft:nether_star", "tier": 4, "col": 1, "max": 3, "v": 5, "desc": "Ecstasy has {v}% more chance to critically strike.", "per_rank": {"ability":{"ids":["ecstasy"],"crit":5}}, "requires": "anchorite_lit_cell" },
+      { "id": "anchorite_illumined", "name": "Illumined", "icon": "minecraft:glowstone", "tier": 5, "col": 1, "max": 3, "v": 2, "desc": "Increases your Intellect by {v}%.", "per_rank": {"stat_pct":{"intellect":2}} },
+      { "id": "anchorite_uncreated_light", "name": "Uncreated Light", "icon": "minecraft:beacon", "tier": 6, "col": 1, "max": 3, "v": 4, "desc": "Ecstasy deals {v}% more damage.", "per_rank": {"ability":{"ids":["ecstasy"],"damage":4}} },
+      { "id": "anchorite_t_showings", "name": "Showings", "icon": "minecraft:beacon", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Showings: a vision of light poured out on everything near your target.", "per_rank": {}, "requires": "anchorite_uncreated_light", "grants": "showings" }
+    ] },
+    { "id": "anchorite_dark_night", "name": "Dark Night", "icon": "minecraft:ghast_tear", "talents": [
+      { "id": "anchorite_deep_grief", "name": "Deep Grief", "icon": "minecraft:ghast_tear", "tier": 1, "col": 1, "max": 5, "v": 4, "desc": "Lamentation deals {v}% more damage.", "per_rank": {"ability":{"ids":["lamentation"],"damage":4}} },
+      { "id": "anchorite_night_prayers", "name": "Night Prayers", "icon": "minecraft:ink_sac", "tier": 1, "col": 2, "max": 5, "v": 2, "desc": "Your shadow spells deal {v}% more damage.", "per_rank": {"ability":{"school":"shadow","damage":2}} },
+      { "id": "anchorite_bitter_tears", "name": "Bitter Tears", "icon": "minecraft:spider_eye", "tier": 2, "col": 1, "max": 3, "v": 1, "desc": "Your shadow spells have {v}% more chance to critically strike.", "per_rank": {"ability":{"school":"shadow","crit":1}} },
+      { "id": "anchorite_sackcloth", "name": "Sackcloth", "icon": "minecraft:leather", "tier": 2, "col": 2, "max": 5, "v": 2, "desc": "Increases your Stamina by {v}%.", "per_rank": {"stat_pct":{"stamina":2}} },
+      { "id": "anchorite_long_lament", "name": "Long Lament", "icon": "minecraft:clock", "tier": 3, "col": 1, "max": 3, "v": 1, "desc": "Lamentation costs {v} less Mana.", "per_rank": {"ability":{"ids":["lamentation"],"cost":-1}} },
+      { "id": "anchorite_window_stare", "name": "Window Stare", "icon": "minecraft:glass_pane", "tier": 4, "col": 1, "max": 3, "v": 2, "desc": "Reduces the cooldown of Squint Window by {v} sec.", "per_rank": {"ability":{"ids":["squint_window"],"cooldown":-2}}, "requires": "anchorite_long_lament" },
+      { "id": "anchorite_hollow_eyes", "name": "Hollow Eyes", "icon": "minecraft:ender_pearl", "tier": 5, "col": 1, "max": 3, "v": 2, "desc": "Increases your spell power by {v}.", "per_rank": {"bonus":{"spell_power":2}} },
+      { "id": "anchorite_unknowing", "name": "Unknowing", "icon": "minecraft:gray_wool", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "All your abilities deal {v}% more damage.", "per_rank": {"ability":{"all":true,"damage":2}} },
+      { "id": "anchorite_t_dark_cloud", "name": "Dark Cloud", "icon": "minecraft:gray_wool", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Dark Cloud: a cloud of darkness that grieves every enemy within it.", "per_rank": {}, "requires": "anchorite_unknowing", "grants": "dark_cloud" }
+    ] },
+    { "id": "anchorite_enclosure", "name": "Enclosure", "icon": "minecraft:stone_bricks", "talents": [
+      { "id": "anchorite_stone_walls", "name": "Stone Walls", "icon": "minecraft:stone_bricks", "tier": 1, "col": 1, "max": 5, "v": 10, "desc": "Increases your armor by {v}.", "per_rank": {"bonus":{"armor":10}} },
+      { "id": "anchorite_solitude", "name": "Solitude", "icon": "minecraft:candle", "tier": 1, "col": 2, "max": 5, "v": 3, "desc": "Increases your Spirit by {v}%.", "per_rank": {"stat_pct":{"spirit":3}} },
+      { "id": "anchorite_long_vigil", "name": "Long Vigil", "icon": "minecraft:clock", "tier": 2, "col": 1, "max": 3, "v": 5, "desc": "Reduces the cooldown of Vigil by {v} sec.", "per_rank": {"ability":{"ids":["vigil"],"cooldown":-5}} },
+      { "id": "anchorite_fasting", "name": "Fasting", "icon": "minecraft:bread", "tier": 2, "col": 2, "max": 5, "v": 1, "desc": "Increases your mana regeneration by {v} per 5 sec.", "per_rank": {"bonus":{"mp5":1}} },
+      { "id": "anchorite_all_manner_of_thing", "name": "All Manner of Thing", "icon": "minecraft:golden_apple", "tier": 3, "col": 1, "max": 3, "v": 8, "desc": "All Shall Be Well heals and absorbs {v}% more.", "per_rank": {"ability":{"ids":["all_shall_be_well"],"heal":8}} },
+      { "id": "anchorite_well_again", "name": "Well Again", "icon": "minecraft:glistering_melon_slice", "tier": 4, "col": 1, "max": 3, "v": 3, "desc": "Reduces the cooldown of All Shall Be Well by {v} sec.", "per_rank": {"ability":{"ids":["all_shall_be_well"],"cooldown":-3}}, "requires": "anchorite_all_manner_of_thing" },
+      { "id": "anchorite_rule_of_life", "name": "Rule of Life", "icon": "minecraft:book", "tier": 5, "col": 1, "max": 3, "v": 2, "desc": "Increases your Stamina by {v}%.", "per_rank": {"stat_pct":{"stamina":2}} },
+      { "id": "anchorite_anchorhold", "name": "Anchorhold", "icon": "minecraft:deepslate_bricks", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "Increases your Intellect by {v}%.", "per_rank": {"stat_pct":{"intellect":2}} },
+      { "id": "anchorite_t_walled_in", "name": "Walled In", "icon": "minecraft:deepslate_bricks", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Walled In: the walls of your cell rise around you, and nothing reaches you.", "per_rank": {}, "requires": "anchorite_anchorhold", "grants": "walled_in" }
+    ] }
+] }

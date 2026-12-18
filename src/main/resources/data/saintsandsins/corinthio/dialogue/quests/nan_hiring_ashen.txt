@@ -1,0 +1,11 @@
+# quest id: nan_hiring_ashen
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+
+[offer]
+There's an old woman at Pilgrim's Cross called Nan Coggins who pays silver for monsters, $N. Dead ones. You are ready for that work now, and we could use the coin you would bring home. Go and see her.
+
+[progress]
+Nan Coggins, at Pilgrim's Cross.
+
+[complete]
+So they sent you to me. Good. I always need another pair of hands that will not shake.

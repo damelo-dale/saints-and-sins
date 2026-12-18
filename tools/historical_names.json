@@ -1,0 +1,114 @@
+{
+  "_about": "Names for NPCs by people (race). Real peoples draw on pre-1914 records that contain people of that people; fantasy peoples draw on Old English, Old Gaelic and old American names. Used by tools/assign_staff.pl.",
+  "_sources": {
+    "abraham": "Jewish families in the 1881 England census (London, Manchester, Leeds) and the 1900-1910 US censuses (New York, Baltimore).",
+    "greek": "London Greek merchant families in the 1881 England census (the Ralli, Ionides, Vlasto circle) and Greeks in the 1900-1910 US censuses.",
+    "roman": "Italians in the 1881 England census (Clerkenwell, London) and the 1900-1910 US censuses.",
+    "saxon": "1881 England census: given names and surnames, including northern regional names. Half of the Anglo-Saxon NPCs instead use the early American (old_american) names, as English-descended mountain families.",
+    "briton": "Welsh and Cornish names in the 1881 England and Wales census.",
+    "lumbee": "Robeson County NC federal censuses, 1880-1910.",
+    "chinese": "Chinese residents as written in the 1880-1910 US censuses (California, Augusta GA, the Mississippi Delta). Family name first; census takers wrote a married woman as '<family> Shee'.",
+    "moor": "Moroccan merchant families of Fez recorded in Manchester in the 1881 England census.",
+    "ethiopian": "Ethiopian names in 19th-century British records (Prince Alemayehu Tewodros appears in the 1871 census; the 1868 Magdala expedition papers). A person is named with their father's given name.",
+    "philistine": "No modern records exist. Philistine names from Assyrian royal records and the Bible (Padi and Sidqa, Mitinti of Ashdod, Hanunu of Gaza, Achish of Gath), written as '<name> of <city>'.",
+    "old_english": "Old English names from Domesday Book (1086) and Anglo-Saxon charters, with attested bynames.",
+    "old_gaelic": "Old Irish and Scottish Gaelic names from the Irish annals, written with patronymics (mac / ingen).",
+    "old_american": "Given names and surnames from the 1790-1850 US censuses of the NC and Virginia mountains."
+  },
+  "peoples": {
+    "abraham": {
+      "female": ["Rachel", "Rebecca", "Leah", "Esther", "Miriam", "Hannah", "Sarah", "Judith", "Rosetta", "Kitty", "Dinah", "Phoebe", "Fanny", "Rose", "Bessie", "Golda", "Sadie", "Jessie", "Amelia", "Julia"],
+      "male": ["Isaac", "Abraham", "Moses", "Solomon", "Lewis", "Henry", "Barnet", "Hyam", "Israel", "Samuel", "Nathan", "Joseph", "Lazarus", "Aaron", "Morris", "Isidore", "Hyman", "Myer", "Jacob", "Benjamin"],
+      "surnames": ["Cohen", "Levy", "Isaacs", "Abrahams", "Jacobs", "Moses", "Solomons", "Samuel", "Myers", "Hart", "Joseph", "Lazarus", "Mendoza", "Benjamin", "Levi", "Franks", "Nathan", "Emanuel", "Mocatta", "Henriques", "Lindo", "Goldsmid", "Kaplan", "Shapiro", "Levine", "Feldman", "Goldberg", "Rosenberg", "Abramovitz", "Gompertz"]
+    },
+    "greek": {
+      "female": ["Marietta", "Helen", "Despina", "Zoe", "Calliope", "Euphrosyne", "Aglaia", "Chariclea", "Theodora", "Sophia", "Irene", "Maria", "Angeliki", "Smaragda"],
+      "male": ["Constantine", "Demetrius", "Pandeli", "Eustratius", "Alexander", "John", "George", "Theodore", "Nicholas", "Stephen", "Pantia", "Michael", "Ambrose", "Lucas", "Anastasius", "Leonidas"],
+      "surnames": ["Ralli", "Ionides", "Vlasto", "Schilizzi", "Rodocanachi", "Argenti", "Mavrogordato", "Cassavetti", "Spartali", "Zarifi", "Scaramanga", "Agelasto", "Petrocochino", "Coronio", "Sechiari", "Papadopoulos", "Kostopoulos", "Pappas", "Galanis", "Karras"]
+    },
+    "roman": {
+      "female": ["Maria", "Rosa", "Giuseppina", "Angela", "Teresa", "Caterina", "Filomena", "Concetta", "Lucia", "Anna", "Assunta", "Carmela", "Annunziata", "Margherita"],
+      "male": ["Giuseppe", "Giovanni", "Antonio", "Luigi", "Pietro", "Francesco", "Angelo", "Domenico", "Vincenzo", "Carlo", "Lorenzo", "Salvatore", "Paolo", "Raffaele", "Michele", "Gaetano"],
+      "surnames": ["Rossi", "Romano", "Ferrari", "Esposito", "Bianchi", "Colombo", "Ricci", "Marino", "Greco", "Bruno", "Gallo", "Conti", "Mancini", "Costa", "Giordano", "Rizzo", "Lombardi", "Moretti", "Fontana", "Santoro", "Rinaldi", "Caruso", "Gentile", "Vitale", "Coppola", "Parisi", "Negretti", "Zambra", "Gatti", "Pagliai", "Bergonzi", "Ortelli"]
+    },
+    "saxon": {
+      "female": ["Elizabeth", "Ann", "Jane", "Eliza", "Hannah", "Harriet", "Charlotte", "Susan", "Ellen", "Emily", "Louisa", "Caroline", "Fanny", "Agnes", "Esther", "Ada", "Kate", "Selina", "Mercy", "Phoebe", "Keturah", "Thirza", "Dinah", "Edith", "Martha", "Emma"],
+      "male": ["Thomas", "Samuel", "Joseph", "Edwin", "Alfred", "Frederick", "Walter", "Herbert", "Ernest", "Albert", "Arthur", "Percy", "Horace", "Sidney", "Ambrose", "Josiah", "Jabez", "Enoch", "Caleb", "Seth", "Amos", "Job", "Reuben", "Tobias", "Septimus", "Ebenezer", "William", "George"],
+      "surnames": ["Ackroyd", "Sutcliffe", "Hebblethwaite", "Postlethwaite", "Fairclough", "Higginbottom", "Rowntree", "Oldroyd", "Halliwell", "Entwistle", "Greenhalgh", "Rimmer", "Threlfall", "Pickering", "Haworth", "Bairstow", "Cartwright", "Fletcher", "Thatcher", "Chandler", "Fuller", "Tanner", "Cooper", "Webster", "Whitlock", "Ashworth", "Dobson", "Hodgson", "Atkinson", "Fawcett", "Stott", "Sowerby", "Wainwright", "Lockwood", "Gaskell", "Marsden", "Tattersall", "Smith", "Taylor", "Wright"]
+    },
+    "briton": {
+      "female": ["Gwenllian", "Angharad", "Myfanwy", "Gwen", "Elinor", "Margaret", "Catherine", "Jane", "Ann", "Mary", "Gwladys", "Morwenna", "Jenefer", "Tamsin", "Loveday", "Wenna"],
+      "male": ["Evan", "Griffith", "Morgan", "Rees", "Howell", "Llewellyn", "Hopkin", "Watkin", "Jenkin", "David", "Owen", "Gwilym", "Emrys", "Cadwaladr", "Petroc", "Jago", "Hedley", "Digory"],
+      "surnames": ["Jones", "Davies", "Evans", "Griffiths", "Powell", "Pritchard", "Probert", "Bowen", "Lloyd", "Llewellyn", "Morgan", "Rees", "Price", "Vaughan", "Howell", "Jenkins", "Parry", "Pugh", "Prosser", "Gwynne", "Meredith", "Penrose", "Trevelyan", "Tremayne", "Pascoe", "Polglase", "Nancarrow", "Pengelly", "Trelawny", "Penhaligon"]
+    },
+    "lumbee": {
+      "female": ["Mary", "Sarah", "Martha", "Nancy", "Rhoda", "Polly", "Delphia", "Mahala", "Rosella", "Flora", "Ida", "Lula", "Effie", "Cornelia", "Mittie", "Docia", "Zilphia", "Lovedy"],
+      "male": ["Henry", "Allen", "Calvin", "Hamilton", "Patrick", "Stephen", "Steve", "Thomas", "William", "Purdie", "Hector", "Aaron", "Preston", "Washington", "Riley", "Noah", "Hardy", "Sinclair"],
+      "surnames": ["Locklear", "Oxendine", "Chavis", "Lowry", "Revels", "Hunt", "Jacobs", "Brooks", "Dial", "Bullard", "Sampson", "Cummings", "Woods", "Strickland", "Ransom", "Maynor", "Godwin", "Hammonds", "Cumbo", "Deese", "Graham", "Moore", "Emanuel", "Bell", "Carter"]
+    },
+    "chinese": {
+      "female": ["Shee"],
+      "male": ["Sing", "Kee", "Lung", "Hop", "Sam", "Wing", "Tong", "Yuen", "Lin", "Fook", "Gim", "Toy", "Hing", "Kim", "Quan", "Yick", "Chew", "Poy"],
+      "surnames": ["Wong", "Lee", "Chin", "Chan", "Lum", "Yee", "Fong", "Hom", "Moy", "Jung", "Quong", "Gee", "Louie", "Tom", "Leong", "Woo", "Ng", "Mah", "Seto", "Joe"]
+    },
+    "moor": {
+      "female": ["Fatima", "Aisha", "Khadija", "Zahra", "Malika", "Rahma", "Zineb", "Halima", "Amina", "Rkia", "Itto", "Zohra"],
+      "male": ["Mohamed", "Ahmed", "Abdallah", "Ali", "Hassan", "Idris", "Youssef", "Omar", "Hamid", "Abdelkader", "Taieb", "Larbi", "Driss", "Abdeslam", "Hadj", "Mekki"],
+      "surnames": ["Benani", "Bennis", "Tazi", "Lahlou", "Guessous", "Sebti", "Berrada", "Bennouna", "Benjelloun", "Sefrioui", "Kettani", "Alami", "Fassi", "Lazraq", "Bouayad", "Cherkaoui"]
+    },
+    "ethiopian": {
+      "female": ["Taytu", "Zewditu", "Mentewab", "Tewabech", "Welete", "Askale", "Tsehay", "Altash", "Yewubdar", "Sehin", "Desta", "Woizero", "Tirunesh", "Bezabesh"],
+      "male": ["Alemayehu", "Tewodros", "Yohannes", "Menelik", "Gebre", "Tekle", "Haile", "Wolde", "Mesfin", "Kassa", "Gugsa", "Mengesha", "Alula", "Bekele", "Tesfaye", "Walda", "Gabra", "Iyasu"],
+      "surnames": []
+    },
+    "philistine": {
+      "female": ["Delilah", "Rimut", "Ahat", "Batmilki", "Abiyat", "Shiptiya"],
+      "male": ["Padi", "Sidqa", "Mitinti", "Hanunu", "Achish", "Ikausu", "Phicol", "Ahimilki", "Ahuzzath", "Silbel", "Yamani", "Rukibtu", "Maoch", "Goliath", "Saph", "Ishbi"],
+      "cities": ["Gath", "Gaza", "Ashkelon", "Ashdod", "Ekron"]
+    },
+    "old_english": {
+      "female": ["Aelfgifu", "Eadgyth", "Godgifu", "Hild", "Aethelflaed", "Wulfrun", "Leofrun", "Eadburh", "Cyneburh", "Ealhswith", "Wulfwynn", "Aelfwaru", "Leofgifu", "Saethryth", "Eadwynn", "Aelfflaed"],
+      "male": ["Aelfric", "Wulfstan", "Eadric", "Godwine", "Leofric", "Osric", "Oswine", "Wulfric", "Cuthbert", "Eadwine", "Aldhelm", "Beornwulf", "Cynric", "Eadwig", "Brihtric", "Ordgar", "Sigeweard", "Leofwine", "Aelfhere", "Wigstan"],
+      "bynames": ["Cild", "Hwita", "Blaca", "the Wild", "Hunta", "the Reeve", "the Fowler", "Snoter", "the Staller", "the Deacon", "Cniht", "the Swart", "Cola", "the Smith"]
+    },
+    "old_gaelic": {
+      "female": ["Gormlaith", "Derbforgaill", "Mor", "Sadb", "Orlaith", "Etain", "Bebinn", "Derbail", "Grainne", "Muirgel", "Flann", "Dub Essa", "Aife", "Eithne", "Caintigern", "Blathnat"],
+      "male": ["Brian", "Cormac", "Domnall", "Niall", "Fergus", "Donnchad", "Aed", "Conall", "Lorcan", "Ruaidri", "Flann", "Muirchertach", "Tadc", "Cathal", "Fiachra", "Eogan", "Colmán", "Senan"],
+      "fathers": ["Domnaill", "Néill", "Fergusa", "Briain", "Cormaic", "Áeda", "Conaill", "Lorcáin", "Cathail", "Taidc", "Eogain", "Flainn", "Donnchada", "Fiachrach"]
+    },
+    "old_american": {
+      "female": ["Zilphia", "Tabitha", "Keziah", "Dicey", "Delphia", "Arminta", "Sarepta", "Louvenia", "Malinda", "Permelia", "Rhoda", "Easter", "Jemima", "Sabra", "Mahala", "Tempe", "Dorcas", "Charity", "Patience", "Theodocia", "Mourning", "Sophronia", "Lucinda", "Orpha", "Vashti", "Viney"],
+      "male": ["Elkanah", "Drury", "Cager", "Tillman", "Bascom", "Burgess", "Hezekiah", "Jethro", "Obadiah", "Zebulon", "Ezekiel", "Shadrach", "Absalom", "Jubal", "Squire", "Washington", "Uriah", "Ransom", "Wilburn", "Pinkney", "Leander", "Thaddeus", "Erasmus", "Jedidiah", "Lemuel", "Tolliver", "Isom", "Larkin"],
+      "surnames": ["Greene", "Hodges", "Moretz", "Presnell", "Hicks", "Harmon", "Trivette", "Dula", "Shull", "Mast", "Coffey", "Councill", "Critcher", "Farthing", "Shook", "Teague", "Vannoy", "Winebarger", "Calloway", "Clawson", "Edmisten", "Faw", "Hagaman", "Penley", "Proffitt", "Ragan", "Triplett", "Woodring", "Combs", "Caudill", "Sizemore", "Napier", "Slone", "Fugate", "Amburgey", "Cornett", "Hensley", "Puckett", "Ritchie", "Tackett", "Pennington", "Buchanan", "Hollifield", "Ollis", "Grindstaff", "Ledford", "Younce", "Absher", "Severt", "Testerman", "Blevins", "Hash"]
+    }
+  },
+  "fantasy": {
+    "cain": {"old_american": 0.7, "old_english": 0.15, "old_gaelic": 0.15},
+    "nephilim": {"old_english": 0.5, "old_gaelic": 0.25, "old_american": 0.25},
+    "edenite": {"old_gaelic": 0.45, "old_english": 0.3, "old_american": 0.25},
+    "leonine": {"old_english": 0.4, "old_gaelic": 0.3, "old_american": 0.3},
+    "nehushtani": {"old_gaelic": 0.35, "old_english": 0.3, "old_american": 0.35}
+  },
+  "places": {
+    "crown_capital": {"saxon": 52, "briton": 12, "cain": 5, "lumbee": 5, "roman": 6, "abraham": 4, "greek": 3, "moor": 2, "ethiopian": 2, "chinese": 2, "philistine": 2, "nephilim": 2, "leonine": 2, "edenite": 1},
+    "crown_farms": {"saxon": 55, "cain": 14, "briton": 10, "lumbee": 10, "edenite": 5, "roman": 3, "leonine": 3},
+    "crown_forts": {"saxon": 55, "briton": 12, "roman": 10, "nephilim": 8, "cain": 6, "leonine": 5, "lumbee": 4},
+    "order": {"saxon": 45, "briton": 16, "nephilim": 10, "cain": 6, "roman": 6, "leonine": 6, "ethiopian": 5, "lumbee": 4, "edenite": 2},
+    "wheel": {"saxon": 30, "briton": 28, "cain": 16, "edenite": 9, "nehushtani": 7, "lumbee": 6, "chinese": 2, "leonine": 2},
+    "mishi": {"saxon": 35, "briton": 10, "cain": 8, "nephilim": 14, "nehushtani": 12, "philistine": 8, "leonine": 5, "greek": 4, "roman": 4},
+    "ashen_market": {"saxon": 36, "cain": 22, "lumbee": 16, "briton": 8, "philistine": 4, "chinese": 4, "moor": 3, "abraham": 3, "edenite": 2, "leonine": 2},
+    "ashen_works": {"saxon": 34, "cain": 22, "lumbee": 14, "chinese": 12, "philistine": 10, "briton": 8},
+    "ashen_wild": {"cain": 38, "saxon": 30, "lumbee": 22, "briton": 5, "edenite": 5},
+    "hub": {"saxon": 45, "briton": 12, "cain": 8, "lumbee": 8, "roman": 4, "abraham": 3, "greek": 3, "ethiopian": 3, "moor": 2, "chinese": 2, "philistine": 2, "nephilim": 2, "leonine": 2, "edenite": 2, "nehushtani": 2}
+  },
+  "towns": {
+    "Three Forks": "crown_capital", "Hern Hall": "crown_capital", "Lowgate": "crown_capital", "Blowing Rock": "crown_capital", "Tower Hernspear": "crown_forts", "Eastwatch": "crown_forts",
+    "Aho": "crown_farms", "Cove Hall": "crown_farms", "Mast": "crown_farms", "Vilas": "crown_farms", "Sugar Grove": "crown_farms",
+    "Valle Crucis": "order", "Holy Cross Preceptory": "order", "Dragon's Ward": "order", "Foscoe": "order", "Gapwatch": "order", "Linn Cove Watch": "order",
+    "Banner Elk": "wheel", "Beech": "wheel", "Sugar Hill": "wheel", "Sugar Beacon": "wheel", "Thornwatch": "wheel", "The Dragon's Chair": "wheel", "Hanging Rock Gap": "wheel",
+    "The Seven Devils": "mishi",
+    "Free Fork": "ashen_market", "The Common Pot": "ashen_market", "Powder Hollow": "ashen_works", "Meat Camp": "ashen_wild", "Thunder Hill Steps": "ashen_wild",
+    "Pilgrim's Cross": "hub"
+  },
+  "id_prefixes": {"pilgrims_cross": "hub", "three_forks": "crown_capital", "valle_crucis": "order", "banner_elk": "wheel", "the_seven_devils": "mishi", "free_fork": "ashen_market"}
+}

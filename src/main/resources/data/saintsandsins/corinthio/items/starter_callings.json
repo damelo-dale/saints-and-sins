@@ -1,0 +1,67 @@
+[
+  { "id": "way_walkers_staff", "name": "Way-Walker's Staff", "base": "minecraft:stick", "quality": "common",
+    "ilvl": 2, "slot": "two_hand", "weapon": "staff", "dmg": [3, 5], "speed": 2.6, "stats": { "spirit": 1 }, "sell": 9, "drop": false,
+    "flavor": "Worn smooth by a thousand miles of ridge road." },
+  { "id": "circuit_coat", "name": "Circuit Coat", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "leather", "armor": 2, "sell": 6, "drop": false,
+    "flavor": "Mud to the knees, a Testament in the pocket." },
+
+  { "id": "almoners_mace", "name": "Almoner's Mace", "base": "minecraft:iron_shovel", "quality": "common",
+    "ilvl": 2, "slot": "one_hand", "weapon": "mace", "dmg": [2, 4], "speed": 2.4, "sell": 9, "drop": false },
+  { "id": "hospitallers_mantle", "name": "Hospitaller's Mantle", "base": "minecraft:chainmail_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "mail", "armor": 4, "sell": 8, "drop": false,
+    "flavor": "Black wool, a white cross of eight points: one for each beatitude." },
+
+  { "id": "bearded_dane_axe", "name": "Bearded Dane-Axe", "base": "minecraft:iron_axe", "quality": "common",
+    "ilvl": 2, "slot": "two_hand", "weapon": "axe", "dmg": [4, 7], "speed": 3.3, "sell": 10, "drop": false },
+  { "id": "ringmail_byrnie", "name": "Ringmail Byrnie", "base": "minecraft:chainmail_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "mail", "armor": 4, "sell": 8, "drop": false,
+    "flavor": "Handed down from a better warrior. You will have to do." },
+
+  { "id": "flintlock_long_rifle", "name": "Flintlock Long Rifle", "base": "minecraft:spyglass", "quality": "common",
+    "ilvl": 2, "slot": "ranged", "weapon": "gun", "dmg": [3, 5], "speed": 2.8, "sell": 10, "drop": false,
+    "flavor": "Five feet of curly maple and a rifled barrel. Her name is Old Betsy." },
+  { "id": "skinning_knife", "name": "Skinning Knife", "base": "minecraft:iron_sword", "quality": "common",
+    "ilvl": 2, "slot": "one_hand", "weapon": "dagger", "dmg": [1.5, 3], "speed": 1.7, "sell": 7, "drop": false },
+  { "id": "fringed_hunting_shirt", "name": "Fringed Hunting Shirt", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "leather", "armor": 2, "sell": 6, "drop": false,
+    "flavor": "The fringe sheds the rain." },
+
+  { "id": "copper_mash_paddle", "name": "Copper Mash Paddle", "base": "minecraft:wooden_shovel", "quality": "common",
+    "ilvl": 2, "slot": "one_hand", "weapon": "mace", "dmg": [2, 3.5], "speed": 2.0, "sell": 8, "drop": false },
+  { "id": "patched_overalls", "name": "Patched Overalls", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "leather", "armor": 2, "sell": 6, "drop": false,
+    "flavor": "Smells faintly of corn and kerosene." },
+
+  { "id": "colliers_pick", "name": "Collier's Pick", "base": "minecraft:iron_pickaxe", "quality": "common",
+    "ilvl": 2, "slot": "one_hand", "weapon": "axe", "dmg": [2, 4], "speed": 2.4, "sell": 9, "drop": false },
+  { "id": "coal_black_jerkin", "name": "Coal-Black Jerkin", "base": "minecraft:chainmail_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "mail", "armor": 4, "sell": 8, "drop": false,
+    "flavor": "It was another colour once." },
+
+  { "id": "barlow_knife", "name": "Barlow Knife", "base": "minecraft:iron_sword", "quality": "common",
+    "ilvl": 2, "slot": "one_hand", "weapon": "dagger", "dmg": [1.5, 3], "speed": 1.7, "sell": 7, "drop": false },
+  { "id": "grandsirs_fiddle", "name": "Grandsir's Fiddle", "base": "minecraft:note_block", "quality": "common",
+    "ilvl": 2, "slot": "off_hand", "weapon": "held", "stats": { "intellect": 1, "spirit": 1 }, "sell": 6, "drop": false,
+    "flavor": "It came over the water in a flour sack." },
+  { "id": "homespun_vest", "name": "Homespun Vest", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "leather", "armor": 2, "sell": 6, "drop": false },
+
+  { "id": "rune_cut_staff", "name": "Rune-Cut Staff", "base": "minecraft:stick", "quality": "common",
+    "ilvl": 2, "slot": "two_hand", "weapon": "staff", "dmg": [3, 5], "speed": 2.9, "stats": { "spirit": 1 }, "sell": 9, "drop": false,
+    "flavor": "Feoh, Ur, Thorn, Os: the first four, and the rest still to learn." },
+  { "id": "seers_cloak", "name": "Seer's Cloak", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "cloth", "armor": 1, "sell": 6, "drop": false },
+
+  { "id": "hermits_crook", "name": "Hermit's Crook", "base": "minecraft:stick", "quality": "common",
+    "ilvl": 2, "slot": "two_hand", "weapon": "staff", "dmg": [3, 5], "speed": 2.9, "stats": { "intellect": 1 }, "sell": 9, "drop": false },
+  { "id": "sackcloth_habit", "name": "Sackcloth Habit", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "cloth", "armor": 1, "sell": 5, "drop": false,
+    "flavor": "Itches. That is rather the point." },
+
+  { "id": "border_lance", "name": "Border Lance", "base": "saintsandsins:border_lance", "quality": "common",
+    "ilvl": 2, "slot": "two_hand", "weapon": "polearm", "dmg": [4, 6], "speed": 3.0, "sell": 10, "drop": false },
+  { "id": "jack_of_plates", "name": "Jack of Plates", "base": "minecraft:leather_chestplate", "quality": "common",
+    "ilvl": 2, "slot": "chest", "armor_type": "leather", "armor": 3, "sell": 7, "drop": false,
+    "flavor": "Small iron plates sewn between layers of canvas. Cheap, and it turns a blade." }
+]

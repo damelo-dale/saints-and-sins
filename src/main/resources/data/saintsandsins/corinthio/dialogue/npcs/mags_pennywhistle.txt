@@ -1,0 +1,3 @@
+# Mags Pennywhistle, peddler at Pilgrim's Cross. $N is the player's name.
+[greeting]
+Buttons, belts, britches and blades, $N! Gloves for the cold, a hat for the rain, and a tabard for whichever banner you're bleeding under this week. I buy too, if it isn't nailed down. Especially if it is.

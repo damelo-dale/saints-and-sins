@@ -1,0 +1,14 @@
+# The Drover's Bill  (quest id: tf_drovers_bill, given by: tf_ezra_coffey)
+
+[offer]
+He told you some story, didn't he? About hogs. Let me tell you mine.
+
+Asa sells his cattle at Free Fork, to the Ashen, and pays no toll at Eastwatch. He has men run the bills of sale back over the hill so the crown never sees them. Catch one of his runners on the drove path east of town, and bring me a bill with his mark on it. Then we'll see whose story the reeve believes.
+
+[progress]
+The runners come back from Free Fork along the drove path, east of town.
+
+[complete]
+Twelve head sold at Free Fork, no toll paid, signed A.M. Asa will swear the M stands for something else.
+
+I'll send this up to the Tower's tax clerks, and Asa will pay the crown its due. He'll hate me for it, and so will Ezra, for some reason I'll learn later. That is what a reeve is for.

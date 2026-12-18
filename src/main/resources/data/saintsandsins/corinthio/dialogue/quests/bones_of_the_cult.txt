@@ -1,0 +1,14 @@
+# Bones of the Wyrm-Cult  (quest id: bones_of_the_cult, given by: brother_aldric)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Where a dragon fell, men worshipped it. Where those men died, their bones would not rest. The wyrm-cult's dead still walk with bows in their hands, loosing arrows at any who bear the cross.
+
+Shatter ten of them. Pray over the dust after, if you have the time.
+
+[progress]
+I hear no bones breaking.
+
+[complete]
+Ten skeletons, and your prayers with them, I trust. You fight like a Son of St. George, $N. Carry this shield and remember who you carry it for.

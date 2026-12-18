@@ -1,0 +1,14 @@
+[
+  {
+    "id": "every_man_his_market", "title": "Every Man His Own Market", "giver": "jack_coin", "faction": "ashen",
+    "excludes": ["the_common_pot"],
+    "objectives": [ { "type": "collect", "target": "minecraft:leather", "count": 12, "label": "Leather" } ],
+    "rewards": { "choice": ["homespun_leggings_owl", "rawhide_breeches_fox", "rawhide_breeches_owl", "ring_knit_legguards_ox", "ring_knit_legguards_raven"], "xp": 80, "items": [ { "id": "minecraft:emerald", "count": 6 } ], "rep": { "ashen": 300, "aquillar": -100 } }
+  },
+  {
+    "id": "the_common_pot", "title": "The Common Pot", "giver": "mother_commons", "faction": "ashen",
+    "excludes": ["every_man_his_market"],
+    "objectives": [ { "type": "collect", "target": "minecraft:potato", "count": 12, "label": "Potatoes" } ],
+    "rewards": { "choice": ["homespun_mantle_owl", "rawhide_shoulderpads_fox", "rawhide_shoulderpads_owl", "ring_knit_pauldrons_ox", "ring_knit_pauldrons_raven"], "xp": 80, "items": [ { "id": "minecraft:mushroom_stew", "count": 1 }, { "id": "minecraft:baked_potato", "count": 8 } ], "rep": { "ashen": 300, "aquillar": -100 } }
+  }
+]

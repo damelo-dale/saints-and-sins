@@ -1,0 +1,51 @@
+# faction | file name (no extension) | source URL      ("00" = settlement theme; zip: first audio file whose name contains the hint after #)
+aquillar|00 Morning Frost - InspectorJ|https://opengameart.org/sites/default/files/Morning%20Frost%20MP3.zip
+aquillar|Snowy Village - Louswan|https://opengameart.org/sites/default/files/snowy_village_4.ogg
+aquillar|Cheerful Christmas Time - Tarush Singhal|https://opengameart.org/sites/default/files/christmass.mp3
+aquillar|Wintery Loop - Emma_MA|https://opengameart.org/sites/default/files/wintery%20loop.wav
+aquillar|Christmas Eve (Celeste) - SoundSpect|https://opengameart.org/sites/default/files/Christmas%20Eve%2007%20%28Just%20Celeste%29.ogg
+aquillar|Tonttu - Elyvilon|https://opengameart.org/sites/default/files/elyvilon_-_full_moon_over_yuletide_eve_-_02_tonttu.mp3
+aquillar|The Boar's Head Carol - Elyvilon|https://opengameart.org/sites/default/files/elyvilon_-_full_moon_over_yuletide_eve_-_09_the_boars_head_carol.mp3
+aquillar|Treats for the Julbock - Elyvilon|https://opengameart.org/sites/default/files/elyvilon_-_full_moon_over_yuletide_eve_-_07_treats_for_the_julbock.mp3
+aquillar|Snowland Town - Matthew Pablo|https://opengameart.org/sites/default/files/Snowland%20Collection_1.zip#Snowland.mp3
+aquillar|Happy Lullaby - cynicmusic|https://opengameart.org/sites/default/files/song17.mp3
+wheel|00 Icy Realm - cynicmusic|https://opengameart.org/sites/default/files/019_seven_and_eight_7-8_combined_0.mp3
+wheel|January at the Fireside (music box) - Gregor Quendel|https://opengameart.org/sites/default/files/tchaikovsky_-_the_seasons_-_january_at_the_fireside_-_opus_37a_arr._for_music_box.mp3
+wheel|Waltz No. I - Kim Lightyear|https://opengameart.org/sites/default/files/Kim%20Lightyear%20-%20Waltz%20No.%20I_0.mp3
+wheel|Magic Tales - Kim Lightyear|https://opengameart.org/sites/default/files/Kim%20Lightyear%20-%20Magic%20Tales_0.mp3
+wheel|Illusion - Kim Lightyear|https://opengameart.org/sites/default/files/kim_lightyear_-_illusion_0.mp3
+wheel|Enchanted Hollow - Eric Matyas|https://opengameart.org/sites/default/files/enchanted_hollow.ogg
+wheel|Ice Cave - TAD|https://opengameart.org/sites/default/files/Ice%20Cave_0.ogg
+wheel|Heavenly Loop - isaiah658|https://opengameart.org/sites/default/files/Heavenly%20Loop_0.ogg
+wheel|Sylvan Waltz - Otto Halmen|https://opengameart.org/sites/default/files/Otto%20Halm%C3%A9n%20-%20Sylvan%20Waltz_1.mp3
+wheel|Music Box - Aureolus_Omicron|https://opengameart.org/sites/default/files/4_music_box_tracks_ogg.zip#
+mishi|00 The Desecrated Temple - Insydnis|https://opengameart.org/sites/default/files/The%20Desecrated%20Temple_2.mp3
+mishi|Secret Sanctum - Viktor Kraus|https://opengameart.org/sites/default/files/Viktor%20Kraus%20-%20Secret%20Sanctum.mp3
+mishi|Dark Ritual - Of Far Different Nature|https://opengameart.org/sites/default/files/Of%20Far%20Different%20Nature%20-%20Dark%20Ritual_0.mp3
+mishi|Evil Temple - HaelDB|https://opengameart.org/sites/default/files/evil_temple.ogg
+mishi|Dark Shrine - qubodup|https://opengameart.org/sites/default/files/qubodup-yd-DarkShrineLoop-OpenGameArt.ogg
+mishi|Shrine - yd|https://opengameart.org/sites/default/files/shrine_0.ogg
+mishi|Sirens in Darkness - cynicmusic|https://opengameart.org/sites/default/files/012_Sirens_in_Darkness_0.mp3
+mishi|The 9th Circle - Joth|https://opengameart.org/sites/default/files/The%209th%20Circle%20V2.mp3
+mishi|Lurid Delusion - Matthew Pablo|https://opengameart.org/sites/default/files/Lurid%20Delusion_0.mp3
+mishi|Royal Strings - jukeri12|https://opengameart.org/sites/default/files/royal_strings.ogg
+sons_of_st_george|00 Nimrod - Elgar, Halle Orchestra|https://upload.wikimedia.org/wikipedia/commons/e/e7/Elgar%3B_Enigma_variations%2C_Theme_IX._Nimrod.ogg
+sons_of_st_george|Fantasia on a Theme by Tallis - US Army Strings|https://upload.wikimedia.org/wikipedia/commons/a/a1/Banda_dell%27esercito_degli_Stati_uniti%2C_Ralph_Vaughan_Williams%2C_Fantasia_on_a_Theme_by_Thomas_Tallis.ogg
+sons_of_st_george|Introduction and Allegro - Elgar, US Marine Band|https://upload.wikimedia.org/wikipedia/commons/a/a2/US_Marine_Band_Introduction_and_Allegro_%28Elgar%29.opus
+sons_of_st_george|Serenade for Strings - Elgar|https://upload.wikimedia.org/wikipedia/commons/e/e5/Serenade_for_Strings_-mvt-1-_Elgar.ogg
+sons_of_st_george|Holberg Sarabande - Grieg, US Marine Band|https://upload.wikimedia.org/wikipedia/commons/2/20/Grieg%27s_Suite_for_Strings%2C_Op._40%2C_%22From_Holberg%E2%80%99s_Time%22_-_II._Sarabande_-_Chamber_Orchestra_-_United_States_Marine_Band.mp3
+sons_of_st_george|Air - Bach, US Air Force Strings|https://upload.wikimedia.org/wikipedia/commons/e/ec/Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3
+sons_of_st_george|Aase's Death - Grieg, Musopen|https://upload.wikimedia.org/wikipedia/commons/2/26/Peer_Gynt_Suite_No._1%2C_Op._46_-_II._Aase%27s_Death.ogg
+sons_of_st_george|Jupiter - Holst, US Air Force Band|https://upload.wikimedia.org/wikipedia/commons/e/e2/Holst_The_Planets_Jupiter.ogg
+sons_of_st_george|Pomp and Circumstance No. 1 - Elgar, US Marine Band|https://upload.wikimedia.org/wikipedia/commons/2/28/ELGAR_Pomp_and_Circumstance_in_D%2C_Opus_39%2C_No._1_-_United_States_Marine_Band.mp3
+sons_of_st_george|Ave Verum Corpus - Byrd, Stile Antico|https://upload.wikimedia.org/wikipedia/commons/1/11/Byrd_-_Ave_Verum_Corpus_%28Stile_Antico%29.ogg
+ashen|00 The Old Tower Inn - RandomMind|https://opengameart.org/sites/default/files/The_Old_Tower_Inn.mp3
+ashen|The Bard's Tale - RandomMind|https://opengameart.org/sites/default/files/The_Bards_Tale.mp3
+ashen|Minstrel Dance - RandomMind|https://opengameart.org/sites/default/files/Minstrel_Dance_0.mp3
+ashen|Market Day - RandomMind|https://opengameart.org/sites/default/files/Market_Day.mp3
+ashen|Rejoicing - RandomMind|https://opengameart.org/sites/default/files/Rejoicing_0.mp3
+ashen|Harvest Season - RandomMind|https://opengameart.org/sites/default/files/harvestseason_2.mp3
+ashen|Tavern - yd|https://opengameart.org/sites/default/files/Tavern_0.ogg
+ashen|Crowded Pub - Bobjt|https://opengameart.org/sites/default/files/crowded_pub_2025_1.ogg
+ashen|Dragon Tail Tavern - Jan125|https://opengameart.org/sites/default/files/dragontailtavern.ogg
+ashen|Dryad's Feast - TAD and Hitctrl|https://opengameart.org/sites/default/files/Dryad%27s%20Fest_0.mp3

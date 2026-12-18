@@ -1,0 +1,41 @@
+[
+  { "id": "pick_strike", "name": "Pick Strike", "calling": "collier", "level": 1, "icon": "minecraft:iron_pickaxe",
+    "cost": 12, "range": 4, "target": "enemy",
+    "desc": "Drive the pick in: weapon damage plus 3.",
+    "effects": [ { "type": "weapon", "bonus": 3 } ] },
+
+  { "id": "canarys_warning", "name": "Canary's Warning", "calling": "collier", "level": 2, "icon": "minecraft:yellow_dye",
+    "cost": 10, "target": "self",
+    "desc": "Mind the bird. You and allies within 30 yards gain 5 Stamina and 5 Defense for 2 minutes.",
+    "effects": [ { "type": "buff", "party": true, "duration": 120, "stats": { "stamina": 5, "defense": 5 } } ] },
+
+  { "id": "black_powder_charge", "name": "Black-Powder Charge", "calling": "collier", "level": 4, "icon": "minecraft:tnt",
+    "cost": 20, "cooldown": 10, "range": 15, "target": "enemy", "melee": false, "school": "fire",
+    "desc": "Toss a lit charge: 4 to 6 fire damage to all enemies within 4 yards of the target, knocking them back.",
+    "effects": [ { "type": "damage", "min": 4, "max": 6, "ap_coef": 0.03, "radius": 4, "around": "target" }, { "type": "knockback", "strength": 0.8, "radius": 4, "around": "target" } ] },
+
+  { "id": "cave_in", "name": "Cave-In", "calling": "collier", "level": 6, "icon": "minecraft:gravel",
+    "cost": 15, "cooldown": 20, "range": 10, "target": "enemy", "melee": false,
+    "desc": "Knock out a prop and bring the roof down on an enemy: 2 to 3 damage and a 3-second stun.",
+    "effects": [ { "type": "damage", "min": 2, "max": 3, "ap_coef": 0.02 }, { "type": "stun", "duration": 3 } ] },
+
+  { "id": "lamp_of_the_deep", "name": "Lamp of the Deep", "calling": "collier", "level": 8, "icon": "minecraft:lantern",
+    "cost": 10, "cooldown": 25, "target": "self", "gcd": false,
+    "desc": "Hold the lamp high and your nerve steady: absorbs 14 damage for 10 seconds.",
+    "effects": [ { "type": "absorb", "amount": 14, "ap_coef": 0.05, "duration": 10 } ] },
+
+  { "id": "red_bandana", "name": "Red Bandana", "calling": "collier", "level": 10, "icon": "minecraft:red_banner",
+    "cost": 20, "cooldown": 60, "target": "self",
+    "desc": "Shoulder to shoulder under the red bandana: you and allies within 30 yards gain 60 armor and 10 Defense for 15 seconds.",
+    "effects": [ { "type": "buff", "party": true, "duration": 15, "stats": { "armor": 60, "defense": 10 } } ] },
+
+  { "id": "undercut", "name": "Undercut the Seam", "calling": "collier", "level": 12, "icon": "minecraft:coal",
+    "cost": 15, "range": 4, "target": "enemy",
+    "desc": "Cut low and hard: weapon damage times 1.2 plus 4, and the enemy is slowed for 6 seconds.",
+    "effects": [ { "type": "weapon", "mult": 1.2, "bonus": 4 }, { "type": "slow", "duration": 6 } ] },
+
+  { "id": "fresh_air", "name": "Fresh Air", "calling": "collier", "level": 14, "icon": "minecraft:glass",
+    "cost": 0, "cooldown": 90, "target": "self", "gcd": false,
+    "desc": "A long breath of clean mountain air. Heals you for 15 to 20 health.",
+    "effects": [ { "type": "heal", "self": true, "min": 15, "max": 20 } ] }
+]

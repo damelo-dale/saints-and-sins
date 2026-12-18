@@ -1,0 +1,258 @@
+{
+   "bosses" : {
+      "silene" : {
+         "abilities" : [
+            {
+               "dmg" : 2,
+               "every" : 7,
+               "name" : "Flame-Claw Cleave",
+               "r" : 6,
+               "type" : "cleave"
+            },
+            {
+               "dmg" : 1.4,
+               "every" : 15,
+               "name" : "Tail Sweep",
+               "power" : 2.2,
+               "r" : 8,
+               "type" : "knock"
+            },
+            {
+               "angle" : 80,
+               "cast" : 2,
+               "dmg" : 3.2,
+               "every" : 22,
+               "first" : 12,
+               "name" : "Deep Breath",
+               "r" : 18,
+               "type" : "breath",
+               "yell" : "Burn!"
+            },
+            {
+               "adds" : [
+                  "whelp"
+               ],
+               "at" : 65,
+               "count" : 6,
+               "dmg" : 1.4,
+               "dur" : 90,
+               "fireballs" : 3,
+               "height" : 9,
+               "name" : "Wings of the Brood",
+               "type" : "air",
+               "until" : 40,
+               "yell" : "How tiresome. I'll burn you from above, then."
+            },
+            {
+               "at" : 40,
+               "dur" : 3,
+               "name" : "Bellowing Roar",
+               "r" : 40,
+               "type" : "roar"
+            },
+            {
+               "below" : 40,
+               "count" : 8,
+               "dmg" : 1.6,
+               "dur" : 6,
+               "every" : 16,
+               "name" : "The Floor Erupts",
+               "particle" : "minecraft:lava",
+               "r" : 3,
+               "type" : "eruption"
+            },
+            {
+               "at" : 25,
+               "dur" : 3,
+               "name" : "Bellowing Roar",
+               "r" : 40,
+               "type" : "roar"
+            },
+            {
+               "at" : 12,
+               "dur" : 3,
+               "name" : "Bellowing Roar",
+               "r" : 40,
+               "type" : "roar"
+            }
+         ],
+         "berserk" : 900,
+         "dmg" : 8.5,
+         "drops" : 3,
+         "entity" : "minecraft:ravager",
+         "hp" : 520,
+         "kind" : "dragonkin",
+         "loot" : [
+            "dragonbone_greatsword",
+            "silene_scale_breastplate",
+            "eye_of_silene",
+            "broodmothers_talon",
+            "wingshadow_cloak",
+            "heart_of_the_last_dragon",
+            "silenebane_helm",
+            "midnight_road_hood",
+            "witchfire_cowl",
+            "gilded_tongue_cowl",
+            "elderroot_coif",
+            "good_tidings_hood",
+            "siege_of_acre_helm",
+            "maldon_coif",
+            "kings_mountain_coif",
+            "white_lightning_hood",
+            "red_bandana_coif",
+            "soldiers_joy_hood",
+            "weird_sisters_cowl",
+            "showings_cowl",
+            "hot_trod_coif"
+         ],
+         "lv_bonus" : 3,
+         "name" : "Silene",
+         "scale" : 2.2,
+         "tier_drop" : 1,
+         "tier_slots" : [
+            "head"
+         ],
+         "title" : "Daughter of the Dragon",
+         "yell" : {
+            "aggro" : "The Saint's heirs, at last. Mother has been waiting under the stone a very long time.",
+            "berserk" : "I will make an ash-heap of the whole country!",
+            "death" : "Mother... I... burned for you...",
+            "land" : "Enough! Now you vermin will feel the full fury of the brood!"
+         }
+      }
+   },
+   "entrance" : [
+      -4300,
+      7400
+   ],
+   "id" : "silenes_lair",
+   "kind" : "raid",
+   "levels" : [
+      60,
+      62
+   ],
+   "lore" : "St. George slew the dragon of Silene with Ascalon. He did not know she had laid a clutch. Her daughter grew up in the dark under Grandfather and took her mother's name, and she knows the Sons are looking for her.",
+   "mobs" : {
+      "broodguard" : {
+         "dmg" : 4.7,
+         "elite" : true,
+         "entity" : "minecraft:wither_skeleton",
+         "hp" : 9,
+         "kind" : "dragonkin",
+         "name" : "Silene Broodguard"
+      },
+      "drakonid" : {
+         "dmg" : 4.7,
+         "elite" : true,
+         "entity" : "minecraft:husk",
+         "hp" : 8,
+         "kind" : "dragonkin",
+         "name" : "Scaled Drakonid",
+         "scale" : 1.2
+      },
+      "flamecaller" : {
+         "dmg" : 4.2,
+         "elite" : true,
+         "entity" : "minecraft:blaze",
+         "hp" : 7,
+         "kind" : "dragonkin",
+         "name" : "Brood Flamecaller"
+      },
+      "whelp" : {
+         "dmg" : 1.2,
+         "entity" : "minecraft:vex",
+         "hp" : 2,
+         "kind" : "dragonkin",
+         "name" : "Silene Whelp",
+         "scale" : 1.6
+      }
+   },
+   "name" : "Silene's Lair",
+   "palette" : {
+      "accent" : "minecraft:crying_obsidian",
+      "ceiling" : [
+         "minecraft:blackstone",
+         "minecraft:basalt"
+      ],
+      "deco" : [
+         "minecraft:bone_block",
+         "minecraft:gold_block",
+         "minecraft:skeleton_skull",
+         "minecraft:blackstone_slab"
+      ],
+      "floor" : [
+         "minecraft:basalt",
+         "minecraft:blackstone",
+         "minecraft:polished_basalt",
+         "minecraft:obsidian"
+      ],
+      "light" : "minecraft:shroomlight",
+      "wall" : [
+         "minecraft:blackstone",
+         "minecraft:basalt",
+         "minecraft:obsidian"
+      ]
+   },
+   "req" : 60,
+   "rooms" : [
+      {
+         "size" : [
+            16,
+            8,
+            14
+         ]
+      },
+      {
+         "packs" : [
+            [
+               "broodguard",
+               "broodguard"
+            ],
+            [
+               "broodguard",
+               "flamecaller"
+            ],
+            [
+               "drakonid",
+               "drakonid",
+               "flamecaller"
+            ]
+         ],
+         "size" : [
+            30,
+            12,
+            26
+         ]
+      },
+      {
+         "packs" : [
+            [
+               "drakonid",
+               "drakonid",
+               "drakonid"
+            ],
+            [
+               "broodguard",
+               "broodguard",
+               "flamecaller"
+            ]
+         ],
+         "size" : [
+            30,
+            12,
+            26
+         ]
+      },
+      {
+         "boss" : "silene",
+         "pillars" : false,
+         "size" : [
+            56,
+            24,
+            52
+         ]
+      }
+   ],
+   "size" : 40,
+   "style" : "cave"
+}

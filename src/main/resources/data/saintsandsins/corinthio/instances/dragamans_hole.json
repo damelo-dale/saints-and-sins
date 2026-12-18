@@ -1,0 +1,50 @@
+{
+  "id": "dragamans_hole", "name": "The Dragaman's Hole", "kind": "dungeon", "size": 5, "levels": [36, 40], "req": 31,
+  "entrance": [-12000, -2400], "style": "cave",
+  "lore": "Jack was let down this hole on a rope, and his brothers Will and Tom cut it once they had the gold. Below lies Old Fire Dragaman's world, and the brothers came back for more.",
+  "palette": {"floor": ["minecraft:blackstone", "minecraft:basalt", "minecraft:smooth_basalt", "minecraft:polished_basalt"], "wall": ["minecraft:blackstone", "minecraft:basalt", "minecraft:deepslate"],
+              "ceiling": ["minecraft:blackstone", "minecraft:deepslate"], "light": "minecraft:ochre_froglight", "accent": "minecraft:polished_blackstone_bricks",
+              "deco": ["minecraft:gold_block", "minecraft:bone_block", "minecraft:blackstone_slab"]},
+  "rooms": [
+    {"size": [14, 7, 12]},
+    {"size": [24, 9, 22], "packs": [["goblin", "goblin", "goblin"], ["underfolk", "goblin"], ["underfolk", "underfolk"]]},
+    {"size": [26, 10, 26], "boss": ["will", "tom"]},
+    {"size": [24, 10, 22], "packs": [["crawler", "crawler"], ["underfolk", "crawler"], ["goblin", "goblin", "underfolk"]]},
+    {"size": [28, 12, 28], "boss": "cinderjaw"},
+    {"size": [22, 9, 20], "packs": [["crawler", "crawler", "crawler"], ["underfolk", "underfolk", "goblin"]]},
+    {"size": [36, 16, 34], "boss": "dragaman"}
+  ],
+  "mobs": {
+    "goblin": {"entity": "minecraft:zombie", "name": "Soot Goblin", "hp": 2.5, "dmg": 1.2, "scale": 0.7, "kind": "humanoid"},
+    "underfolk": {"entity": "minecraft:husk", "name": "Underfolk Thrall", "hp": 3.5, "dmg": 1.3, "kind": "humanoid"},
+    "crawler": {"entity": "minecraft:magma_cube", "name": "Cinder Crawler", "hp": 3, "dmg": 1.3, "scale": 1, "kind": "monster"}
+  },
+  "bosses": {
+    "will": {"name": "Will", "title": "The Faithless Brother", "entity": "minecraft:vindicator", "hp": 26, "dmg": 2.5, "scale": 1.1, "kind": "humanoid", "partner": "tom",
+      "yell": {"aggro": "Tom! It's Jack's friends come for the gold!", "death": "Tom... cut... the rope...", "grief": "WILL! You'll pay for him in blood!"},
+      "abilities": [{"type": "cleave", "name": "Hatchet Swing", "every": 7, "dmg": 1.6, "r": 4}, {"type": "charge", "name": "Shoulder Barge", "every": 15, "dmg": 1.6}],
+      "loot": ["wills_rope_knife", "toms_traveling_cloak", "faithless_brothers_belt"], "drops": 1},
+    "tom": {"name": "Tom", "title": "The Faithless Brother", "entity": "minecraft:pillager", "hp": 24, "dmg": 2.2, "scale": 1.1, "kind": "humanoid", "partner": "will",
+      "yell": {"death": "Should've... shared it with Jack...", "grief": "WILL! I'll put a bolt in every one of you!"},
+      "abilities": [{"type": "volley", "name": "Crossbow Volley", "every": 8, "dmg": 1.3, "targets": 2}, {"type": "bomb", "name": "Keg of Powder", "every": 20, "first": 12, "dmg": 2.2, "r": 5, "delay": 5}],
+      "loot": ["wills_rope_knife", "toms_traveling_cloak", "faithless_brothers_belt"], "drops": 1},
+    "cinderjaw": {"name": "Cinderjaw", "title": "The Dragaman's Hound", "entity": "minecraft:ravager", "hp": 38, "dmg": 2.6, "scale": 1.0, "kind": "beast",
+      "abilities": [
+        {"type": "charge", "name": "Bounding Charge", "every": 13, "dmg": 2},
+        {"type": "knock", "name": "Thrash", "every": 17, "dmg": 1.2, "r": 6, "power": 1.6},
+        {"type": "pool", "name": "Smouldering Ground", "every": 12, "dmg": 1, "r": 2.5, "dur": 10, "targets": 2, "particle": "minecraft:flame"},
+        {"type": "enrage", "name": "Frenzy", "at": 30, "mult": 1.4}],
+      "loot": ["cinderjaw_collar", "hellhound_hide_leggings"], "drops": 1},
+    "dragaman": {"name": "Old Fire Dragaman", "entity": "minecraft:ravager", "hp": 52, "dmg": 2.8, "scale": 1.7, "kind": "dragonkin",
+      "yell": {"aggro": "Fee, fie, fire! Who's come down my hole without a rope back up?", "death": "The tale... ends... wrong...", "berserk": "Burn! Burn, all of you!"},
+      "abilities": [
+        {"type": "cleave", "name": "Claw Sweep", "every": 7, "dmg": 1.8, "r": 5},
+        {"type": "breath", "name": "Fire Breath", "every": 18, "first": 10, "cast": 1.5, "dmg": 2.8, "r": 13, "angle": 70, "yell": "Fire! Old Fire!"},
+        {"type": "knock", "name": "Tail Sweep", "every": 16, "dmg": 1.3, "r": 7, "power": 2},
+        {"type": "pool", "name": "Burning Pitch", "every": 11, "dmg": 1.1, "r": 3, "dur": 10, "targets": 2, "particle": "minecraft:lava"},
+        {"type": "summon", "name": "Cinder Brood", "at": 50, "adds": ["crawler"], "count": 3},
+        {"type": "enrage", "name": "Hearth-Fury", "at": 20, "mult": 1.5}],
+      "berserk": 420,
+      "loot": ["dragamans_firebrand", "coal_from_the_dragamans_hearth", "emberscale_shoulders", "jacks_borrowed_robe"], "drops": 2}
+  }
+}

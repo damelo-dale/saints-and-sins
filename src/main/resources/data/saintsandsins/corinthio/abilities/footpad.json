@@ -1,0 +1,41 @@
+[
+  { "id": "cutpurse_jab", "name": "Cutpurse Jab", "calling": "footpad", "level": 1, "icon": "minecraft:iron_sword",
+    "cost": 40, "range": 4, "target": "enemy",
+    "desc": "A quick, dirty stab for weapon damage plus 2. Awards 1 combo point.",
+    "effects": [ { "type": "weapon", "bonus": 2 }, { "type": "combo", "add": 1 } ] },
+
+  { "id": "gutting", "name": "Gutting", "calling": "footpad", "level": 1, "icon": "minecraft:shears",
+    "cost": 35, "range": 4, "target": "enemy",
+    "desc": "Finishing move. Deals 3 damage plus 4 per combo point.",
+    "effects": [ { "type": "finisher", "base": 3, "per_combo": 4, "ap_coef": 0.02 } ] },
+
+  { "id": "slip_the_crowd", "name": "Slip the Crowd", "calling": "footpad", "level": 4, "icon": "minecraft:black_dye",
+    "cost": 0, "cooldown": 10, "target": "self", "gcd": false, "requires": { "out_of_combat": true }, "keeps_stealth": true,
+    "desc": "Melt into the crowd for up to 30 seconds. Enemies lose sight of you. Attacking or using most abilities ends it.",
+    "effects": [ { "type": "stealth", "duration": 30 } ] },
+
+  { "id": "back_alley_ambush", "name": "Back-Alley Ambush", "calling": "footpad", "level": 4, "icon": "minecraft:iron_axe",
+    "cost": 60, "range": 4, "target": "enemy", "requires": { "stealth": true },
+    "desc": "From hiding, strike for weapon damage times 2.5 plus 6. Awards 2 combo points.",
+    "effects": [ { "type": "weapon", "mult": 2.5, "bonus": 6 }, { "type": "combo", "add": 2 } ] },
+
+  { "id": "knee_capper", "name": "Knee-Capper", "calling": "footpad", "level": 6, "icon": "minecraft:stick",
+    "cost": 45, "cooldown": 10, "range": 4, "target": "enemy",
+    "desc": "Stun an enemy for 3 seconds with a club to the knee. Awards 1 combo point.",
+    "effects": [ { "type": "stun", "duration": 3 }, { "type": "combo", "add": 1 } ] },
+
+  { "id": "nightshade_kiss", "name": "Nightshade Kiss", "calling": "footpad", "level": 8, "icon": "minecraft:spider_eye",
+    "cost": 25, "range": 4, "target": "enemy", "school": "nature",
+    "desc": "Finishing move. Poisons the target for 4 damage plus 4 per combo point over time.",
+    "effects": [ { "type": "finisher", "kind": "dot", "base": 4, "per_combo": 4, "ap_coef": 0.02 } ] },
+
+  { "id": "leg_it", "name": "Leg It", "calling": "footpad", "level": 10, "icon": "minecraft:leather_boots",
+    "cost": 0, "cooldown": 60, "target": "self", "gcd": false, "keeps_stealth": true,
+    "desc": "Run much faster for 8 seconds.",
+    "effects": [ { "type": "sprint", "duration": 8 } ] },
+
+  { "id": "kidney_punch", "name": "Kidney Punch", "calling": "footpad", "level": 12, "icon": "minecraft:iron_ingot",
+    "cost": 25, "cooldown": 20, "range": 4, "target": "enemy",
+    "desc": "Finishing move. Stuns the target for 1 second per combo point.",
+    "effects": [ { "type": "finisher", "base": 1, "per_combo": 1, "stun_per_combo": 1 } ] }
+]

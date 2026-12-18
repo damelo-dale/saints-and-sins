@@ -1,0 +1,41 @@
+[
+  { "id": "lance_thrust", "name": "Lance Thrust", "calling": "reiver", "level": 1, "icon": "minecraft:trident",
+    "cost": 12, "range": 5, "target": "enemy",
+    "desc": "A long thrust: weapon damage plus 3.",
+    "effects": [ { "type": "weapon", "bonus": 3 } ] },
+
+  { "id": "steel_bonnet", "name": "Steel Bonnet", "calling": "reiver", "level": 2, "icon": "minecraft:iron_helmet",
+    "cost": 0, "target": "self",
+    "desc": "Pull the bonnet down: 30 armor and 3 Stamina for 10 minutes.",
+    "effects": [ { "type": "buff", "duration": 600, "stats": { "armor": 30, "stamina": 3 } } ] },
+
+  { "id": "hot_trod", "name": "Hot Trod", "calling": "reiver", "level": 4, "icon": "minecraft:saddle",
+    "cost": 0, "cooldown": 15, "range": 25, "target": "enemy", "melee": false, "requires": { "min_distance": 6 },
+    "desc": "Ride an enemy down from 6 to 25 yards away, slowing it for 6 seconds and gaining 15 Fury.",
+    "effects": [ { "type": "charge" }, { "type": "slow", "duration": 6 }, { "type": "gain", "amount": 15 } ] },
+
+  { "id": "blackmail", "name": "Blackmail", "calling": "reiver", "level": 6, "icon": "minecraft:ink_sac",
+    "cost": 15, "range": 5, "target": "enemy",
+    "desc": "Take what you are owed: the enemy bleeds 14 damage over 12 seconds, and half of it heals you.",
+    "effects": [ { "type": "dot", "per_tick": 3.5, "ticks": 4, "interval": 3, "ap_coef": 0.01, "leech": 0.5 } ] },
+
+  { "id": "riding_time", "name": "Riding Time", "calling": "reiver", "level": 8, "icon": "minecraft:clock",
+    "cost": 10, "cooldown": 30, "target": "self", "gcd": false,
+    "desc": "The moon is up and the dales are open. Run much faster for 6 seconds.",
+    "effects": [ { "type": "sprint", "duration": 6, "self": true } ] },
+
+  { "id": "burn_the_peel", "name": "Burn the Peel", "calling": "reiver", "level": 10, "icon": "minecraft:flint_and_steel",
+    "cost": 25, "cooldown": 15, "target": "none", "school": "fire",
+    "desc": "Torch everything near you: 4 to 6 fire damage to enemies within 5 yards.",
+    "effects": [ { "type": "damage", "min": 4, "max": 6, "ap_coef": 0.04, "radius": 5 } ] },
+
+  { "id": "jeddart_justice", "name": "Jeddart Justice", "calling": "reiver", "level": 12, "icon": "minecraft:lead",
+    "cost": 15, "range": 5, "target": "enemy", "requires": { "target_below": 0.2 },
+    "desc": "Hang first, try later. Finish an enemy below 20% health with weapon damage times two plus 8.",
+    "effects": [ { "type": "weapon", "mult": 2, "bonus": 8 } ] },
+
+  { "id": "ride_off", "name": "Ride Off", "calling": "reiver", "level": 14, "icon": "minecraft:leather_horse_armor",
+    "cost": 10, "cooldown": 20, "target": "self", "gcd": false,
+    "desc": "Wheel away: slow enemies within 5 yards for 5 seconds and leap 10 yards back.",
+    "effects": [ { "type": "slow", "duration": 5, "radius": 5 }, { "type": "leap", "dir": "back", "power": 1.4, "up": 0.45 } ] }
+]

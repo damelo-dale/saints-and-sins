@@ -1,0 +1,17 @@
+[
+  {"id":"fletched_shaft","name":"Fletched Shaft","base":"minecraft:arrow","quality":"common","ilvl":5,"req":1,"ammo":"arrow","ammo_dps":0.5,"stack":99,"buy_count":99,"buy":4,"sell":0,"drop":false},
+  {"id":"barbed_shaft","name":"Barbed Shaft","base":"minecraft:arrow","quality":"common","ilvl":15,"req":10,"ammo":"arrow","ammo_dps":1.2,"stack":99,"buy_count":99,"buy":12,"sell":0,"drop":false},
+  {"id":"broadhead_shaft","name":"Broadhead Shaft","base":"minecraft:spectral_arrow","quality":"common","ilvl":30,"req":25,"ammo":"arrow","ammo_dps":2.2,"stack":99,"buy_count":99,"buy":45,"sell":0,"drop":false},
+  {"id":"ironwood_bodkin","name":"Ironwood Bodkin","base":"minecraft:spectral_arrow","quality":"common","ilvl":45,"req":40,"ammo":"arrow","ammo_dps":3.4,"stack":99,"buy_count":99,"buy":120,"sell":0,"drop":false},
+  {"id":"ridge_runner_bodkin","name":"Ridge-Runner Bodkin","base":"minecraft:tipped_arrow","quality":"uncommon","ilvl":58,"req":52,"ammo":"arrow","ammo_dps":4.5,"stack":99,"buy_count":99,"buy":300,"sell":0,"drop":false},
+  {"id":"lead_ball","name":"Lead Ball","base":"minecraft:iron_nugget","quality":"common","ilvl":5,"req":1,"ammo":"bullet","ammo_dps":0.5,"stack":99,"buy_count":99,"buy":4,"sell":0,"drop":false},
+  {"id":"patched_ball","name":"Patched Ball","base":"minecraft:iron_nugget","quality":"common","ilvl":15,"req":10,"ammo":"bullet","ammo_dps":1.2,"stack":99,"buy_count":99,"buy":12,"sell":0,"drop":false},
+  {"id":"heavy_ball","name":"Heavy Ball","base":"minecraft:gold_nugget","quality":"common","ilvl":30,"req":25,"ammo":"bullet","ammo_dps":2.2,"stack":99,"buy_count":99,"buy":45,"sell":0,"drop":false},
+  {"id":"rifled_slug","name":"Rifled Slug","base":"minecraft:gold_nugget","quality":"common","ilvl":45,"req":40,"ammo":"bullet","ammo_dps":3.4,"stack":99,"buy_count":99,"buy":120,"sell":0,"drop":false},
+  {"id":"mountain_slug","name":"Mountain Slug","base":"minecraft:fire_charge","quality":"uncommon","ilvl":58,"req":52,"ammo":"bullet","ammo_dps":4.5,"stack":99,"buy_count":99,"buy":300,"sell":0,"drop":false},
+  {"id":"river_stone","name":"River Stone","base":"saintsandsins:river_stone","quality":"common","ilvl":5,"req":1,"ammo":"stone","ammo_dps":0.5,"stack":99,"buy_count":99,"buy":2,"sell":0,"drop":false},
+  {"id":"fired_clay_glans","name":"Fired Clay Glans","base":"saintsandsins:fired_clay_glans","quality":"common","ilvl":15,"req":10,"ammo":"stone","ammo_dps":1.2,"stack":99,"buy_count":99,"buy":10,"sell":0,"drop":false},
+  {"id":"cast_lead_glans","name":"Cast Lead Glans","base":"saintsandsins:cast_lead_glans","quality":"common","ilvl":30,"req":25,"ammo":"stone","ammo_dps":2.2,"stack":99,"buy_count":99,"buy":40,"sell":0,"drop":false},
+  {"id":"inscribed_glans","name":"Inscribed Glans","base":"saintsandsins:inscribed_glans","quality":"common","ilvl":45,"req":40,"ammo":"stone","ammo_dps":3.4,"stack":99,"buy_count":99,"buy":110,"sell":0,"drop":false},
+  {"id":"thunderstone_glans","name":"Thunderstone Glans","base":"saintsandsins:thunderstone_glans","quality":"uncommon","ilvl":58,"req":52,"ammo":"stone","ammo_dps":4.5,"stack":99,"buy_count":99,"buy":280,"sell":0,"drop":false}
+]

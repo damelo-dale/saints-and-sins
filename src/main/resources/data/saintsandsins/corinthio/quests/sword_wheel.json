@@ -1,0 +1,54 @@
+[
+  {
+    "id": "the_wheel_stops", "title": "The Wheel Stops", "giver": "elder_ambrosius", "faction": "wheel",
+    "requires": ["the_knob_split", "herbs_of_seeing"], "min_level": 3,
+    "objectives": [
+      { "type": "collect", "target": "minecraft:spider_eye", "count": 3, "label": "Spider eyes, for the seeing-draught" },
+      { "type": "explore", "target": "36.2275,-81.6930", "radius": 20, "label": "Pour the seeing-draught on the Stone" }
+    ],
+    "rewards": { "choice": ["homespun_mantle_owl", "rawhide_shoulderpads_fox", "rawhide_shoulderpads_owl", "ring_knit_pauldrons_ox", "ring_knit_pauldrons_raven"], "xp": 100, "items": [ { "id": "corinthio:coin", "count": 60 } ], "rep": { "wheel": 250 } }
+  },
+  {
+    "id": "the_merlin_thorn", "title": "The Enchanter's Thorn", "giver": "elder_ambrosius", "faction": "wheel",
+    "requires": ["the_wheel_stops"], "min_level": 8,
+    "objectives": [
+      { "type": "explore", "target": "36.2400,-81.7140", "radius": 40, "label": "Find the old thorn on Rich Mountain" },
+      { "type": "kill", "count": 1, "label": "The Green Man appeased (with an axe)",
+        "spawn": { "entity": "minecraft:bogged", "name": "The Green Man", "at": "36.2400,-81.7140", "level": 11, "health": 420, "scale": 1.6, "head": "minecraft:oak_leaves" } }
+    ],
+    "rewards": { "xp": 160, "items": [ { "id": "corinthio:hawthorn_rod", "count": 1 }, { "id": "corinthio:spokewood_scepter", "count": 1 } ],
+      "rep": { "wheel": 300 } }
+  },
+  {
+    "id": "bottled_lights", "title": "Lights in a Bottle", "giver": "elder_ambrosius", "faction": "wheel",
+    "requires": ["the_merlin_thorn"], "min_level": 14,
+    "objectives": [
+      { "type": "kill", "count": 5, "label": "Ridge-lights caught",
+        "spawn": { "entity": "minecraft:vex", "name": "Ridge-Light", "at": "36.1720,-81.6530", "level": 16, "health": 60 } },
+      { "type": "collect", "target": "corinthio:bottled_wisp", "count": 5, "label": "Bottled ridge-lights", "from": "minecraft:vex", "chance": 1 }
+    ],
+    "rewards": { "choice": ["linsey_robe_owl", "buckskin_jerkin_fox", "buckskin_jerkin_owl", "riveted_hauberk_ox", "riveted_hauberk_raven"], "xp": 240, "items": [ { "id": "corinthio:coin", "count": 300 } ], "rep": { "wheel": 400 } }
+  },
+  {
+    "id": "seeds_of_doubt", "title": "Seeds of Doubt", "giver": "elder_ambrosius", "faction": "wheel",
+    "requires": ["bottled_lights"], "min_level": 21,
+    "objectives": [
+      { "type": "talk", "target": "petra_hern", "count": 1, "label": "Sound out Lady Petra" },
+      { "type": "kill", "count": 1, "label": "The Crown's informer silenced",
+        "spawn": { "entity": "minecraft:vindicator", "name": "Reeve Bellamy, Crown Informer", "at": "36.2095,-81.7785", "level": 24, "health": 550 } }
+    ],
+    "rewards": { "choice": ["silvered_longsword_ox", "silvered_dirk_fox", "witch_hazel_staff_owl", "silvered_maul_might"], "xp": 320, "items": [ { "id": "corinthio:coin", "count": 600 } ], "rep": { "wheel": 450, "aquillar": -200 } }
+  },
+  {
+    "id": "the_sword_in_the_thorn", "title": "The Sword in the Thorn", "giver": "elder_ambrosius", "faction": "wheel",
+    "requires": ["seeds_of_doubt"], "min_level": 30,
+    "objectives": [
+      { "type": "collect", "target": "corinthio:hawthorn_rod", "count": 1, "label": "Rod of the Merlin Thorn" },
+      { "type": "collect", "target": "corinthio:bottled_wisp", "count": 5, "label": "Bottled ridge-lights" },
+      { "type": "kill", "count": 1, "label": "The Stone's Warden broken",
+        "spawn": { "entity": "minecraft:iron_golem", "name": "The Stone's Warden", "at": "36.22755,-81.69290", "level": 32, "health": 2400, "scale": 1.2 } }
+    ],
+    "rewards": { "xp": 450, "items": [ { "id": "corinthio:rod_of_the_sleeping_merlin", "count": 1 }, { "id": "corinthio:coin", "count": 2000 } ],
+      "rep": { "wheel": 1000, "aquillar": -500, "sons_of_st_george": -250 } }
+  }
+]

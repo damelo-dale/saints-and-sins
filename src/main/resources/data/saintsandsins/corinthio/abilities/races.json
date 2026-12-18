@@ -1,0 +1,77 @@
+[
+  { "id": "blessing_of_abraham", "name": "Blessing of Abraham", "calling": "race:abraham", "level": 1, "icon": "minecraft:golden_apple",
+    "cost": 0, "cooldown": 120, "target": "self", "school": "holy",
+    "desc": "Racial. \"I will bless thee.\" Heals you for 16 health over 12 seconds.",
+    "effects": [ { "type": "hot", "per_tick": 4, "ticks": 4, "interval": 3, "coef": 0.2 } ] },
+
+  { "id": "breath_of_the_muse", "name": "Breath of the Muse", "calling": "race:greek", "level": 1, "icon": "minecraft:feather",
+    "cost": 0, "cooldown": 120, "target": "self", "gcd": false,
+    "desc": "Racial. A moment of perfect clarity restores 25 Mana, Fury or Energy.",
+    "effects": [ { "type": "gain", "amount": 25 } ] },
+
+  { "id": "testudo", "name": "Testudo", "calling": "race:roman", "level": 1, "icon": "minecraft:shield",
+    "cost": 0, "cooldown": 120, "target": "self", "gcd": false,
+    "desc": "Racial. Lock shields like a legion. Increases your Stamina by 12 and Defense by 15 for 20 seconds.",
+    "effects": [ { "type": "buff", "duration": 20, "stats": { "stamina": 12, "defense": 15 } } ] },
+
+  { "id": "men_of_renown", "name": "Men of Renown", "calling": "race:nephilim", "level": 1, "icon": "minecraft:goat_horn",
+    "cost": 0, "cooldown": 120, "target": "none",
+    "desc": "Racial. A giant's roar deals 3 to 5 damage to enemies within 8 yards and throws them back.",
+    "effects": [ { "type": "damage", "min": 3, "max": 5, "ap_coef": 0.05, "radius": 8 }, { "type": "knockback", "strength": 1.2, "radius": 8 } ] },
+
+  { "id": "mark_of_cain", "name": "Hard Raising", "calling": "race:cain", "level": 1, "icon": "minecraft:redstone",
+    "cost": 0, "cooldown": 120, "target": "self", "school": "shadow", "gcd": false,
+    "desc": "Racial. Mountain folk don't fall easy. Absorbs 20 damage for 15 seconds.",
+    "effects": [ { "type": "absorb", "amount": 20, "coef": 0.3, "duration": 15 } ] },
+
+  { "id": "fyrds_fury", "name": "Fyrd's Fury", "calling": "race:saxon", "level": 1, "icon": "minecraft:iron_axe",
+    "cost": 0, "cooldown": 120, "target": "self", "gcd": false,
+    "desc": "Racial. The shire rises. Increases your Strength by 10 and haste by 5% for 15 seconds.",
+    "effects": [ { "type": "buff", "duration": 15, "stats": { "strength": 10, "haste": 5 } } ] },
+
+  { "id": "grail_light", "name": "Grail Light", "calling": "race:briton", "level": 1, "icon": "minecraft:glowstone_dust",
+    "cost": 0, "cooldown": 120, "target": "self", "school": "holy",
+    "desc": "Racial. A glimpse of the Grail cleanses you of harmful magic, poison and disease and heals 6 to 8 health.",
+    "effects": [ { "type": "cleanse" }, { "type": "heal", "min": 6, "max": 8, "coef": 0.3 } ] },
+
+  { "id": "peace_of_the_garden", "name": "Peace of the Garden", "calling": "race:edenite", "level": 1, "icon": "minecraft:oak_sapling",
+    "cost": 0, "cooldown": 120, "range": 20, "target": "enemy", "school": "nature",
+    "desc": "Racial. Speak as Adam spoke to the beasts. Roots an enemy in place for 6 seconds.",
+    "effects": [ { "type": "root", "duration": 6 } ] },
+
+  { "id": "lions_spring", "name": "Lion's Spring", "calling": "race:leonine", "level": 1, "icon": "minecraft:rabbit_foot",
+    "cost": 0, "cooldown": 120, "target": "self", "gcd": false,
+    "desc": "Racial. Run like the lion. Greatly increases your speed for 5 seconds.",
+    "effects": [ { "type": "sprint", "duration": 5 } ] },
+
+  { "id": "brazen_serpent", "name": "The Brazen Serpent", "calling": "race:nehushtani", "level": 1, "icon": "minecraft:copper_ingot",
+    "cost": 0, "cooldown": 120, "target": "self", "school": "nature",
+    "desc": "Racial. \"Every one that is bitten, when he looketh upon it, shall live.\" Removes poison and disease and heals 10 to 14 health.",
+    "effects": [ { "type": "cleanse" }, { "type": "heal", "min": 10, "max": 14, "coef": 0.4 } ] }
+,
+
+  { "id": "champion_of_gath", "name": "Champion of Gath", "calling": "race:philistine", "level": 1, "icon": "minecraft:iron_chestplate",
+    "cost": 0, "cooldown": 120, "target": "self", "gcd": false,
+    "desc": "Racial. Stride out like the champion of Gath. Increases your armor by 60 and your Strength by 8 for 15 seconds.",
+    "effects": [ { "type": "buff", "duration": 15, "stats": { "armor": 60, "strength": 8 } } ] },
+
+  { "id": "highland_runner", "name": "Highland Runner", "calling": "race:ethiopian", "level": 1, "icon": "minecraft:leather_boots",
+    "cost": 0, "cooldown": 120, "target": "self", "gcd": false,
+    "desc": "Racial. Break free of roots and slows and run 40% faster for 6 seconds.",
+    "effects": [ { "type": "cleanse", "self": true }, { "type": "buff", "duration": 6, "stats": { "speed": 40 } } ] },
+
+  { "id": "astrolabe", "name": "Astrolabe", "calling": "race:moor", "level": 1, "icon": "minecraft:compass",
+    "cost": 0, "cooldown": 120, "target": "self", "gcd": false,
+    "desc": "Racial. Take the stars' reckoning. Increases your chance to hit by 5% and to critically strike by 3% for 20 seconds.",
+    "effects": [ { "type": "buff", "duration": 20, "stats": { "hit": 5, "spell_hit": 5, "crit": 3, "spell_crit": 3 } } ] },
+
+  { "id": "hold_the_ground", "name": "Hold the Ground", "calling": "race:lumbee", "level": 1, "icon": "minecraft:torch",
+    "cost": 0, "cooldown": 120, "target": "none",
+    "desc": "Racial. Stand your ground and the mob breaks: enemies within 8 yards flee in fear for 3 seconds.",
+    "effects": [ { "type": "fear", "duration": 3, "radius": 8 } ] },
+
+  { "id": "fire_lance", "name": "Fire Lance", "calling": "race:chinese", "level": 1, "icon": "minecraft:bamboo",
+    "cost": 0, "cooldown": 120, "target": "none", "school": "fire",
+    "desc": "Racial. A bamboo tube of the fire-drug, lit and pointed: 5 to 7 fire damage to enemies within 6 yards.",
+    "effects": [ { "type": "damage", "min": 5, "max": 7, "coef": 0.3, "ap_coef": 0.03, "radius": 6 } ] }
+]

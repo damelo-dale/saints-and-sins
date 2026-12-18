@@ -1,0 +1,14 @@
+# quest id: ascalon_rests, given by: brother_aldric
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+You have seen it, then. The heretics call it a king-maker. The Herns call it a crown. They are both wrong, $N. That blade is Ascalon, the sword St. George carried against the dragon of Silene, hidden by God until a dragon-slayer was needed again.
+
+And already the Mishi send grave-robbers to dig under it. One of them, a Gluttony-sworn ghoul called Moll, digs there every night with a shovel and an appetite. Go up the Knob and end her.
+
+[progress]
+Moll still digs. Ascalon is not hers to unearth.
+
+[complete]
+Good. The Order will keep a vigil on the Knob from tonight. But no Son of St. George has yet been able to draw the blade. The hilt burns any hand that grips it. We need something to hold it with.

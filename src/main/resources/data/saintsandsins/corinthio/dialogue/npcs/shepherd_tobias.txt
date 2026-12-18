@@ -1,0 +1,5 @@
+# Shepherd Tobias, Keeper of the Downs  (npc id: shepherd_tobias)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+You'll not believe me either, I suppose. Nobody does, not since I was a boy and cried wolf for a laugh. But I swear to you, $N, something walks the downs at night.

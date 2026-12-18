@@ -1,0 +1,14 @@
+# quest id: bottled_lights, given by: elder_ambrosius
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+A rod to hold the sword, and now a light to blind it. Folk all over the high country see lights at night over the ridges, drifting and dividing. Some say lanterns of the dead; some say swamp gas. The Wheel knows they are spirits, and that a spirit in a bottle does what it is told.
+
+They gather over the old rail cut at Tweetsie, southeast of here. Catch five and bottle them. Do not look straight into the bottle afterwards.
+
+[progress]
+Five lights. Do not let them lead you off anything high.
+
+[complete]
+Five lights, all humming. With these and the rod, the Stone will think it is night and Merlin has come home. And while it is confused, we take the sword.

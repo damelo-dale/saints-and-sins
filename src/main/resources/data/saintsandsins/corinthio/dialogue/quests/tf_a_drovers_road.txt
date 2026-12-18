@@ -1,0 +1,9 @@
+# A Drover's Road  (quest id: tf_a_drovers_road, given by: tf_asa_moretz)
+
+[offer]
+You stood by a Moretz when nobody in this town would. So I'll tell you something I don't tell crown folk.
+
+Over the hill, up a hollow off the Wilkes road, there's a market where nobody asks who you are or pays the king a penny. Free Fork, the Ashen call it. Tell the innkeeper there that Asa Moretz sent you. They'll find you work, and they'll pay you straight.
+
+[complete]
+Asa's friend? Then you're welcome under this roof. Leave your crown manners at the door.

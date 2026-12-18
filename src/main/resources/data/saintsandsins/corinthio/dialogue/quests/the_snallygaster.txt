@@ -1,0 +1,14 @@
+# quest id: the_snallygaster, given by: nan_coggins
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Big one, $N. The Snallygaster. Half bird, half dragon, steel beak, a hook on its tail and a screech you hear in your teeth. It came down from the north with the winter and roosts on Grandfather now, the highest peak in the land.
+
+The Sons will pay double if it dies, and they'll call it a dragon whatever it is. I'll pay you anyway. This is the biggest bounty I've ever posted. Don't make me post it twice.
+
+[progress]
+Grandfather Mountain. Look up. Then duck.
+
+[complete]
+You killed the Snallygaster. I'll write it on the post in red. Brother Aldric came down himself to pay the Order's half, and he very nearly smiled. Take the plumes; they make a fine cloak, and they keep you light on your feet.

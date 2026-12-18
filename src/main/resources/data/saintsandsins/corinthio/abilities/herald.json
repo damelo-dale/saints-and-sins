@@ -1,0 +1,36 @@
+[
+  { "id": "word_of_burning", "name": "Word of Burning", "calling": "herald", "level": 1, "icon": "minecraft:fire_charge",
+    "cost": 14, "cast": 2.0, "range": 30, "target": "enemy", "school": "fire",
+    "desc": "Spell. \"You are on fire.\" Said with enough conviction, it is true: 5 to 8 fire damage, and the target burns.",
+    "effects": [ { "type": "damage", "min": 5, "max": 8, "coef": 1.0 } ] },
+
+  { "id": "word_of_mending", "name": "Word of Mending", "calling": "herald", "level": 2, "icon": "minecraft:glistering_melon_slice",
+    "cost": 18, "cast": 2.0, "range": 30, "target": "friendly", "school": "arcane",
+    "desc": "Spell. \"That wound has already closed.\" Heals a friendly target (or you) for 8 to 11.",
+    "effects": [ { "type": "heal", "min": 8, "max": 11, "coef": 1.0 } ] },
+
+  { "id": "word_of_frost", "name": "Word of Frost", "calling": "herald", "level": 4, "icon": "minecraft:blue_ice",
+    "cost": 16, "cast": 1.8, "range": 30, "target": "enemy", "school": "frost",
+    "desc": "Spell. \"Your blood is ice.\" Deals 4 to 6 frost damage and slows the target for 8 seconds.",
+    "effects": [ { "type": "damage", "min": 4, "max": 6, "coef": 0.8 }, { "type": "slow", "duration": 8 } ] },
+
+  { "id": "word_of_stillness", "name": "Word of Stillness", "calling": "herald", "level": 6, "icon": "minecraft:clock",
+    "cost": 20, "cast": 1.5, "range": 30, "target": "enemy", "school": "arcane",
+    "desc": "Spell. \"You are standing perfectly still.\" The target cannot act for 15 seconds. Any damage breaks the spell.",
+    "effects": [ { "type": "stillness", "duration": 15 } ] },
+
+  { "id": "word_of_thunder", "name": "Word of Thunder", "calling": "herald", "level": 8, "icon": "minecraft:tnt",
+    "cost": 25, "cooldown": 12, "target": "none", "school": "arcane",
+    "desc": "Spell. \"The air here is a wall moving outward.\" Deals 4 to 6 damage to enemies within 8 yards and throws them back.",
+    "effects": [ { "type": "damage", "min": 4, "max": 6, "coef": 0.6, "radius": 8 }, { "type": "knockback", "strength": 1.4, "radius": 8 } ] },
+
+  { "id": "word_of_elsewhere", "name": "Word of Elsewhere", "calling": "herald", "level": 10, "icon": "minecraft:ender_pearl",
+    "cost": 12, "cooldown": 15, "target": "self", "gcd": false, "school": "arcane",
+    "desc": "Spell. \"I was never here; I was over there.\" Step up to 12 yards forward.",
+    "effects": [ { "type": "blink", "distance": 12 } ] },
+
+  { "id": "word_of_ruin", "name": "Word of Ruin", "calling": "herald", "level": 12, "icon": "minecraft:blaze_powder",
+    "cost": 30, "cast": 3.0, "range": 35, "target": "enemy", "school": "fire",
+    "desc": "Spell. A long, terrible sentence about the target's future: 14 to 18 fire damage, then 8 more over 12 seconds.",
+    "effects": [ { "type": "damage", "min": 14, "max": 18, "coef": 1.6 }, { "type": "dot", "per_tick": 2, "ticks": 4, "interval": 3, "coef": 0.1 } ] }
+]

@@ -1,0 +1,14 @@
+[
+  {"bag_slots":6,"base":"minecraft:rabbit_hide","buy":100,"drop":false,"id":"tow_sack","ilvl":5,"name":"Tow Sack","quality":"common","sell":25,"stack":1},
+  {"bag_slots":8,"base":"minecraft:leather","buy":500,"drop":false,"id":"drovers_poke","ilvl":15,"name":"Drover's Poke","quality":"common","sell":125,"stack":1},
+  {"bag_slots":10,"base":"minecraft:leather","buy":2500,"drop":false,"id":"peddlers_satchel","ilvl":25,"name":"Peddler's Satchel","quality":"common","sell":625,"stack":1},
+  {"bag_slots":12,"base":"minecraft:leather","buy":10000,"drop":false,"id":"packhorse_pannier","ilvl":35,"name":"Packhorse Pannier","quality":"common","sell":2500,"stack":1},
+  {"bag_slots":6,"base":"minecraft:white_wool","drop":false,"id":"tow_linen_bag","ilvl":9,"name":"Tow-Linen Bag","quality":"common","sell":25,"stack":1},
+  {"bag_slots":8,"base":"minecraft:brown_wool","drop":false,"id":"linsey_woolsey_bag","ilvl":17,"name":"Linsey-Woolsey Bag","quality":"common","sell":100,"stack":1},
+  {"bag_slots":10,"base":"minecraft:gray_wool","drop":false,"id":"worsted_pack","ilvl":30,"name":"Worsted Pack","quality":"common","sell":500,"stack":1},
+  {"bag_slots":12,"base":"minecraft:light_gray_wool","drop":false,"id":"silkweed_bag","ilvl":45,"name":"Silkweed Bag","quality":"common","sell":1250,"stack":1},
+  {"bag_slots":14,"base":"minecraft:purple_wool","drop":false,"id":"hexweave_bag","ilvl":55,"name":"Hexweave Bag","quality":"common","sell":2500,"stack":1},
+  {"bag_slots":10,"base":"minecraft:leather","id":"tinkers_pack","ilvl":25,"loot":"monster","name":"Tinker's Pack","quality":"uncommon","sell":600,"stack":1},
+  {"bag_slots":16,"base":"minecraft:leather","id":"wayfarers_knapsack","ilvl":45,"loot":"monster","name":"Wayfarer's Knapsack","quality":"rare","sell":2500,"stack":1},
+  {"bag_slots":18,"base":"minecraft:leather","bind":"pickup","drop":false,"flavor":"It has never once been full.","id":"bottomless_purse_of_usury","ilvl":60,"name":"Bottomless Purse of Usury","quality":"epic","sell":5000,"stack":1}
+]

@@ -1,0 +1,124 @@
+# Boss loot for dungeons and raids. Built into items/instance_loot.json by tools/gen_instance_loot.ps1.
+# "@ ilvl req quality" starts a block. Lines: id | name | slot | type | stats | bonus | flavor
+# stats: str agi sta int spi (proportions; the item budget scales them). bonus: sp ap rap crit scrit hit shit haste dodge parry block bv def mp5 fr frr nr sr ar allr
+
+# Howard's Hole (14-18)
+@ 20 15 rare
+pells_powder_horn | Pell's Powder Horn | ranged | gun | agi2 sta1 | | Dry powder, wet country.
+quartermasters_buff_coat | Quartermaster's Buff Coat | chest | leather | agi2 sta2 | |
+loom_mother_silk_wraps | Loom-Mother's Silk Wraps | wrist | cloth | int2 spi1 | sp2 |
+spider_eye_signet | Spider-Eye Signet | finger | | sta1 agi1 | crit1 |
+howards_redcoat | Howard's Tory Redcoat | chest | mail | str2 sta2 | | Still smells of the King's rum.
+shade_of_the_kings_man | Shade of the King's Man | one_hand | sword | str2 sta1 | |
+moon_eyed_carving | Moon-eyed Carving | trinket | | sta1 | sp6 | Its eyes are only ever shut in daylight.
+pale_watchers_hood | Pale Watcher's Hood | head | cloth | int2 sta1 spi1 | |
+tunnel_wardens_greaves | Tunnel Warden's Greaves | legs | plate | str2 sta2 | def2 |
+
+# The Flood Cellars (22-26)
+@ 28 23 rare
+shulls_sluice_gauntlets | Shull's Sluice Gauntlets | hands | plate | str2 sta1 | |
+foremans_tally_stick | Foreman's Tally Stick | off_hand | held | int2 spi1 | |
+silt_mothers_mantle | Silt Mother's Mantle | shoulder | leather | agi2 sta1 | |
+siltstone_ring | Siltstone Ring | finger | | sta1 int1 | mp5 1 |
+drowned_millers_maul | Drowned Miller's Maul | two_hand | mace | str3 sta2 | | Ground grain for forty years and men for one night.
+millrace_boots | Millrace Boots | feet | mail | agi1 sta2 int1 | |
+high_water_mark | High-Water Mark | neck | | sta2 spi1 | sp3 |
+
+# Flat Top Cellars (30-34)
+@ 36 31 rare
+kennelmasters_whip | Kennelmaster's Whip | one_hand | fist | agi2 sta1 | |
+hound_hide_jerkin | Hound-Hide Jerkin | chest | leather | agi2 sta2 | |
+housekeepers_keyring | Housekeeper's Key-Ring | trinket | | spi2 | mp5 2 | Every lock in the manor but one.
+arsenic_tea_service | Arsenic Tea Service | off_hand | held | int2 | sp3 |
+varneys_cravat | Varney's Cravat | neck | | sta1 agi1 | crit1 |
+fang_of_the_disgraced_cousin | Fang of the Disgraced Cousin | one_hand | dagger | agi2 sta1 | | A Hern by blood. Two bloods, now.
+vampire_hunters_vambraces | Vampire-Hunter's Vambraces | wrist | plate | str2 sta1 | |
+
+# The Dragaman's Hole (36-40)
+@ 42 37 rare
+wills_rope_knife | Will's Rope-Knife | one_hand | dagger | agi2 sta1 | | He cut the rope and kept the knife.
+toms_traveling_cloak | Tom's Travelling Cloak | back | | sta1 agi1 | |
+faithless_brothers_belt | Faithless Brothers' Belt | waist | mail | str1 sta2 int1 | |
+cinderjaw_collar | Cinderjaw's Collar | neck | | str1 sta1 | hit1 |
+hellhound_hide_leggings | Hellhound-Hide Leggings | legs | leather | agi2 sta2 | fr 5 |
+dragamans_firebrand | Dragaman's Firebrand | two_hand | sword | str3 sta2 | |
+coal_from_the_dragamans_hearth | Coal from the Dragaman's Hearth | trinket | | | sp9 | It has not cooled since the tale was first told.
+emberscale_shoulders | Emberscale Shoulders | shoulder | plate | str2 sta2 | fr 5 |
+jacks_borrowed_robe | Jack's Borrowed Robe | chest | cloth | int2 spi2 sta1 | |
+
+# Spearfinger's Ledge (42-45)
+@ 48 42 rare
+stone_coat_gauntlets | Stone-coat Gauntlets | hands | plate | sta2 str1 | def3 |
+ledge_stalkers_boots | Ledge Stalker's Boots | feet | leather | agi2 sta1 | |
+liver_takers_hook | Liver-Taker's Hook | off_hand | dagger | agi2 | crit1 |
+raven_feather_mantle | Raven-Feather Mantle | shoulder | cloth | int2 spi1 | sp3 |
+spearfingers_finger | Spearfinger's Finger | one_hand | dagger | agi2 sta1 | crit1 | Her one weak spot, now yours.
+grandmothers_stone_skin | Grandmother's Stone Skin | chest | mail | sta3 str1 | |
+utlunta_witch_cord | Witch-Cord of the Ledge | waist | cloth | int2 sta1 | sp3 |
+stone_singers_staff | Stone-Singer's Staff | two_hand | staff | int3 spi2 sta1 | sp5 |
+
+# Greed's Vault (55-60)
+@ 62 56 rare
+tallymans_abacus | Tallyman's Abacus | off_hand | held | int2 spi1 | sp4 |
+ledger_bound_bracers | Ledger-Bound Bracers | wrist | mail | agi2 sta1 | |
+usurers_rings | Usurer's Ring | finger | | int1 sta1 | scrit1 |
+compound_interest_cloak | Cloak of Compound Interest | back | | sta1 str1 | ap20 |
+loaded_dice | Loaded Dice | trinket | | | crit1 hit1 | They have never lost, which is the trouble.
+wager_keepers_rapier | Wager-Keeper's Rapier | one_hand | sword | agi2 sta1 | hit1 |
+hoard_wardens_scale | Hoard-Warden's Scale | off_hand | shield | sta2 | block1 bv20 |
+gilded_wyrm_fang | Gilded Wyrm-Fang | two_hand | polearm | str3 sta2 | crit1 |
+
+# Uktena's Pool (10-player raid, 50)
+@ 58 50 epic
+crest_crystal_of_the_uktena | Crest-Crystal of the Uktena | trinket | | | sp12 scrit1 | Look into it and you see the hour of your death. Most people put it down.
+horned_serpent_scale_mail | Horned Serpent Scale Mail | chest | mail | agi2 sta2 int1 | |
+coils_of_the_deep_pool | Coils of the Deep Pool | waist | plate | str2 sta2 | def3 |
+watauga_gorge_trident | Watauga Gorge Trident | two_hand | polearm | str3 sta2 | crit1 |
+venom_drinkers_gloves | Venom-Drinker's Gloves | hands | cloth | int2 sta1 | sp5 nr 8 |
+
+# Silene's Lair (40-player raid, 60)
+@ 68 60 epic
+dragonbone_greatsword | Dragonbone Greatsword | two_hand | sword | str3 sta2 | crit1 | St. George's dragon was the mother. This is the daughter.
+silene_scale_breastplate | Silene-Scale Breastplate | chest | plate | str2 sta3 | def4 fr 10 |
+eye_of_silene | Eye of Silene | neck | | sta1 int2 | sp8 |
+broodmothers_talon | Broodmother's Talon | one_hand | fist | agi2 sta1 | crit1 hit1 |
+wingshadow_cloak | Wingshadow Cloak | back | | agi2 sta1 | fr 8 |
+heart_of_the_last_dragon | Heart of the Last Dragon | trinket | | sta3 | fr 10 | Still beating, slowly, in its box.
+
+# The Sevenfold Temple (40-player raid, 60)
+@ 66 60 epic
+endless_bed_linens | Linens of the Endless Bed | chest | cloth | int3 spi2 sta1 | | Softer than anything you have ever slept on. Do not lie down.
+slumberers_sash | Slumberer's Sash | waist | leather | agi2 sta2 | |
+lullaby_ring | Lullaby Ring | finger | | spi2 sta1 | mp5 3 |
+yawning_mace | The Yawning Mace | one_hand | mace | str2 sta2 | |
+@ 68 60 epic
+gluttons_belt_of_many_notches | Glutton's Belt of Many Notches | waist | plate | str3 sta2 | | Let out, and out, and out.
+banquet_carving_knife | Banquet Carving Knife | one_hand | dagger | agi2 sta1 | crit1 |
+tankard_of_bottomless_thirst | Tankard of Bottomless Thirst | off_hand | held | sta2 spi2 | |
+gorging_pauldrons | Gorging Pauldrons | shoulder | mail | str2 sta2 agi1 | |
+@ 70 60 epic
+what_if_gloves | What-If Gloves | hands | leather | agi2 sta1 | hit1 |
+leering_mask | Leering Mask | head | cloth | int2 sta2 | sp6 | It looks at people the way he did.
+parlour_cushion | Parlour Cushion | off_hand | held | int1 spi2 | mp5 3 |
+lusts_greasy_signet | Lust's Greasy Signet | finger | | agi2 sta1 | |
+@ 72 60 epic
+mask_of_a_thousand_faces | Mask of a Thousand Faces | head | leather | agi2 sta2 | crit1 |
+borrowed_likeness | Borrowed Likeness | trinket | | agi1 str1 | ap30 |
+coveting_cord | Coveting Cord | waist | cloth | int2 sta1 | sp6 |
+envys_green_blade | Envy's Green Blade | one_hand | sword | str2 sta1 | hit1 |
+@ 74 60 epic
+purse_of_the_unseen | Purse of the Unseen | trinket | | | haste1 crit1 | Nobody has ever seen inside it, either.
+greeds_grasping_gauntlets | Greed's Grasping Gauntlets | hands | plate | str2 sta2 | |
+miserly_slippers | Miserly Slippers | feet | cloth | int2 spi1 sta1 | sp5 |
+soul_wager_bow | Soul-Wager Bow | ranged | bow | agi2 | rap20 |
+@ 76 60 epic
+wraths_dark_glasses | Wrath's Dark Glasses | head | mail | agi2 sta2 int1 | | Never take them off. He doesn't.
+blind_mans_cane | Blind Man's Cane | two_hand | staff | int3 sta2 spi1 | sp9 |
+gray_suit_of_quiet_fury | Gray Suit of Quiet Fury | chest | leather | agi3 sta2 | |
+cinder_of_the_obliterated | Cinder of the Obliterated | neck | | str2 sta1 | crit1 |
+@ 78 60 epic
+crown_of_spotless_pride | Crown of Spotless Pride | head | plate | str2 sta3 | def5 | Polished every hour by someone else.
+clean_hands_gloves | Clean Hands | hands | cloth | int2 sta1 | sp7 shit1 |
+sanctimonious_scepter | Sanctimonious Scepter | one_hand | mace | int2 spi2 sta1 | sp10 |
+mirror_of_vanity | Mirror of Vanity | trinket | | sta2 | sp8 |
+prides_unblemished_legplates | Pride's Unblemished Legplates | legs | plate | str3 sta2 | |

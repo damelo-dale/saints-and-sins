@@ -1,0 +1,36 @@
+[
+  { "id": "bitter_bolt", "name": "Bitter Bolt", "calling": "hedge_witch", "level": 1, "icon": "minecraft:wither_rose",
+    "cost": 12, "cast": 1.7, "range": 30, "target": "enemy", "school": "shadow",
+    "desc": "Ritual. Hurl a knot of spite tied in black thread for 4 to 6 shadow damage.",
+    "effects": [ { "type": "damage", "min": 4, "max": 6, "coef": 0.8 } ] },
+
+  { "id": "hex_of_thorns", "name": "Hex of Thorns", "calling": "hedge_witch", "level": 1, "icon": "minecraft:sweet_berries",
+    "cost": 10, "range": 30, "target": "enemy", "school": "shadow",
+    "desc": "Ritual. Curse an enemy so that thorns grow inward, dealing 10 shadow damage over 15 seconds.",
+    "effects": [ { "type": "dot", "per_tick": 2, "ticks": 5, "interval": 3, "coef": 0.2 } ] },
+
+  { "id": "drain_the_wick", "name": "Drain the Wick", "calling": "hedge_witch", "level": 4, "icon": "minecraft:candle",
+    "cost": 18, "range": 25, "target": "enemy", "school": "shadow",
+    "desc": "Ritual. Pinch out the target's candle: 12 shadow damage over 10 seconds, and you are healed for half of it.",
+    "effects": [ { "type": "dot", "per_tick": 2.4, "ticks": 5, "interval": 2, "coef": 0.2, "leech": 0.5 } ] },
+
+  { "id": "poppet_ward", "name": "Poppet Ward", "calling": "hedge_witch", "level": 6, "icon": "minecraft:armor_stand",
+    "cost": 20, "cooldown": 20, "target": "self", "school": "shadow",
+    "desc": "Ritual. A stitched poppet takes your blows: absorbs 10 damage for 30 seconds.",
+    "effects": [ { "type": "absorb", "amount": 10, "coef": 1.0, "duration": 30 } ] },
+
+  { "id": "bogey_fright", "name": "Bogey Fright", "calling": "hedge_witch", "level": 8, "icon": "minecraft:carved_pumpkin",
+    "cost": 15, "cooldown": 20, "cast": 1.5, "range": 20, "target": "enemy", "school": "shadow",
+    "desc": "Spell. Tell the target what waits under its bed, and make it believe you. It flees in terror for 6 seconds. Damage may break the effect.",
+    "effects": [ { "type": "fear", "duration": 6 } ] },
+
+  { "id": "offering", "name": "Blood Price", "calling": "hedge_witch", "level": 10, "icon": "minecraft:redstone",
+    "cost": 0, "target": "self", "school": "shadow",
+    "desc": "Ritual. Pay the rite in blood: lose 15% of your health and gain three times as much mana.",
+    "effects": [ { "type": "life_tap", "health": 0.15, "mana": 3 } ] },
+
+  { "id": "wither_curse", "name": "Curse of Withering", "calling": "hedge_witch", "level": 12, "icon": "minecraft:wither_skeleton_skull",
+    "cost": 20, "range": 30, "target": "enemy", "school": "shadow",
+    "desc": "Ritual. Rot a foe from within: 24 shadow damage over 24 seconds, and its movement is slowed while it lasts.",
+    "effects": [ { "type": "dot", "per_tick": 3, "ticks": 8, "interval": 3, "coef": 0.25 }, { "type": "slow", "duration": 24 } ] }
+]

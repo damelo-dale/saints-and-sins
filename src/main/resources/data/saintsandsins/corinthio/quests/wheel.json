@@ -1,0 +1,16 @@
+[
+  {
+    "id": "herbs_of_seeing", "title": "Herbs of Seeing", "giver": "elder_ambrosius", "faction": "wheel",
+    "objectives": [
+      { "type": "collect", "target": "minecraft:red_mushroom", "count": 4, "label": "Red mushrooms" },
+      { "type": "collect", "target": "minecraft:brown_mushroom", "count": 4, "label": "Brown mushrooms" }
+    ],
+    "rewards": { "choice": ["homespun_robe_owl", "rawhide_jerkin_fox", "rawhide_jerkin_owl", "ring_knit_hauberk_ox", "ring_knit_hauberk_raven"], "xp": 80, "items": [ { "id": "minecraft:glass_bottle", "count": 4 } ], "rep": { "wheel": 300 } }
+  },
+  {
+    "id": "the_wheel_turns", "title": "The Wheel Turns", "giver": "elder_ambrosius", "faction": "wheel",
+    "requires": ["herbs_of_seeing"],
+    "objectives": [ { "type": "talk", "target": "simon_hern", "count": 1, "label": "Sound out Lord Simon Hern" } ],
+    "rewards": { "choice": ["homespun_robe_owl", "rawhide_jerkin_fox", "rawhide_jerkin_owl", "ring_knit_hauberk_ox", "ring_knit_hauberk_raven"], "xp": 100, "rep": { "wheel": 500, "aquillar": -150 } }
+  }
+]

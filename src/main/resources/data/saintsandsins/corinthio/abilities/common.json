@@ -1,0 +1,10 @@
+[
+  { "id": "attack", "name": "Attack", "calling": "any", "level": 1, "icon": "minecraft:iron_sword",
+    "range": 5, "target": "enemy", "gcd": false,
+    "desc": "Start or stop attacking your target with your melee weapon (or your fists). Keeps swinging as fast as the weapon allows.",
+    "effects": [] },
+  { "id": "shoot", "name": "Shoot", "calling": "any", "level": 1, "icon": "minecraft:bow",
+    "range": 24, "target": "enemy", "gcd": false,
+    "desc": "Shoot your ranged weapon (bow, crossbow, handgonne, thrown or wand) at the enemy. Repeats as fast as the weapon allows.",
+    "effects": [ { "type": "ranged" } ] }
+]

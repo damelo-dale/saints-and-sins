@@ -1,0 +1,5 @@
+# Mother Commons, The Ashen  (npc id: mother_commons)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+Sit, $N, eat. Nobody owns the soil and nobody owns the harvest. That fool Jack would sell the very ash we stand on if he could find a buyer.

@@ -1,0 +1,14 @@
+# quest id: every_bang_has_its_day, given by: jack_coin
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The old woman's hammer will crack the sword. But the Stone? The Stone needs a little encouragement. Black powder, $N, a dozen measures. Creepers walk round full of it, the generous souls.
+
+I'll pack it into a keg myself. Fair warning: I've never done this before. Neither has anybody else. That's what makes it exciting.
+
+[progress]
+A dozen measures of powder. Don't stand near the ones that hiss.
+
+[complete]
+One keg, packed by my own hand, labelled "Handle with Joy." If the Herns ask, it's cider. If they drink it, that's their own lookout.

@@ -1,0 +1,5 @@
+# Lord Simon Hern, House Hern of Aquillar  (npc id: simon_hern)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+Ah, $N. Upon a rock my forefather built a church, and upon that rock my family built a kingdom. A kingdom needs walls. My cousin Petra disagrees, as she disagrees with most things.

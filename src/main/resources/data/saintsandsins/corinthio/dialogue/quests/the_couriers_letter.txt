@@ -1,0 +1,13 @@
+# quest id: the_couriers_letter
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+
+[offer]
+The letter is from a Company factor to someone in Three Forks whose name has been scraped off. It lists which toll-keepers on the escarpment road take bribes, and what each one costs.
+
+Old Nan Coggins at Pilgrim's Cross buys information like this. She will want to see it.
+
+[progress]
+Old Nan is at Pilgrim's Cross.
+
+[complete]
+Well now. Somebody's going to be very unhappy that this went missing. Here, for your trouble. And $N, if you find any more of these, bring them straight to me and nobody else.

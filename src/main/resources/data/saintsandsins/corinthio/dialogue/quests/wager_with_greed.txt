@@ -1,0 +1,14 @@
+# A Wager You Cannot Win  (quest id: wager_with_greed, given by: hierophant_vesper)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The Unseen Mother has offered you a wager. Nobody has seen her, so the offer came through me. Bring three ingots of gold. If the sun rises tomorrow, she keeps them. If it does not, you may keep them.
+
+Yes, I know. Everyone takes the bet anyway. That is rather the point of her.
+
+[progress]
+She is waiting. She is always waiting, and she is always counting.
+
+[complete]
+The sun will rise and the gold is hers. You lose, as everyone does. But you lost to Greed willingly, and she marks that. Mishi welcomes losers who know they have lost.

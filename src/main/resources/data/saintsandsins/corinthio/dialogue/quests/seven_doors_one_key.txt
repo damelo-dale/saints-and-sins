@@ -1,0 +1,16 @@
+# quest id: seven_doors_one_key, given by: hierophant_vesper
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The sword in the Stone, $N. The Herns call it a crown and the Sons call it a saint's blade. The Seven know better: it is a tithe. It was left in this realm as a payment owed and never paid, and the gods have been waiting a long time to collect.
+
+When it is placed in their hands, the doors between this world and theirs open. All seven of them. Go and look at it. Then speak to the old hermit who guards it. He will not want to talk to you; let him talk anyway.
+
+[progress]
+Look on the tithe. Let the hermit preach at you. It is good for the soul.
+
+[complete]
+The hermit says the Stone has a will of its own. Good. Pride has a will of his own. Wrath has a will of his own. Wills can be bargained with.
+
+Each of the Seven wants something before the sword is given. We will start with the hungriest.

@@ -1,0 +1,13 @@
+# quest id: fire_on_rich_mountain
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+
+[offer]
+The beacons have gone dark north of the town, $N, and a realm that cannot see its own borders is half lost already. Take this torch up Rich Mountain and light the old beacon. Northgate will see it, and Northgate will know the crown is still awake.
+
+Use the torch from your bags when you stand at the beacon.
+
+[progress]
+Rich Mountain is north of the town. You will see the beacon cairn from the road.
+
+[complete]
+I saw the glow from the hall window. Good. Let the Wheel see it too.

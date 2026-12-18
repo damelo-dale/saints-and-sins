@@ -1,0 +1,14 @@
+# Ear Marks  (quest id: tf_ear_marks, given by: tf_asa_moretz)
+
+[offer]
+I never touched his race. But I'll tell you who's been touching my pasture. Every week this summer, a herd of hogs has come through my fence and eaten the corn down to the stalk. Hogs run loose in the bottoms, sure. But these ones are marked, and the mark's a crop and an under-bit on the left ear.
+
+That's the Coffey mark. Ezra's turning his hogs into my corn and crying about his water. Bring me the ears off six of them, and I'll take them to the reeve myself. Or you take them. He'll believe a stranger sooner than a Moretz.
+
+[progress]
+Six ears. The hogs are rooting all through the bottoms, and they're ornery.
+
+[complete]
+Coffey-marked hogs in Moretz corn. I've seen this quarrel in my grandfather's ledgers, $N. The Coffeys and the Moretzes have been at it since before the Tower was built.
+
+But six marked ears are six marked ears. Ezra will pay Asa for the corn and Asa will pay Ezra for the race, whoever opened it, and they'll both hate me. That is what a reeve is for.

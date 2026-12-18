@@ -1,0 +1,46 @@
+[
+  { "id": "blow_of_mercy", "name": "Blow of Mercy", "calling": "hospitaller", "level": 1, "icon": "minecraft:iron_shovel",
+    "cost": 10, "range": 4, "target": "enemy",
+    "desc": "Strike for weapon damage plus 2, and heal yourself for 3 health.",
+    "effects": [ { "type": "weapon", "bonus": 2 }, { "type": "heal", "self": true, "min": 3, "max": 3, "coef": 0.2 } ] },
+
+  { "id": "litany_of_healing", "name": "Litany of Healing", "calling": "hospitaller", "level": 1, "icon": "minecraft:glistering_melon_slice",
+    "cost": 25, "cast": 2.5, "range": 30, "target": "friendly", "school": "holy",
+    "desc": "Prayer. Heals a friend for 10 to 13 health.",
+    "effects": [ { "type": "heal", "min": 10, "max": 13, "coef": 0.7 } ] },
+
+  { "id": "our_lords_the_sick", "name": "Our Lords the Sick", "calling": "hospitaller", "level": 2, "icon": "minecraft:white_banner",
+    "cost": 20, "target": "self", "school": "holy",
+    "desc": "Prayer. The rule of the Hospital: everyone within 30 yards gains 5 Stamina and 2 Spirit for 10 minutes.",
+    "effects": [ { "type": "buff", "party": true, "duration": 600, "stats": { "stamina": 5, "spirit": 2 } } ] },
+
+  { "id": "bind_wounds", "name": "Bind Wounds", "calling": "hospitaller", "level": 4, "icon": "minecraft:white_wool",
+    "cost": 20, "range": 30, "target": "friendly", "school": "holy",
+    "desc": "Bind a friend's wounds, healing 15 health over 12 seconds.",
+    "effects": [ { "type": "hot", "per_tick": 3.75, "ticks": 4, "interval": 3, "coef": 0.15 } ] },
+
+  { "id": "hospice_ward", "name": "Hospice Ward", "calling": "hospitaller", "level": 6, "icon": "minecraft:shield",
+    "cost": 20, "cooldown": 15, "range": 30, "target": "friendly", "school": "holy",
+    "desc": "Take a friend under the Hospital's protection, absorbing 12 damage for 12 seconds.",
+    "effects": [ { "type": "absorb", "amount": 12, "coef": 0.4, "duration": 12 } ] },
+
+  { "id": "eight_pointed_cross", "name": "Eight-Pointed Cross", "calling": "hospitaller", "level": 8, "icon": "minecraft:end_rod",
+    "cost": 30, "cooldown": 10, "target": "none", "school": "holy",
+    "desc": "The cross of the Order blazes around you: 4 to 6 holy damage to enemies and 4 to 6 healing to friends within 8 yards.",
+    "effects": [ { "type": "damage", "min": 4, "max": 6, "coef": 0.2, "radius": 8 }, { "type": "heal", "min": 4, "max": 6, "coef": 0.2, "radius": 8, "friendly": true } ] },
+
+  { "id": "hold_the_gate", "name": "Hold the Gate", "calling": "hospitaller", "level": 10, "icon": "minecraft:iron_door",
+    "cost": 15, "cooldown": 30, "range": 4, "target": "enemy",
+    "desc": "Throw your shoulder into an enemy: 3 damage and a 3-second stun.",
+    "effects": [ { "type": "damage", "min": 3, "max": 3, "ap_coef": 0.02 }, { "type": "stun", "duration": 3 } ] },
+
+  { "id": "washing_of_feet", "name": "Washing of Feet", "calling": "hospitaller", "level": 12, "icon": "minecraft:water_bucket",
+    "cost": 0, "cooldown": 300, "range": 30, "target": "friendly", "gcd": false, "school": "holy",
+    "desc": "The humblest service and the strongest: heals a friend for 35 to 40 health at once.",
+    "effects": [ { "type": "heal", "min": 35, "max": 40, "coef": 1.0 } ] },
+
+  { "id": "walls_of_krak", "name": "Walls of Krak", "calling": "hospitaller", "level": 14, "icon": "minecraft:stone_bricks",
+    "cost": 20, "cooldown": 60, "target": "self", "gcd": false,
+    "desc": "Stand like the Order's great castle: absorbs 20 damage and adds 60 armor for 12 seconds.",
+    "effects": [ { "type": "absorb", "amount": 20, "ap_coef": 0.05, "duration": 12 }, { "type": "buff", "duration": 12, "stats": { "armor": 60 } } ] }
+]

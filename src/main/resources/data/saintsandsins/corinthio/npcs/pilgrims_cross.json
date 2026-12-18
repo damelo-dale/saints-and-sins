@@ -1,0 +1,50 @@
+[
+  {
+    "id": "brother_aldric", "name": "Brother-Captain Aldric", "title": "Sons of St. George",
+    "faction": "sons_of_st_george", "skin": "steve", "hub": [0, -9]
+  },
+  {
+    "id": "simon_hern", "name": "Lord Simon Hern", "title": "House Hern of Aquillar",
+    "faction": "aquillar", "skin": "kai", "hub": [-9, -3]
+  },
+  {
+    "id": "petra_hern", "name": "Lady Petra Hern", "title": "House Hern of Aquillar",
+    "faction": "aquillar", "skin": "makena", "hub": [-9, 3]
+  },
+  {
+    "id": "elder_ambrosius", "name": "Elder Ambrosius", "title": "The Wheel",
+    "faction": "wheel", "skin": "noor", "hub": [-5, 9]
+  },
+  {
+    "id": "hierophant_vesper", "name": "Hierophant Vesper", "title": "Mishi",
+    "faction": "mishi", "skin": "zuri", "hub": [5, 9]
+  },
+  {
+    "id": "jack_coin", "name": "Jack Coin", "title": "The Ashen",
+    "faction": "ashen", "skin": "efe", "hub": [9, -3]
+  },
+  {
+    "id": "mother_commons", "name": "Mother Commons", "title": "The Ashen",
+    "faction": "ashen", "skin": "sunny", "hub": [9, 3]
+  },
+  {
+    "id": "shepherd_tobias", "name": "Shepherd Tobias", "title": "Keeper of the Downs",
+    "skin": "ari", "hub": [4, -7]
+  },
+  {
+    "id": "goodwife_emmet", "name": "Goodwife Emmet", "title": "Granary Keeper",
+    "skin": "alex", "hub": [-4, -7],
+    "vendor": ["wayfarers_bread", "mountain_cheese", "spring_water", "sweet_cider", "minor_healing_draught", "minor_mana_draught"]
+  },
+  {
+    "id": "hob_slowfoot", "name": "Hob Slowfoot", "title": "Royal Courier",
+    "skin": "steve", "hub": [3, 4]
+  },
+  {
+    "id": "mags_pennywhistle", "name": "Mags Pennywhistle", "title": "Peddler",
+    "skin": "kai", "hub": [-3, 4],
+    "vendor": ["linen_wraps", "hide_gloves", "rope_belt", "riveted_gauntlets", "wool_travel_cloak", "linen_leggings", "hide_trousers",
+               "iron_cuisses", "leather_cap", "pot_helm", "woodsmans_hatchet", "boning_knife", "ash_quarterstaff",
+               "tabard_st_george", "tabard_ashen", "tabard_mishi", "tabard_aquillar", "tabard_wheel"]
+  }
+]

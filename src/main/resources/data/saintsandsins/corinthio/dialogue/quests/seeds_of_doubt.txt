@@ -1,0 +1,14 @@
+# quest id: seeds_of_doubt, given by: elder_ambrosius
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Before the Wheel takes the sword, the crown must be divided against itself. Lady Petra disagrees with her cousin about everything. Go and sound her out. Discover whether she would accept a realm with no crown at all if it brought the bridges she wants.
+
+And there is a crown informer at the Vale of the Cross, a reeve named Bellamy, who has been writing down the names of every Elder he sees. The spirits recommend that he stop.
+
+[progress]
+Lady Petra, and then Bellamy. Discretion, $N.
+
+[complete]
+Petra will not betray her cousin, but she listened, and that is a beginning. Bellamy is writing nothing down any more. The spirits are satisfied. I am satisfied. Now we turn to the Stone.

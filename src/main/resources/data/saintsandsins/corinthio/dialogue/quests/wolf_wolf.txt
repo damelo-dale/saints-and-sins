@@ -1,0 +1,14 @@
+# Wolf! Wolf!  (quest id: wolf_wolf, given by: shepherd_tobias)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+When I was a lad I cried wolf to see the village come running. They came twice, and the third time, when the wolf was real, they did not. I have paid for that lie my whole life.
+
+Now the dead walk the downs at night and the flock grows thinner. Nobody believes me. Will you? Put five of the restless dead back in the ground, and maybe they'll listen to an old liar once more.
+
+[progress]
+Have you seen them? Tell me you've seen them.
+
+[complete]
+So it's true, and someone believes me at last. Bless you, $N. Take this wool. It's all a shepherd has, but it's honestly given.

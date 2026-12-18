@@ -1,0 +1,35 @@
+{
+  "id": "uktenas_pool", "name": "Uktena's Pool", "kind": "raid", "size": 10, "levels": [50, 52], "req": 48,
+  "entrance": [-5200, -6800], "style": "cave",
+  "lore": "Under the Watauga gorge the horned serpent coils in a pool that never reaches the river. Whoever looks at the crystal in its brow sees the day they will die. Its blood is the Ashen's finest poison.",
+  "palette": {"floor": ["minecraft:prismarine", "minecraft:dark_prismarine", "minecraft:mossy_cobblestone", "minecraft:stone"], "wall": ["minecraft:stone", "minecraft:mossy_cobblestone", "minecraft:prismarine_bricks"],
+              "ceiling": ["minecraft:stone", "minecraft:dripstone_block"], "light": "minecraft:sea_lantern", "accent": "minecraft:dark_prismarine",
+              "deco": ["minecraft:sea_pickle", "minecraft:moss_carpet", "minecraft:bone_block"], "liquid": "minecraft:water"},
+  "rooms": [
+    {"size": [16, 8, 14]},
+    {"size": [28, 10, 24], "water": 1, "packs": [["serpentkin", "serpentkin", "spawnling"], ["serpentkin", "spawnling", "spawnling"], ["venom_priest", "serpentkin"]]},
+    {"size": [28, 12, 26], "packs": [["gorge_crawler", "gorge_crawler"], ["venom_priest", "serpentkin", "serpentkin"], ["gorge_crawler", "spawnling", "spawnling"]]},
+    {"size": [44, 18, 40], "boss": "uktena", "water": 5}
+  ],
+  "mobs": {
+    "serpentkin": {"entity": "minecraft:drowned", "name": "Serpentkin Guard", "elite": true, "hp": 6, "dmg": 4.2, "kind": "humanoid"},
+    "spawnling": {"entity": "minecraft:guardian", "name": "Uktena Spawnling", "elite": true, "hp": 4, "dmg": 3.4, "kind": "beast"},
+    "venom_priest": {"entity": "minecraft:witch", "name": "Venom-Priest", "elite": true, "hp": 5, "dmg": 3.9, "kind": "humanoid"},
+    "gorge_crawler": {"entity": "minecraft:spider", "name": "Gorge Crawler", "elite": true, "hp": 5, "dmg": 4.2, "scale": 1.4, "kind": "beast"}
+  },
+  "bosses": {
+    "uktena": {"name": "The Uktena", "title": "Horned Serpent of the Gorge", "entity": "minecraft:elder_guardian", "hp": 140, "dmg": 7.5, "scale": 1.6, "lv_bonus": 3, "kind": "dragonkin",
+      "yell": {"aggro": "Who looks upon the crest? Then look, and see your death!", "death": "The crystal... goes... dark...", "berserk": "The pool will have you all."},
+      "abilities": [
+        {"type": "volley", "name": "Venom Spit", "every": 6, "dmg": 1.3, "targets": 3, "particle": "minecraft:item_slime"},
+        {"type": "dot", "name": "Uktena Venom", "every": 10, "dmg": 0.8, "dur": 12, "targets": 3, "icon": "minecraft:spider_eye"},
+        {"type": "stun", "name": "The Crest's Gaze", "every": 25, "first": 15, "targets": 2, "dur": 4, "yell": "Look into the crest!"},
+        {"type": "nova", "name": "Coil Crush", "every": 30, "first": 20, "cast": 3, "dmg": 2.6, "r": 12},
+        {"type": "eruption", "name": "Geyser", "every": 14, "dmg": 1.3, "r": 3, "dur": 5, "count": 5, "particle": "minecraft:bubble_column_up"},
+        {"type": "summon", "name": "Spawnlings Rise", "at": 66, "adds": ["spawnling"], "count": 3},
+        {"type": "summon", "name": "Spawnlings Rise", "at": 33, "adds": ["spawnling"], "count": 4},
+        {"type": "enrage", "name": "Frenzy of the Deep", "at": 15, "mult": 1.4}],
+      "berserk": 540,
+      "loot": ["crest_crystal_of_the_uktena", "horned_serpent_scale_mail", "coils_of_the_deep_pool", "watauga_gorge_trident", "venom_drinkers_gloves"], "drops": 2}
+  }
+}

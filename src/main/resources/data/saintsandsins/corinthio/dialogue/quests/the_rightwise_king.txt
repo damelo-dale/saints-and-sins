@@ -1,0 +1,16 @@
+# quest id: the_rightwise_king, given by: simon_hern
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Tomorrow at noon, in front of the bishops, the Sons and every reeve in Corinthio, I will draw the sword. Jack Coin has sent his powder-monkeys to blow the Knob before I get there.
+
+Stop them, $N. Then stand at my right hand as I take what is mine.
+
+[progress]
+The powder-monkeys first. Then the sword.
+
+[complete]
+It came out of the Stone like a knife out of butter. You heard the crowd. "Rightwise born!" I always knew it, but it is nice when the rock agrees.
+
+Corinthio will have walls again, and a king behind them who cannot be doubted. Wear this helm, Crownwarden. You have earned the title.

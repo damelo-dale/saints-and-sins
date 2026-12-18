@@ -1,0 +1,14 @@
+# Bring Caleb Home  (quest id: tf_bring_caleb_home, given by: tf_reeve_councill)
+
+[offer]
+The boy's been kept in a springhouse for four days on cornbread and fright. He'll walk, but he won't walk fast, and Riddle had more men than the ones you killed.
+
+Bring him up the cove to the Wilkes road, where the watch can take him on to town. Stay close to him. If he falls behind, wait for him.
+
+[progress]
+Is Caleb with you?
+
+[complete]
+Oh. Oh, Caleb.
+
+I have nothing to give you that's worth this, $N. Take what I have anyway. You'll hurt my feelings if you don't.

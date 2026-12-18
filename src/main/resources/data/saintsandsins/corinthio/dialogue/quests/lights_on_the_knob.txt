@@ -1,0 +1,14 @@
+# quest id: lights_on_the_knob, given by: hermit_silas
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Since the Stone rose, lights have been dancing on the ridge at dusk. Will-o'-the-wisps, my grandmother called them; jack-o'-lanterns. They lead pilgrims off the cliff edge and laugh about it.
+
+I have buried two already, $N. I am a man of peace, but I am also a man with a shovel and a sore back. Snuff out five of the lights before I have to dig again.
+
+[progress]
+They come out near the Stone. Swing at the brightest one.
+
+[complete]
+Quiet at last. Here, take these draughts. Rest a while if you need to, and then go and tell whoever sent you that the Stone does not care how many swords they bring. It has its own opinion about who draws it.

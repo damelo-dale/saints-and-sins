@@ -1,0 +1,41 @@
+[
+  { "id": "bark_the_squirrel", "name": "Bark the Squirrel", "calling": "longhunter", "level": 1, "icon": "minecraft:oak_log",
+    "cost": 10, "cooldown": 6, "range": 35, "target": "enemy", "melee": false,
+    "desc": "A quick, precise shot: ranged weapon damage plus 3. Needs a ranged weapon and shot or arrows.",
+    "effects": [ { "type": "ranged", "bonus": 3 } ] },
+
+  { "id": "ways_of_the_woods", "name": "Ways of the Woods", "calling": "longhunter", "level": 1, "icon": "minecraft:fern",
+    "cost": 10, "target": "self",
+    "desc": "Move as the woods taught you: 4 Agility and 10% speed for 10 minutes.",
+    "effects": [ { "type": "buff", "duration": 600, "stats": { "agility": 4, "speed": 10 } } ] },
+
+  { "id": "snare_line", "name": "Snare Line", "calling": "longhunter", "level": 4, "icon": "minecraft:tripwire_hook",
+    "cost": 15, "cooldown": 15, "range": 25, "target": "enemy", "melee": false, "school": "nature",
+    "desc": "A thrown snare catches the enemy's leg, rooting it for 6 seconds.",
+    "effects": [ { "type": "root", "duration": 6 } ] },
+
+  { "id": "long_rifle_shot", "name": "Long Rifle Shot", "calling": "longhunter", "level": 6, "icon": "minecraft:spyglass",
+    "cost": 20, "cast": 2.5, "cooldown": 6, "range": 40, "target": "enemy", "melee": false,
+    "desc": "Take your time and squeeze: ranged weapon damage times 1.5 plus 6.",
+    "effects": [ { "type": "ranged", "mult": 1.5, "bonus": 6 } ] },
+
+  { "id": "fire_and_fall_back", "name": "Fire and Fall Back", "calling": "longhunter", "level": 8, "icon": "minecraft:rabbit_hide",
+    "cost": 10, "cooldown": 20, "target": "self", "gcd": false,
+    "desc": "Leap back 10 yards, out of reach. You take no damage from the landing.",
+    "effects": [ { "type": "leap", "dir": "back", "power": 1.4, "up": 0.5 } ] },
+
+  { "id": "over_mountain_volley", "name": "Over-Mountain Volley", "calling": "longhunter", "level": 10, "icon": "minecraft:arrow",
+    "cost": 30, "cooldown": 15, "range": 35, "target": "enemy", "melee": false,
+    "desc": "Shots from every tree on the ridge: 5 to 7 damage to all enemies within 6 yards of your target.",
+    "effects": [ { "type": "damage", "min": 5, "max": 7, "ap_coef": 0.04, "radius": 6, "around": "target" } ] },
+
+  { "id": "steady_breath", "name": "Steady Breath", "calling": "longhunter", "level": 12, "icon": "minecraft:clock",
+    "cost": 15, "cooldown": 60, "target": "self", "gcd": false,
+    "desc": "Slow your heart between shots: 10% critical strike chance and 10% attack speed for 15 seconds.",
+    "effects": [ { "type": "buff", "duration": 15, "stats": { "crit": 10, "haste": 10 } } ] },
+
+  { "id": "play_possum", "name": "Play Possum", "calling": "longhunter", "level": 14, "icon": "minecraft:dead_bush",
+    "cost": 10, "cooldown": 30, "target": "self", "gcd": false,
+    "desc": "Drop as if dead. Enemies lose interest in you, and you stay hidden for 8 seconds or until you act.",
+    "effects": [ { "type": "stealth", "duration": 8, "self": true } ] }
+]

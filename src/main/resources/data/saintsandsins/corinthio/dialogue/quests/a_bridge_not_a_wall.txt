@@ -1,0 +1,14 @@
+# A Bridge, Not a Wall  (quest id: a_bridge_not_a_wall, given by: petra_hern)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+My cousin would have us hide behind walls while the farms beyond the river starve for want of a crossing. I'd rather build a bridge, so grain can reach us and our soldiers can reach them.
+
+Bring sixty-four cobblestone. Simon wants the same stone. Simon, bless him, is wrong.
+
+[progress]
+Every day without a bridge, a farmer turns back at the riverbank.
+
+[complete]
+Thank you, $N. Simon will sulk for a week and then propose a toll on my bridge. That's how things get done in Aquillar: slowly, and twice.

@@ -1,0 +1,14 @@
+# quest id: tongs_of_st_dunstan, given by: brother_aldric
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Do you know how St. Dunstan dealt with the Devil? He was a smith before he was a saint. When the Devil came tempting him at his forge, Dunstan took the tongs from the fire and caught him by the nose. The Devil howled for three counties.
+
+Those tongs came to Corinthio with the first pilgrims. When the old chapel fell they were broken in two and buried with the dead in the Boone churchyard, and the dead have risen and wandered off with them. Put the restless dead down until you find both halves, $N. The Order will rejoin them.
+
+[progress]
+Any walking corpse might carry a half. Keep looking. Keep swinging.
+
+[complete]
+Both jaws. Our smiths will rivet them. Take the reforged tongs and keep them close; you will carry them when the time comes. And take these pauldrons, as the Order's thanks.

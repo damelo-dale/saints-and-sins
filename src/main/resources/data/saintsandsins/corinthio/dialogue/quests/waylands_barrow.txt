@@ -1,0 +1,16 @@
+# quest id: waylands_barrow, given by: mother_commons
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Steel made for kings won't break for an ordinary hammer. It needs a smith from the old days, from before the crowns came.
+
+Up on Tater Hill there's a long barrow, an old grave mound, and they say Wayland the Smith works there still. You leave a horse and a coin on the stone at sundown, you come back at dawn and the horse is shod and the coin is gone. We haven't got a horse. Take him a bar of iron instead. He'll understand. He was a worker too.
+
+[progress]
+A bar of iron. Tater Hill. And say thank you after.
+
+[complete]
+The iron gone, and a hammer left in its place. Wayland's own sledge. Feel the weight of it, $N. That was made to break chains. Now it'll break a crown's sword.
+
+Here, take this vest. It was my son's. He'd want it doing some good.

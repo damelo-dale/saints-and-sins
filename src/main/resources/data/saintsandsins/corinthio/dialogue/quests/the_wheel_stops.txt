@@ -1,0 +1,16 @@
+# quest id: the_wheel_stops, given by: elder_ambrosius
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+I drank the herbs you brought me and I dreamed, $N. I dreamed of the Wheel turning through the ages, crown after crown ground to dust beneath it. Then a sword dropped between the spokes, and the Wheel stopped. Everything stopped.
+
+That sword is on Howard's Knob. Our forefather Merlin made it, and our forefather Merlin knew how to break what he made. Bring me spider eyes for a stronger draught. Then pour it on the Stone and tell me what you see.
+
+[progress]
+Three eyes. Spiders have plenty; they will not miss them.
+
+[complete]
+The Stone drank the draught and whispered back. It is a lock, $N, and the sword is the key. Whoever holds it can stop anything: a revolution, a prophecy, a Wheel.
+
+We will not destroy it. We need it ourselves, held where no Hern can ever touch it.

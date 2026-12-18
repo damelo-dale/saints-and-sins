@@ -1,0 +1,13 @@
+# quest id: the_pot_must_boil
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+
+[offer]
+The Company has sent its bailiffs to Shulls Mill with a paper that says we owe rent on the ruins. The ruins! We rebuilt every wall ourselves.
+
+They will come at the Pot itself, $N, because they know if the fire goes out the commune scatters. Stand at the cookfire and do not leave it until they give up. They always give up eventually.
+
+[progress]
+Stay by the fire. If you walk off, they will kick it out, and we start again.
+
+[complete]
+They have gone back down the road with their paper. It will be a different paper next month. Eat something before you go, you have earned the first bowl.

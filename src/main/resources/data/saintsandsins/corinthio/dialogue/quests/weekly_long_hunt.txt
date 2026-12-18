@@ -1,0 +1,11 @@
+# quest id: weekly_long_hunt
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+
+[offer]
+This is the long contract, the one the parishes club together for once a week. Bones and spiders mostly, with a hedge-witch or two, anywhere in the valleys. It pays well because it takes all week.
+
+[progress]
+The list hasn't changed. Neither have the spiders.
+
+[complete]
+The parishes will grumble about paying, then sleep better for a week. Here is your purse.

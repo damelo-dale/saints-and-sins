@@ -1,0 +1,13 @@
+# quest id: hush_the_haints
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+
+[offer]
+The dead do not stay down on Beech this year, $N. Something has loosened them. A spirit cannot rest while it still wears its body, so we give it somewhere else to go.
+
+Take this bottle. When one of the restless dead is close, use it from your bags. The spirit will go in and the body will fall. Five should quiet the hollow for a while.
+
+[progress]
+Five spirits. The bottle will tell you when it is full; it gets heavy.
+
+[complete]
+Listen. You can hear them in there, arguing. We will bury the bottle under a hearthstone where they can keep warm. That is a kindness, whatever it sounds like.

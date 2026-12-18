@@ -1,0 +1,16 @@
+# quest id: rightwise_born, given by: simon_hern
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+"Whoso pulleth out this sword of this stone is rightwise born King of all Corinthio." The Herns already rule Corinthio, $N. The Stone simply means to say so in public.
+
+Still, if we mean to stake our claim, we must prove our blood. The Hern Rolls trace our line from St. Peter himself, and they are in the keeping of the Royal Courier, Hob Slowfoot. Fetch them from him, if he can be persuaded to move, and then go and read the inscription on the Stone with your own eyes.
+
+[progress]
+Hob has the Rolls. Hob has everything eventually.
+
+[complete]
+The Rolls and the words both agree, as I said they would. The Stone was made for a Hern.
+
+The trouble is, neither I nor my cousin Petra could move the blade an inch. Petra thinks the Stone wants something from us. I think it wants a guard.

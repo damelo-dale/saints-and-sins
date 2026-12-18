@@ -1,0 +1,13 @@
+# quest id: the_pilgrim_road
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+
+[offer]
+A pilgrim named Agnes Whitby is waiting at the ford below Valle Crucis. She has walked from the lowlands to pray at Holy Cross, and the wyrm-cult has been taking pilgrims on that last stretch of road.
+
+Meet her at the ford and walk her to the Preceptory gate. Keep her alive, $N. If she falls, go back to the ford; another of her company will be waiting.
+
+[progress]
+Agnes is at the ford south of Holy Cross. Stay close to her; she will not go on without you.
+
+[complete]
+She is at the altar now, and the brothers are feeding her. She asked your name so she could pray for you. I told her. Do not make her prayers a waste.

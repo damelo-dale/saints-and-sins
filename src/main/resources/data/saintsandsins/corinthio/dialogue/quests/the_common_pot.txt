@@ -1,0 +1,14 @@
+# The Common Pot  (quest id: the_common_pot, given by: mother_commons)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The earth gives to everyone, $N, so the pot feeds everyone. Bring me twelve potatoes from wherever you find them. Fields belong to nobody, whatever the Herns' fences say.
+
+If Jack Coin offers you emeralds for your trouble, ask him who dug them up.
+
+[progress]
+The pot's half empty and there are mouths waiting.
+
+[complete]
+Into the pot they go. Eat with us tonight, $N. There's no bill.

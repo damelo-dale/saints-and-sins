@@ -1,0 +1,32 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "saintsandsins:corinthio",
+      "generator": {
+        "type": "saintsandsins:corinthio",
+        "biome_source": {
+          "type": "saintsandsins:corinthio",
+          "valley": "saintsandsins:high_country_valley",
+          "slopes": "saintsandsins:high_country_slopes",
+          "summit": "saintsandsins:high_country_summit"
+        }
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "settings": "minecraft:nether",
+        "biome_source": { "type": "minecraft:multi_noise", "preset": "minecraft:nether" }
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "settings": "minecraft:end",
+        "biome_source": { "type": "minecraft:the_end" }
+      }
+    }
+  }
+}

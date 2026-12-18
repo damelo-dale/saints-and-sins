@@ -1,0 +1,16 @@
+# quest id: swords_into_ploughshares, given by: mother_commons
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The priests have a line in their book. "They shall beat their swords into ploughshares." It's about the only line in it I agree with.
+
+So that's what we've done. The smiths worked through the night on Wayland's anvil. Here's a ploughshare for Goodwife Emmet, who's been breaking her back on hard ground for years, and a new crook-blade for Tobias. Take them round. Tell them it was the king's sword. Watch their faces.
+
+[progress]
+Emmet's ploughshare, Tobias's crook. Mind you don't drop them.
+
+[complete]
+Emmet cried. Tobias asked if anyone would believe him. I told him they would this time.
+
+There was one big piece left, and the smiths made a maul of it. It's a plough-iron on a haft. Break ground with it, or heads, whichever needs it more.

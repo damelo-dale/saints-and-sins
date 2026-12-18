@@ -1,0 +1,14 @@
+# The Feast Unending  (quest id: feast_unending, given by: hierophant_vesper)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Gluttony keeps a table that is never cleared, $N. Guests come for one plate and stay for a thousand. Today the god wants something to chew on, and he is not particular.
+
+Bring ten portions of rotten flesh. He likes it better that way. Do not ask me how I know.
+
+[progress]
+The god's stomach growls. You can hear it if you listen.
+
+[complete]
+He is pleased, or at least he is chewing. The Seven remember those who feed them.

@@ -1,0 +1,16 @@
+# quest id: ascalon_drawn, given by: brother_aldric
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+We have kept vigil at the Stone for weeks, $N, and the ground beneath it has started to move. The Stone was not set there to wait for a king. It was set there to pin something down: a wyrm, coiled under the Knob, that St. George never finished.
+
+When you grip the hilt with Dunstan's tongs and pull, the wyrm will wake. Kill it, and Ascalon will be ours, and every dragon and devil in Corinthio will learn to fear the Order again. Go with God.
+
+[progress]
+The tongs, the hilt, and the wyrm. In that order, God willing.
+
+[complete]
+Ascalon. Drawn at last, and in the hands of the Order. Look at it, $N. Not a crown. A sword for killing dragons, which is all a sword was ever meant to be.
+
+The Grand Chapter will keep it. This blade was forged in its likeness and blessed on the Stone itself. Carry it against the Seven and their wyrms, and do not let it get dull.

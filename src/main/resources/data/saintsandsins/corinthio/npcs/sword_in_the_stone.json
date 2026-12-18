@@ -1,0 +1,10 @@
+[
+  {
+    "id": "hermit_silas", "name": "Brother Silas", "title": "Hermit of the Knob",
+    "skin": "noor", "at": "36.22746,-81.69297"
+  },
+  {
+    "id": "nan_coggins", "name": "Old Nan Coggins", "title": "Keeper of the Bounty Post",
+    "skin": "makena", "hub": [7, 6]
+  }
+]

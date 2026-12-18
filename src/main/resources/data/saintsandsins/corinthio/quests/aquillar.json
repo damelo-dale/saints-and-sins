@@ -1,0 +1,14 @@
+[
+  {
+    "id": "upon_this_rock", "title": "Upon This Rock", "giver": "simon_hern",
+    "excludes": ["a_bridge_not_a_wall"],
+    "objectives": [ { "type": "collect", "target": "minecraft:cobblestone", "count": 64, "label": "Cobblestone for the wall" } ],
+    "rewards": { "choice": ["homespun_sash_owl", "rawhide_belt_fox", "rawhide_belt_owl", "ring_knit_girdle_ox", "ring_knit_girdle_raven"], "xp": 90, "items": [ { "id": "minecraft:iron_ingot", "count": 4 } ], "rep": { "aquillar": 400, "wheel": -100, "ashen": -100 } }
+  },
+  {
+    "id": "a_bridge_not_a_wall", "title": "A Bridge, Not a Wall", "giver": "petra_hern",
+    "excludes": ["upon_this_rock"],
+    "objectives": [ { "type": "collect", "target": "minecraft:cobblestone", "count": 64, "label": "Cobblestone for the bridge" } ],
+    "rewards": { "choice": ["iron_longsword_ox", "iron_dirk_fox", "ash_staff_owl", "iron_maul_might"], "xp": 90, "items": [ { "id": "minecraft:bread", "count": 8 }, { "id": "minecraft:emerald", "count": 2 } ], "rep": { "aquillar": 400, "ashen": 50 } }
+  }
+]

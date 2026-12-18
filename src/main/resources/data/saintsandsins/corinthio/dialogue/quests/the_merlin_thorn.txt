@@ -1,0 +1,14 @@
+# quest id: the_merlin_thorn, given by: elder_ambrosius
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+You know how our forefather ended. The Lady of the Lake learned his spells, then sealed him in a hawthorn tree, where he sleeps still and talks in his sleep. That thorn grows on Rich Mountain, northwest of town.
+
+A rod cut from it will hold anything as Merlin was held. But the thorn has a keeper, the Green Man of the old woods, leaf-faced and ancient and much too fond of it. Reason with him if you can. You cannot. Bring me the rod.
+
+[progress]
+The thorn is on Rich Mountain. The Green Man is wherever the thorn is.
+
+[complete]
+The rod is still talking. Merlin, dreaming. "Seven spokes," he says, "and the eighth is a blade." Interesting. Keep it safe, and take this scepter. It turns with the Wheel.

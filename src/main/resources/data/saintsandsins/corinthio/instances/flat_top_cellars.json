@@ -1,0 +1,50 @@
+{
+  "id": "flat_top_cellars", "name": "Flat Top Cellars", "kind": "dungeon", "size": 5, "levels": [30, 34], "req": 25,
+  "entrance": [6028, 2996], "style": "built",
+  "lore": "Under the Herns' old hunting lodge, Sir Francis Varney keeps house. The Wild Hunt's hounds sleep in his kennels, and his housekeeper still lays the table for guests who never leave.",
+  "palette": {"floor": ["minecraft:polished_deepslate", "minecraft:deepslate_tiles", "minecraft:dark_oak_planks"], "wall": ["minecraft:deepslate_bricks", "minecraft:cracked_deepslate_bricks", "minecraft:stone_bricks"],
+              "ceiling": ["minecraft:spruce_planks", "minecraft:stripped_spruce_log"], "light": "minecraft:redstone_lamp[lit=true]", "accent": "minecraft:polished_blackstone_bricks",
+              "deco": ["minecraft:cobweb", "minecraft:barrel", "minecraft:red_carpet", "minecraft:candle[lit=true,candles=3]", "minecraft:skeleton_skull"]},
+  "rooms": [
+    {"size": [14, 7, 12]},
+    {"size": [24, 9, 22], "packs": [["hound", "hound", "huntsman"], ["hound", "hound"], ["huntsman", "huntsman"]]},
+    {"size": [26, 10, 26], "boss": "kennelmaster"},
+    {"size": [24, 9, 20], "packs": [["footman", "footman"], ["thrall", "thrall", "footman"], ["footman", "thrall"]]},
+    {"size": [24, 10, 24], "boss": "housekeeper", "packs": [["footman"]]},
+    {"size": [22, 9, 20], "packs": [["thrall", "thrall", "thrall"], ["huntsman", "thrall"]]},
+    {"size": [30, 14, 30], "boss": "varney"}
+  ],
+  "mobs": {
+    "hound": {"entity": "minecraft:wolf", "name": "Hound of the Wild Hunt", "hp": 2.5, "dmg": 1.3, "kind": "beast"},
+    "huntsman": {"entity": "minecraft:stray", "name": "Huntsman of the Wild Hunt", "hp": 3, "dmg": 1.2, "kind": "undead"},
+    "footman": {"entity": "minecraft:husk", "name": "Pallid Footman", "hp": 3.5, "dmg": 1.3, "kind": "undead"},
+    "thrall": {"entity": "minecraft:zombie", "name": "Varney's Thrall", "hp": 3, "dmg": 1.3, "kind": "undead"}
+  },
+  "bosses": {
+    "kennelmaster": {"name": "Kennelmaster Absalom", "entity": "minecraft:vindicator", "hp": 34, "dmg": 2.4, "scale": 1.15, "kind": "humanoid",
+      "yell": {"aggro": "Slip the leashes! There's meat on the stair!", "death": "Good... dogs..."},
+      "abilities": [
+        {"type": "summon", "name": "Slip the Leash", "at": 70, "adds": ["hound"], "count": 2},
+        {"type": "summon", "name": "Slip the Leash", "at": 35, "adds": ["hound"], "count": 3},
+        {"type": "charge", "name": "Whip-Crack Lunge", "every": 14, "dmg": 1.8}],
+      "loot": ["kennelmasters_whip", "hound_hide_jerkin"], "drops": 1},
+    "housekeeper": {"name": "Mrs. Bellingham", "title": "Housekeeper", "entity": "minecraft:witch", "hp": 32, "dmg": 2, "scale": 1.1, "kind": "humanoid",
+      "yell": {"aggro": "Guests! And not a cup laid. The master will be so cross.", "death": "Mind... the good china..."},
+      "abilities": [
+        {"type": "dot", "name": "Arsenic Tea", "every": 10, "dmg": 0.7, "dur": 12, "targets": 2, "icon": "minecraft:potion"},
+        {"type": "nova", "name": "Rattle the Silver", "every": 22, "first": 14, "cast": 2, "dmg": 2, "r": 8},
+        {"type": "heal", "name": "A Restorative", "every": 30, "pct": 6, "yell": "Just a little something for my nerves."}],
+      "loot": ["housekeepers_keyring", "arsenic_tea_service"], "drops": 1},
+    "varney": {"name": "Sir Francis Varney", "title": "The Vampyre", "entity": "minecraft:vindicator", "hp": 48, "dmg": 2.7, "scale": 1.2, "kind": "undead",
+      "yell": {"aggro": "Cousin Simon sends assassins now? How very common of him.", "death": "Bury me... at a crossroads... I insist...", "berserk": "Enough. I am HUNGRY."},
+      "abilities": [
+        {"type": "stun", "name": "Mesmerize", "every": 18, "targets": 1, "dur": 4, "yell": "Look at me. Look at me."},
+        {"type": "dot", "name": "Vampyric Bite", "every": 12, "dmg": 0.8, "dur": 10, "targets": 1, "icon": "minecraft:redstone"},
+        {"type": "heal", "name": "Drink Deep", "every": 24, "pct": 5},
+        {"type": "summon", "name": "Rise, My Thralls", "at": 60, "adds": ["thrall"], "count": 2},
+        {"type": "summon", "name": "Rise, My Thralls", "at": 30, "adds": ["thrall"], "count": 3},
+        {"type": "enrage", "name": "Bloodlust", "at": 15, "mult": 1.5}],
+      "berserk": 360,
+      "loot": ["varneys_cravat", "fang_of_the_disgraced_cousin", "vampire_hunters_vambraces"], "drops": 2}
+  }
+}

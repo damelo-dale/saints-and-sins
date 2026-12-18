@@ -1,0 +1,16 @@
+# quest id: crowned_by_the_commons, given by: petra_hern
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+My cousin wants a tourney. I want something harder. The first king, the songs say, could not keep the sword until the common people cried out for him. The barons wanted a fight. The people wanted a king.
+
+So go and ask them, $N. Go to the Vale of the Cross and listen to the valley folk. Then ask Mother Commons, who hates crowns; Goodwife Emmet, who hates waste; and poor Tobias, who nobody listens to. If they will have a Hern, the sword will come to a Hern.
+
+[progress]
+Have you asked them? All of them? Even Tobias?
+
+[complete]
+Mother Commons said she would rather have no queen at all, but if she must have one she would take the one who asked. Emmet wants the granaries open in winter. Tobias wants someone to believe him.
+
+I can promise all three. Simon would have promised none. Now we go up the Knob.

@@ -1,0 +1,36 @@
+[
+  { "id": "spirit_sting", "name": "Spirit Sting", "calling": "wheelwright", "level": 1, "icon": "minecraft:bee_nest",
+    "cost": 12, "cast": 1.8, "range": 30, "target": "enemy", "school": "nature",
+    "desc": "Ask a hedge spirit to sting the target for 4 to 6 nature damage.",
+    "effects": [ { "type": "damage", "min": 4, "max": 6, "coef": 0.8 } ] },
+
+  { "id": "mending_draught", "name": "Mending Draught", "calling": "wheelwright", "level": 1, "icon": "minecraft:honey_bottle",
+    "cost": 16, "cast": 2.0, "range": 30, "target": "friendly", "school": "nature",
+    "desc": "Pour a quick draught of comfrey and honey: heals a friendly target (or you) for 9 to 12.",
+    "effects": [ { "type": "heal", "min": 9, "max": 12, "coef": 1.1 } ] },
+
+  { "id": "green_remedy", "name": "Green Remedy", "calling": "wheelwright", "level": 4, "icon": "minecraft:fern",
+    "cost": 14, "range": 30, "target": "friendly", "school": "nature",
+    "desc": "A poultice of green herbs that heals 15 over 12 seconds.",
+    "effects": [ { "type": "hot", "per_tick": 3.75, "ticks": 4, "interval": 3, "coef": 0.25 } ] },
+
+  { "id": "bramble_bind", "name": "Bramble Bind", "calling": "wheelwright", "level": 6, "icon": "minecraft:cobweb",
+    "cost": 15, "cast": 1.5, "range": 30, "target": "enemy", "school": "nature",
+    "desc": "Brambles burst from the ground and hold the target in place for 12 seconds.",
+    "effects": [ { "type": "root", "duration": 12 }, { "type": "dot", "per_tick": 1, "ticks": 4, "interval": 3 } ] },
+
+  { "id": "spirits_hide", "name": "Spirit's Hide", "calling": "wheelwright", "level": 8, "icon": "minecraft:turtle_helmet",
+    "cost": 18, "target": "friendly", "school": "nature",
+    "desc": "A spirit of bark settles on a friendly target: +6 armor and +4 Stamina for 10 minutes.",
+    "effects": [ { "type": "buff", "duration": 600, "stats": { "armor": 6, "stamina": 4 } } ] },
+
+  { "id": "elders_ember", "name": "Elder's Ember", "calling": "wheelwright", "level": 10, "icon": "minecraft:glowstone_dust",
+    "cost": 15, "range": 30, "target": "enemy", "school": "nature",
+    "desc": "Call down a coal from the Elders' fire: 3 damage now and 12 more over 12 seconds.",
+    "effects": [ { "type": "damage", "min": 3, "max": 3, "coef": 0.3 }, { "type": "dot", "per_tick": 3, "ticks": 4, "interval": 3, "coef": 0.15 } ] },
+
+  { "id": "purge_the_blood", "name": "Purge the Blood", "calling": "wheelwright", "level": 12, "icon": "minecraft:milk_bucket",
+    "cost": 12, "range": 30, "target": "friendly", "school": "nature",
+    "desc": "A bitter purgative that cures a friendly target of poisons, curses, slows and roots.",
+    "effects": [ { "type": "cleanse" } ] }
+]

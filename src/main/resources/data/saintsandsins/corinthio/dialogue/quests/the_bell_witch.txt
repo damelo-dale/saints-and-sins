@@ -1,0 +1,16 @@
+# quest id: the_bell_witch, given by: brother_aldric
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+At the Vale of the Cross, west of here, there is a little mission where the bell rings at midnight with nobody pulling the rope. Plates fly. Children are pinched black and blue in their beds. The family call the thing "Kate"; the parish calls it the Bell Witch.
+
+The Order does not suffer witches, $N. Go to the Vale, cast her out, and bring me the bell's clapper so the thing cannot ring for her again. When the Saint's sword is drawn, it will be drawn in a land swept clean.
+
+[progress]
+The bell still rings. I can hear it from here, or I think I can.
+
+[complete]
+Silence in the Vale of the Cross. The family sent their thanks, and a pie. You may have the pie.
+
+Now. You have slain a wyrm and cast out a witch, and you carry St. Dunstan's tongs. There is only one thing left to do.

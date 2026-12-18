@@ -1,0 +1,35 @@
+{ "calling": "collier", "trees": [
+    { "id": "collier_seam", "name": "Deep Seam", "icon": "minecraft:coal_ore", "talents": [
+      { "id": "collier_hard_rock", "name": "Hard Rock", "icon": "minecraft:stone", "tier": 1, "col": 1, "max": 5, "v": 15, "desc": "Increases your armor by {v}.", "per_rank": {"bonus":{"armor":15}} },
+      { "id": "collier_coal_lungs", "name": "Coal Lungs", "icon": "minecraft:coal", "tier": 1, "col": 2, "max": 5, "v": 2, "desc": "Increases your Stamina by {v}%.", "per_rank": {"stat_pct":{"stamina":2}} },
+      { "id": "collier_timbered", "name": "Timbered", "icon": "minecraft:oak_planks", "tier": 2, "col": 1, "max": 3, "v": 2, "desc": "Increases your Defense by {v}.", "per_rank": {"bonus":{"defense":2}} },
+      { "id": "collier_brattice", "name": "Brattice", "icon": "minecraft:shield", "tier": 2, "col": 2, "max": 5, "v": 1, "desc": "Increases your chance to block by {v}%.", "per_rank": {"bonus":{"block":1}} },
+      { "id": "collier_lamp_oil", "name": "Lamp Oil", "icon": "minecraft:lantern", "tier": 3, "col": 1, "max": 3, "v": 10, "desc": "Lamp of the Deep absorbs {v}% more.", "per_rank": {"ability":{"ids":["lamp_of_the_deep"],"heal":10}} },
+      { "id": "collier_long_shift", "name": "Long Shift", "icon": "minecraft:clock", "tier": 4, "col": 1, "max": 3, "v": 3, "desc": "Reduces the cooldown of Lamp of the Deep by {v} sec.", "per_rank": {"ability":{"ids":["lamp_of_the_deep"],"cooldown":-3}}, "requires": "collier_lamp_oil" },
+      { "id": "collier_pick_parry", "name": "Pick Parry", "icon": "minecraft:iron_pickaxe", "tier": 5, "col": 1, "max": 3, "v": 1, "desc": "Increases your chance to parry by {v}%.", "per_rank": {"bonus":{"parry":1}} },
+      { "id": "collier_mountains_weight", "name": "Mountain's Weight", "icon": "minecraft:deepslate", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "Increases your Stamina by {v}%.", "per_rank": {"stat_pct":{"stamina":2}} },
+      { "id": "collier_t_the_mountain_holds", "name": "The Mountain Holds", "icon": "minecraft:deepslate", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches The Mountain Holds: you become like the rock, shrugging off blows.", "per_rank": {}, "requires": "collier_mountains_weight", "grants": "the_mountain_holds" }
+    ] },
+    { "id": "collier_powder", "name": "Black Powder", "icon": "minecraft:tnt", "talents": [
+      { "id": "collier_bigger_charge", "name": "Bigger Charge", "icon": "minecraft:tnt", "tier": 1, "col": 1, "max": 5, "v": 5, "desc": "Black-Powder Charge deals {v}% more damage.", "per_rank": {"ability":{"ids":["black_powder_charge"],"damage":5}} },
+      { "id": "collier_short_fuse", "name": "Short Fuse", "icon": "minecraft:flint_and_steel", "tier": 1, "col": 2, "max": 5, "v": 1, "desc": "Reduces the cooldown of Black-Powder Charge by {v} sec.", "per_rank": {"ability":{"ids":["black_powder_charge"],"cooldown":-1}} },
+      { "id": "collier_shot_firer", "name": "Shot Firer", "icon": "minecraft:fire_charge", "tier": 2, "col": 1, "max": 3, "v": 2, "desc": "Your fire abilities have {v}% more chance to critically strike.", "per_rank": {"ability":{"school":"fire","crit":2}} },
+      { "id": "collier_loose_roof", "name": "Loose Roof", "icon": "minecraft:gravel", "tier": 2, "col": 2, "max": 5, "v": 2, "desc": "Reduces the cooldown of Cave-In by {v} sec.", "per_rank": {"ability":{"ids":["cave_in"],"cooldown":-2}} },
+      { "id": "collier_dry_powder", "name": "Dry Powder", "icon": "minecraft:gunpowder", "tier": 3, "col": 1, "max": 3, "v": 3, "desc": "Your fire abilities deal {v}% more damage.", "per_rank": {"ability":{"school":"fire","damage":3}} },
+      { "id": "collier_undercutter", "name": "Undercutter", "icon": "minecraft:coal", "tier": 4, "col": 1, "max": 3, "v": 5, "desc": "Undercut the Seam deals {v}% more damage.", "per_rank": {"ability":{"ids":["undercut"],"damage":5}}, "requires": "collier_dry_powder" },
+      { "id": "collier_strong_back", "name": "Strong Back", "icon": "minecraft:iron_ingot", "tier": 5, "col": 1, "max": 3, "v": 2, "desc": "Increases your Strength by {v}%.", "per_rank": {"stat_pct":{"strength":2}} },
+      { "id": "collier_blasting_crew", "name": "Blasting Crew", "icon": "minecraft:redstone", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "All your abilities deal {v}% more damage.", "per_rank": {"ability":{"all":true,"damage":2}} },
+      { "id": "collier_t_shoot_the_face", "name": "Shoot the Face", "icon": "minecraft:tnt_minecart", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Shoot the Face: blow out the whole wall onto your enemies.", "per_rank": {}, "requires": "collier_blasting_crew", "grants": "shoot_the_face" }
+    ] },
+    { "id": "collier_union", "name": "Union", "icon": "minecraft:red_banner", "talents": [
+      { "id": "collier_solidarity", "name": "Solidarity", "icon": "minecraft:red_banner", "tier": 1, "col": 1, "max": 5, "v": 5, "desc": "Reduces the cooldown of Red Bandana by {v} sec.", "per_rank": {"ability":{"ids":["red_bandana"],"cooldown":-5}} },
+      { "id": "collier_pick_and_shovel", "name": "Pick and Shovel", "icon": "minecraft:iron_shovel", "tier": 1, "col": 2, "max": 5, "v": 4, "desc": "Pick Strike deals {v}% more damage.", "per_rank": {"ability":{"ids":["pick_strike"],"damage":4}} },
+      { "id": "collier_company_scrip", "name": "Company Scrip", "icon": "minecraft:paper", "tier": 2, "col": 1, "max": 3, "v": 1, "desc": "Pick Strike costs {v} less Fury.", "per_rank": {"ability":{"ids":["pick_strike"],"cost":-1}} },
+      { "id": "collier_canary_song", "name": "Canary Song", "icon": "minecraft:yellow_dye", "tier": 2, "col": 2, "max": 5, "v": 1, "desc": "Increases your critical strike chance by {v}%.", "per_rank": {"bonus":{"crit":1}} },
+      { "id": "collier_fresh_air_shaft", "name": "Fresh Air Shaft", "icon": "minecraft:glass", "tier": 3, "col": 1, "max": 3, "v": 10, "desc": "Fresh Air heals {v}% more.", "per_rank": {"ability":{"ids":["fresh_air"],"heal":10}} },
+      { "id": "collier_blair_mountain", "name": "Blair Mountain", "icon": "minecraft:stone_bricks", "tier": 4, "col": 1, "max": 3, "v": 5, "desc": "Increases your attack power by {v}.", "per_rank": {"bonus":{"attack_power":5}}, "requires": "collier_fresh_air_shaft" },
+      { "id": "collier_strike_fund", "name": "Strike Fund", "icon": "minecraft:gold_nugget", "tier": 5, "col": 1, "max": 3, "v": 1, "desc": "Increases your chance to hit by {v}%.", "per_rank": {"bonus":{"hit":1}} },
+      { "id": "collier_which_side", "name": "Which Side", "icon": "minecraft:writable_book", "tier": 6, "col": 1, "max": 3, "v": 2, "desc": "All your abilities deal {v}% more damage.", "per_rank": {"ability":{"all":true,"damage":2}} },
+      { "id": "collier_t_shoulder_to_shoulder", "name": "Shoulder to Shoulder", "icon": "minecraft:iron_chestplate", "tier": 7, "col": 1, "max": 1, "v": 0, "desc": "Teaches Shoulder to Shoulder: you and your allies close ranks and heal.", "per_rank": {}, "requires": "collier_which_side", "grants": "shoulder_to_shoulder" }
+    ] }
+] }

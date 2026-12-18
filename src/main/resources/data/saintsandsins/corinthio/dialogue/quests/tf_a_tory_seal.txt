@@ -1,0 +1,12 @@
+# A Tory Seal  (quest id: tf_a_tory_seal, given by: tf_constable_greene)
+
+[offer]
+A crowned oak. The old Tory families used that seal when they held out against the realm, and the reeve knows that history better than I do. Take the letter to Hiram Councill. Don't let him make you wait in the hall, either. He'll do it to anyone.
+
+[progress]
+The reeve is usually in the street, settling some quarrel or other.
+
+[complete]
+Give it here. Hm. Yes, I know this seal. My grandfather hanged a man who wore it.
+
+"The cart and the boy to the Triplett place. Hold him there until the Hole is ready." Whoever wrote this knows Howard's Hole under the Knob. And the Triplett place has stood empty since the fever took the family.

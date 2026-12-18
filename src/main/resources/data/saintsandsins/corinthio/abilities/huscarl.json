@@ -1,0 +1,41 @@
+[
+  { "id": "hew", "name": "Hew", "calling": "huscarl", "level": 1, "icon": "minecraft:iron_axe",
+    "cost": 15, "range": 4, "target": "enemy",
+    "desc": "A two-handed hew with the Dane-axe: weapon damage plus 4.",
+    "effects": [ { "type": "weapon", "bonus": 4 } ] },
+
+  { "id": "shield_wall", "name": "Shield-Wall", "calling": "huscarl", "level": 2, "icon": "minecraft:shield",
+    "cost": 10, "target": "self",
+    "desc": "Lock shields: you and allies within 30 yards gain 40 armor and 3 Stamina for 2 minutes.",
+    "effects": [ { "type": "buff", "party": true, "duration": 120, "stats": { "armor": 40, "stamina": 3 } } ] },
+
+  { "id": "hurl_the_francisca", "name": "Hurl the Francisca", "calling": "huscarl", "level": 4, "icon": "minecraft:stone_axe",
+    "cost": 10, "cooldown": 8, "range": 20, "target": "enemy", "melee": false,
+    "desc": "Throw a hand-axe 20 yards: 5 to 7 damage, and the enemy is slowed for 4 seconds.",
+    "effects": [ { "type": "damage", "min": 5, "max": 7, "ap_coef": 0.03 }, { "type": "slow", "duration": 4 } ] },
+
+  { "id": "cleave_the_line", "name": "Cleave the Line", "calling": "huscarl", "level": 6, "icon": "minecraft:netherite_axe",
+    "cost": 20, "cooldown": 6, "range": 4, "target": "enemy",
+    "desc": "A sweeping cut that deals weapon damage to every enemy within 5 yards.",
+    "effects": [ { "type": "weapon", "radius": 5 } ] },
+
+  { "id": "ring_givers_oath", "name": "Ring-Giver's Oath", "calling": "huscarl", "level": 8, "icon": "minecraft:gold_nugget",
+    "cost": 0, "cooldown": 30, "target": "self", "gcd": false,
+    "desc": "Remember the gold your lord gave you, and what you swore for it. Gain 25 Fury.",
+    "effects": [ { "type": "gain", "amount": 25 } ] },
+
+  { "id": "maldon_stand", "name": "Maldon Stand", "calling": "huscarl", "level": 10, "icon": "minecraft:totem_of_undying",
+    "cost": 10, "cooldown": 120, "target": "self", "gcd": false,
+    "desc": "\"Mind must be the firmer, heart the bolder, as our strength lessens.\" Absorbs 25 damage for 15 seconds.",
+    "effects": [ { "type": "absorb", "amount": 25, "ap_coef": 0.06, "duration": 15 } ] },
+
+  { "id": "helm_splitter", "name": "Helm-Splitter", "calling": "huscarl", "level": 12, "icon": "minecraft:iron_helmet",
+    "cost": 25, "cooldown": 6, "range": 4, "target": "enemy",
+    "desc": "Bring the axe straight down: weapon damage times 1.5 plus 5.",
+    "effects": [ { "type": "weapon", "mult": 1.5, "bonus": 5 } ] },
+
+  { "id": "out_out", "name": "\"Out! Out!\"", "calling": "huscarl", "level": 14, "icon": "minecraft:goat_horn",
+    "cost": 15, "cooldown": 30, "target": "none",
+    "desc": "The English war-cry at Hastings. Enemies within 8 yards flee in fear for 3 seconds.",
+    "effects": [ { "type": "fear", "duration": 3, "radius": 8 } ] }
+]

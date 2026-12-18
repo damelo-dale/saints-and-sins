@@ -1,0 +1,14 @@
+# Herbs of Seeing  (quest id: herbs_of_seeing, given by: elder_ambrosius)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+My grandfather's grandfather's grandfather, and so on back to Merlin himself, spoke with the spirits through a brew of forest things. The recipe is simple. The spirits are not.
+
+Bring me four red mushrooms and four brown. Do not eat them on the way.
+
+[progress]
+The cauldron is cold, and the spirits are impatient.
+
+[complete]
+Ah, yes. The steam rises and the spirits murmur. They say the Crown is weaker than it looks. They also say you have mushroom on your sleeve.

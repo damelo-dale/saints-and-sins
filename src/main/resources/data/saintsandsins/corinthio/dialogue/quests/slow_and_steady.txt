@@ -1,0 +1,12 @@
+# Slow and Steady  (quest id: slow_and_steady, given by: hob_slowfoot)
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The Crown wants word of every new face at the Cross, and new faces are what I'm here to report. But my feet, $N, my poor feet. You go and present yourself to Lord Simon Hern. It's only across the square. Take your time. That's how races are won.
+
+[progress]
+Yes? Have you a message from the courier?
+
+[complete]
+Slowfoot sent you? Of course he did. Welcome to Aquillar, $N. Every soul in this realm stands under the protection of House Hern, whether or not they want it.

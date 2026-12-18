@@ -1,0 +1,46 @@
+[
+  { "id": "rune_of_thorn", "name": "Rune of Thorn", "calling": "wyrd_reader", "level": 1, "icon": "minecraft:sweet_berries",
+    "cost": 15, "cast": 2.0, "range": 30, "target": "enemy", "school": "shadow",
+    "desc": "Carve Thorn, the rune of the giant's hurt, in the air: 5 to 7 shadow damage.",
+    "effects": [ { "type": "damage", "min": 5, "max": 7, "coef": 0.7 } ] },
+
+  { "id": "weave_the_wyrd", "name": "Cast the Lots", "calling": "wyrd_reader", "level": 1, "icon": "minecraft:string",
+    "cost": 20, "cast": 2.0, "range": 30, "target": "friendly", "school": "holy",
+    "desc": "Call a friend back from the edge: heals 8 to 11 health.",
+    "effects": [ { "type": "heal", "min": 8, "max": 11, "coef": 0.7 } ] },
+
+  { "id": "rune_of_eolh", "name": "Rune of Eolh", "calling": "wyrd_reader", "level": 2, "icon": "minecraft:shield",
+    "cost": 20, "cooldown": 4, "range": 30, "target": "friendly", "school": "holy",
+    "desc": "Eolh, the elk-sedge, the rune of warding. Absorbs 9 damage on a friend for 15 seconds.",
+    "effects": [ { "type": "absorb", "amount": 9, "coef": 0.5, "duration": 15 } ] },
+
+  { "id": "thread_of_life", "name": "Spoken Years", "calling": "wyrd_reader", "level": 4, "icon": "minecraft:white_wool",
+    "cost": 20, "range": 30, "target": "friendly", "school": "holy",
+    "desc": "Speak long years over a friend: heals 16 health over 15 seconds.",
+    "effects": [ { "type": "hot", "per_tick": 3.2, "ticks": 5, "interval": 3, "coef": 0.15 } ] },
+
+  { "id": "foretelling", "name": "Foretelling", "calling": "wyrd_reader", "level": 6, "icon": "minecraft:ender_eye",
+    "cost": 25, "target": "self", "school": "holy",
+    "desc": "Tell everyone within 30 yards what you see for them: 4 Intellect and 4 Spirit for 10 minutes.",
+    "effects": [ { "type": "buff", "party": true, "duration": 600, "stats": { "intellect": 4, "spirit": 4 } } ] },
+
+  { "id": "doom_saying", "name": "Doom-Saying", "calling": "wyrd_reader", "level": 8, "icon": "minecraft:wither_rose",
+    "cost": 20, "range": 30, "target": "enemy", "school": "shadow",
+    "desc": "Read an enemy's doom aloud: 15 shadow damage over 18 seconds.",
+    "effects": [ { "type": "dot", "per_tick": 2.5, "ticks": 6, "interval": 3, "coef": 0.1 } ] },
+
+  { "id": "rune_of_nyd", "name": "Rune of Nyd", "calling": "wyrd_reader", "level": 10, "icon": "minecraft:lapis_lazuli",
+    "cost": 0, "cooldown": 120, "target": "self", "gcd": false,
+    "desc": "Nyd, the rune of need: restores 40 Mana.",
+    "effects": [ { "type": "gain", "amount": 40 } ] },
+
+  { "id": "wyrd_bends", "name": "The Wyrd Bends", "calling": "wyrd_reader", "level": 12, "icon": "minecraft:amethyst_shard",
+    "cost": 25, "cooldown": 8, "range": 30, "target": "friendly", "school": "holy",
+    "desc": "Bend a friend's fate aside from harm: removes roots, slows and lingering damage, and heals 6 to 8.",
+    "effects": [ { "type": "cleanse" }, { "type": "heal", "min": 6, "max": 8, "coef": 0.3 } ] },
+
+  { "id": "web_of_wyrd", "name": "What Must Be", "calling": "wyrd_reader", "level": 14, "icon": "minecraft:cobweb",
+    "cost": 25, "cooldown": 25, "target": "none", "school": "shadow",
+    "desc": "Enemies within 8 yards are held by what must be, rooted for 4 seconds.",
+    "effects": [ { "type": "root", "duration": 4, "radius": 8 } ] }
+]

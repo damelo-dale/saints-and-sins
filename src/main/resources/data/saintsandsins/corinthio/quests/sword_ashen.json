@@ -1,0 +1,72 @@
+[
+  {
+    "id": "no_crown_no_stone", "title": "No Crown, No Stone", "giver": "jack_coin", "faction": "ashen",
+    "requires": ["the_knob_split"], "min_level": 3,
+    "objectives": [
+      { "type": "explore", "target": "36.2275,-81.6930", "radius": 25, "label": "Look over the Stone and its guards" },
+      { "type": "talk", "target": "mother_commons", "count": 1, "label": "Bring Mother Commons in on it" }
+    ],
+    "rewards": { "choice": ["homespun_mantle_owl", "rawhide_shoulderpads_fox", "rawhide_shoulderpads_owl", "ring_knit_pauldrons_ox", "ring_knit_pauldrons_raven"], "xp": 100, "items": [ { "id": "corinthio:coin", "count": 60 } ], "rep": { "ashen": 250, "aquillar": -50 } }
+  },
+  {
+    "id": "waylands_barrow", "title": "Wayland's Barrow", "giver": "mother_commons", "faction": "ashen",
+    "requires": ["no_crown_no_stone"], "min_level": 8,
+    "objectives": [
+      { "type": "collect", "target": "minecraft:iron_ingot", "count": 1, "label": "An iron bar, the smith's fee" },
+      { "type": "explore", "target": "36.2690,-81.7190", "radius": 30, "label": "Leave the fee on Wayland's barrow, Tater Hill" }
+    ],
+    "rewards": { "xp": 160, "items": [ { "id": "corinthio:wayland_sledge", "count": 1 }, { "id": "corinthio:ashen_vest", "count": 1 } ],
+      "rep": { "ashen": 300 } }
+  },
+  {
+    "id": "the_iron_chair", "title": "The Iron Chair", "giver": "jack_coin", "faction": "ashen",
+    "requires": ["no_crown_no_stone"], "min_level": 12,
+    "objectives": [
+      { "type": "kill", "count": 5, "label": "Company assayers routed",
+        "spawn": { "entity": "minecraft:pillager", "name": "Company Assayer", "at": "36.1800,-81.6600", "level": 13 } },
+      { "type": "collect", "target": "corinthio:iron_chair_charter", "count": 1, "label": "The Company's royal charter", "from": "minecraft:pillager", "chance": 0.5 }
+    ],
+    "rewards": { "choice": ["linsey_robe_owl", "buckskin_jerkin_fox", "buckskin_jerkin_owl", "riveted_hauberk_ox", "riveted_hauberk_raven"], "xp": 200, "items": [ { "id": "corinthio:coin", "count": 400 } ], "rep": { "ashen": 350, "aquillar": -150 } }
+  },
+  {
+    "id": "every_bang_has_its_day", "title": "Every Bang Has Its Day", "giver": "jack_coin", "faction": "ashen",
+    "requires": ["waylands_barrow"], "min_level": 15,
+    "objectives": [ { "type": "collect", "target": "minecraft:gunpowder", "count": 12, "label": "Black powder" } ],
+    "rewards": { "xp": 240, "items": [ { "id": "corinthio:powder_keg", "count": 1 } ], "rep": { "ashen": 400 } }
+  },
+  {
+    "id": "spring_heeled_jack", "title": "Spring-heeled Jack", "giver": "jack_coin", "faction": "ashen",
+    "requires": ["every_bang_has_its_day"], "min_level": 18,
+    "objectives": [ { "type": "kill", "count": 1, "label": "Spring-heeled Jack bested",
+      "spawn": { "entity": "minecraft:breeze", "name": "Spring-heeled Jack", "at": "36.2395,-81.7130", "level": 20, "health": 600 } } ],
+    "rewards": { "xp": 280, "items": [ { "id": "corinthio:spring_heels", "count": 1 } ], "rep": { "ashen": 400 } }
+  },
+  {
+    "id": "the_knob_goes_bang", "title": "The Knob Goes Bang", "giver": "jack_coin", "turn_in": "mother_commons", "faction": "ashen",
+    "requires": ["spring_heeled_jack"], "min_level": 30,
+    "objectives": [
+      { "type": "collect", "target": "corinthio:wayland_sledge", "count": 1, "label": "Wayland's Sledge" },
+      { "type": "collect", "target": "corinthio:powder_keg", "count": 1, "label": "Keg of Black Powder" },
+      { "type": "kill", "count": 1, "label": "Captain Hale of the Knob-Watch",
+        "spawn": { "entity": "minecraft:vindicator", "name": "Captain Hale of the Knob-Watch", "at": "36.22755,-81.69290", "level": 32, "health": 2400 } }
+    ],
+    "rewards": { "choice": ["deepforged_longsword_ox", "deepforged_dirk_fox", "rowan_staff_owl", "deepforged_maul_might"], "xp": 450, "items": [ { "id": "corinthio:coin", "count": 1500 } ],
+      "rep": { "ashen": 1000, "aquillar": -750, "sons_of_st_george": -500, "wheel": -250, "mishi": -250 } }
+  },
+  {
+    "id": "coin_of_the_realm", "title": "Coin of the Realm", "giver": "jack_coin", "faction": "ashen",
+    "requires": ["the_knob_goes_bang", "every_man_his_market"],
+    "objectives": [ { "type": "talk", "target": "mags_pennywhistle", "count": 1, "label": "Sell the sword-steel to Mags Pennywhistle" } ],
+    "rewards": { "xp": 150, "items": [ { "id": "corinthio:kingbreaker_shiv", "count": 1 }, { "id": "corinthio:coin", "count": 1500 } ],
+      "rep": { "ashen": 300 } }
+  },
+  {
+    "id": "swords_into_ploughshares", "title": "Swords into Ploughshares", "giver": "mother_commons", "faction": "ashen",
+    "requires": ["the_knob_goes_bang", "the_common_pot"],
+    "objectives": [
+      { "type": "talk", "target": "goodwife_emmet", "count": 1, "label": "Give Goodwife Emmet her ploughshare" },
+      { "type": "talk", "target": "shepherd_tobias", "count": 1, "label": "Give Shepherd Tobias his crook-blade" }
+    ],
+    "rewards": { "xp": 150, "items": [ { "id": "corinthio:ploughshare_maul", "count": 1 } ], "rep": { "ashen": 300 } }
+  }
+]

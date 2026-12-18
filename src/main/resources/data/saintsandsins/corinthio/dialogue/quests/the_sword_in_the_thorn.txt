@@ -1,0 +1,16 @@
+# quest id: the_sword_in_the_thorn, given by: elder_ambrosius
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+It is time. Take the rod and the lights up the Knob. The Stone has raised a warden of its own, an iron thing that walks when anyone comes near the hilt. Break it. Then lay the rod on the hilt, uncork the lights, and the sword will come away as though it were asleep.
+
+It will not go to a king, or a saint, or a god. It will go into the thorn on Rich Mountain, and sleep beside Merlin until the Wheel has finished turning.
+
+[progress]
+The rod. The lights. The warden. Then the sword sleeps.
+
+[complete]
+It is done. The sword lies in the thorn, and the thorn has closed over it. The Herns will never draw it. Nothing can stop the Wheel now.
+
+The thorn gave up one more rod when it closed. Take it. You may find that it talks to you too.

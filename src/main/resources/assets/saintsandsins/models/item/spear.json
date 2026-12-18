@@ -1,0 +1,29 @@
+{
+  "textures": { "wood": "saintsandsins:item/spear", "particle": "saintsandsins:item/spear" },
+  "elements": [
+    { "from": [7.25, -16, 7.25], "to": [8.75, 26, 8.75], "faces": {
+      "north": {"uv": [0, 0, 2, 16], "texture": "#wood"}, "south": {"uv": [2, 0, 4, 16], "texture": "#wood"},
+      "east": {"uv": [4, 0, 6, 16], "texture": "#wood"}, "west": {"uv": [5, 0, 7, 16], "texture": "#wood"},
+      "up": {"uv": [0, 0, 2, 2], "texture": "#wood"}, "down": {"uv": [0, 0, 2, 2], "texture": "#wood"} } },
+    { "from": [7, 25, 7], "to": [9, 27, 9], "faces": {
+      "north": {"uv": [9, 0, 11, 2], "texture": "#wood"}, "south": {"uv": [9, 0, 11, 2], "texture": "#wood"},
+      "east": {"uv": [9, 0, 11, 2], "texture": "#wood"}, "west": {"uv": [9, 0, 11, 2], "texture": "#wood"},
+      "up": {"uv": [9, 0, 11, 2], "texture": "#wood"}, "down": {"uv": [9, 0, 11, 2], "texture": "#wood"} } },
+    { "from": [6.5, 27, 7.6], "to": [9.5, 30, 8.4], "faces": {
+      "north": {"uv": [8, 2, 14, 8], "texture": "#wood"}, "south": {"uv": [8, 2, 14, 8], "texture": "#wood"},
+      "east": {"uv": [12, 2, 13, 8], "texture": "#wood"}, "west": {"uv": [12, 2, 13, 8], "texture": "#wood"},
+      "up": {"uv": [8, 2, 14, 3], "texture": "#wood"}, "down": {"uv": [8, 2, 14, 3], "texture": "#wood"} } },
+    { "from": [7.25, 30, 7.75], "to": [8.75, 32, 8.25], "faces": {
+      "north": {"uv": [9, 9, 12, 13], "texture": "#wood"}, "south": {"uv": [9, 9, 12, 13], "texture": "#wood"},
+      "east": {"uv": [9, 9, 10, 13], "texture": "#wood"}, "west": {"uv": [9, 9, 10, 13], "texture": "#wood"},
+      "up": {"uv": [9, 9, 10, 10], "texture": "#wood"} } }
+  ],
+  "display": {
+    "thirdperson_righthand": { "rotation": [90, 0, 0], "translation": [0, 0, 0], "scale": [1, 1, 1] },
+    "thirdperson_lefthand": { "rotation": [90, 0, 0], "translation": [0, 0, 0], "scale": [1, 1, 1] },
+    "firstperson_righthand": { "rotation": [0, -90, 25], "translation": [1.13, 3.2, 1.13], "scale": [0.68, 0.68, 0.68] },
+    "gui": { "rotation": [0, 0, -45], "translation": [0, 0, 0], "scale": [0.4, 0.4, 0.4] },
+    "ground": { "rotation": [0, 0, 0], "translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5] },
+    "fixed": { "rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [1, 1, 1] }
+  }
+}

@@ -1,0 +1,5 @@
+# Jack Coin, The Ashen  (npc id: jack_coin)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+No kings, no tithes, no tax men, $N! A free hand and a fair trade, that's all the law any honest soul needs. Ignore the old woman by the fire. She'd have us all sharing one boot.

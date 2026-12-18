@@ -1,0 +1,14 @@
+# quest id: wraths_quiet_contract, given by: hierophant_vesper
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Wrath is a gentle young man, $N. Quiet. Polite. Blind. He wishes you to know that he has been very patient with the Herns, and that his patience has ended.
+
+An envoy, Sir Edmund Vale, rides the old Jefferson road east of town carrying letters that bind every reeve in the high country to the Hern claim. Wrath would like those letters undelivered and the envoy unbreathing. Do it quietly. Wrath dislikes noise. He is the only one allowed to make it.
+
+[progress]
+Sir Edmund still rides. Wrath is still waiting. Wrath's glasses are getting warm.
+
+[complete]
+Silence on the Jefferson road. Wrath smiled when I told him, and the edges of his glasses glowed for just a moment. You are the first to see that and live, I think. Keep the dirk. He wants you to have it.

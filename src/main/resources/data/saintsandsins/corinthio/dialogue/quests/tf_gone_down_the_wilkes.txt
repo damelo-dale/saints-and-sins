@@ -1,0 +1,14 @@
+# Gone Down the Wilkes Road  (quest id: tf_gone_down_the_wilkes, given by: tf_widow_hardin)
+
+[offer]
+Caleb is seventeen and thinks the road owes him nothing but a good time. He took the cart east with two barrels of cider for Eastwatch. The garrison never had their cider, and I never had my boy back.
+
+The constable has six men and four roads. You have two legs. Go east along the Wilkes road, past where the hemlocks crowd the creek, and look for a green cart with a broken wheel. Then tell Jonas Greene what you find. He might listen to a stranger.
+
+[progress]
+Have you been down the road? What did you see?
+
+[complete]
+The cart's there and the barrels are staved in, and no blood? Then they took him living. Footpads, $N. Nobody else would bother with a boy.
+
+I'll tell Tilda myself. Stay a moment. I'll have work for you.

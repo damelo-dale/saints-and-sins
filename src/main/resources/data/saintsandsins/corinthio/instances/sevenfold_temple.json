@@ -1,0 +1,834 @@
+{
+   "bosses" : {
+      "envy" : {
+         "abilities" : [
+            {
+               "count" : 3,
+               "every" : 35,
+               "first" : 15,
+               "hp" : 0.06,
+               "name" : "Borrowed Faces",
+               "type" : "faces",
+               "yell" : "Now I'm you. Isn't that better?"
+            },
+            {
+               "dmg" : 1.4,
+               "every" : 8,
+               "name" : "Green Bile",
+               "particle" : "minecraft:happy_villager",
+               "targets" : 4,
+               "type" : "volley"
+            },
+            {
+               "dmg" : 2,
+               "every" : 8,
+               "name" : "Grasping Swipe",
+               "r" : 5,
+               "type" : "cleave"
+            }
+         ],
+         "berserk" : 600,
+         "dmg" : 8,
+         "drops" : 3,
+         "entity" : "minecraft:zombie_villager",
+         "hp" : 380,
+         "kind" : "demon",
+         "loot" : [
+            "mask_of_a_thousand_faces",
+            "borrowed_likeness",
+            "coveting_cord",
+            "envys_green_blade",
+            "silenebane_vambraces",
+            "midnight_road_bracers",
+            "witchfire_cuffs",
+            "gilded_tongue_cuffs",
+            "elderroot_wristguards",
+            "good_tidings_bracers",
+            "siege_of_acre_vambraces",
+            "maldon_wristguards",
+            "kings_mountain_wristguards",
+            "white_lightning_bracers",
+            "red_bandana_wristguards",
+            "soldiers_joy_bracers",
+            "weird_sisters_cuffs",
+            "showings_cuffs",
+            "hot_trod_wristguards"
+         ],
+         "lv_bonus" : 3,
+         "name" : "Envy",
+         "scale" : 1.5,
+         "tier_drop" : 1,
+         "tier_slots" : [
+            "wrist"
+         ],
+         "title" : "The Third Sin",
+         "yell" : {
+            "aggro" : "That face. I want that face.",
+            "death" : "Why... does everyone else... get to be someone..."
+         }
+      },
+      "gluttony" : {
+         "abilities" : [
+            {
+               "adds" : [
+                  "morsel"
+               ],
+               "count" : 4,
+               "every" : 25,
+               "first" : 12,
+               "name" : "The Banquet",
+               "type" : "feast",
+               "yell" : "Dinner is served!"
+            },
+            {
+               "dmg" : 2,
+               "every" : 8,
+               "name" : "Gorge",
+               "r" : 6,
+               "type" : "cleave"
+            },
+            {
+               "dmg" : 1,
+               "dur" : 12,
+               "every" : 13,
+               "icon" : "minecraft:rotten_flesh",
+               "name" : "Bile",
+               "targets" : 4,
+               "type" : "dot"
+            },
+            {
+               "dmg" : 1.6,
+               "every" : 20,
+               "name" : "Belly-Slam",
+               "power" : 2,
+               "r" : 9,
+               "type" : "knock"
+            }
+         ],
+         "berserk" : 600,
+         "dmg" : 8,
+         "drops" : 3,
+         "entity" : "minecraft:ravager",
+         "hp" : 380,
+         "kind" : "demon",
+         "loot" : [
+            "gluttons_belt_of_many_notches",
+            "banquet_carving_knife",
+            "tankard_of_bottomless_thirst",
+            "gorging_pauldrons",
+            "silenebane_waistguard",
+            "midnight_road_belt",
+            "witchfire_sash",
+            "gilded_tongue_sash",
+            "elderroot_girdle",
+            "good_tidings_belt",
+            "siege_of_acre_waistguard",
+            "maldon_girdle",
+            "kings_mountain_girdle",
+            "white_lightning_belt",
+            "red_bandana_girdle",
+            "soldiers_joy_belt",
+            "weird_sisters_sash",
+            "showings_sash",
+            "hot_trod_girdle"
+         ],
+         "lv_bonus" : 3,
+         "name" : "Gluttony",
+         "scale" : 1.8,
+         "tier_drop" : 1,
+         "tier_slots" : [
+            "waist"
+         ],
+         "title" : "The Sixth Sin",
+         "yell" : {
+            "aggro" : "MORE! Bring me MORE!",
+            "death" : "Still... hungry..."
+         }
+      },
+      "greed" : {
+         "abilities" : [
+            {
+               "every" : 8,
+               "name" : "Light Fingers",
+               "pct" : 2,
+               "type" : "pilfer"
+            },
+            {
+               "delay" : 5,
+               "dmg" : 3,
+               "every" : 18,
+               "first" : 10,
+               "name" : "Bad Bet",
+               "r" : 6,
+               "targets" : 2,
+               "type" : "bomb"
+            },
+            {
+               "dmg" : 1.4,
+               "every" : 7,
+               "name" : "Coin-Toss",
+               "particle" : "minecraft:wax_on",
+               "targets" : 4,
+               "type" : "volley"
+            },
+            {
+               "adds" : [
+                  "coin_hound"
+               ],
+               "at" : 50,
+               "count" : 4,
+               "name" : "Release the Hounds",
+               "type" : "summon"
+            }
+         ],
+         "berserk" : 600,
+         "dmg" : 8,
+         "drops" : 3,
+         "entity" : "minecraft:witch",
+         "hp" : 400,
+         "invisible" : true,
+         "kind" : "demon",
+         "loot" : [
+            "purse_of_the_unseen",
+            "greeds_grasping_gauntlets",
+            "miserly_slippers",
+            "soul_wager_bow",
+            "silenebane_gauntlets",
+            "midnight_road_gloves",
+            "witchfire_gloves",
+            "gilded_tongue_gloves",
+            "elderroot_gauntlets",
+            "good_tidings_gloves",
+            "siege_of_acre_gauntlets",
+            "maldon_gauntlets",
+            "kings_mountain_gauntlets",
+            "white_lightning_gloves",
+            "red_bandana_gauntlets",
+            "soldiers_joy_gloves",
+            "weird_sisters_gloves",
+            "showings_gloves",
+            "hot_trod_gauntlets"
+         ],
+         "lv_bonus" : 3,
+         "name" : "Greed",
+         "scale" : 1.5,
+         "tier_drop" : 1,
+         "tier_slots" : [
+            "hands"
+         ],
+         "title" : "The Second Sin",
+         "yell" : {
+            "aggro" : "Ah, champions. Shall we make a wager? Your souls against my vault.",
+            "death" : "Keep it... keep all of it... it never made me happy either..."
+         }
+      },
+      "lust" : {
+         "abilities" : [
+            {
+               "dur" : 6,
+               "every" : 12,
+               "name" : "Lingering Glance",
+               "r" : 30,
+               "type" : "slow"
+            },
+            {
+               "dmg" : 1,
+               "dur" : 12,
+               "every" : 9,
+               "icon" : "minecraft:pink_dye",
+               "name" : "Fever",
+               "targets" : 5,
+               "type" : "dot"
+            },
+            {
+               "dur" : 4,
+               "every" : 20,
+               "first" : 10,
+               "name" : "Smitten",
+               "targets" : 3,
+               "type" : "stun",
+               "yell" : "Look at me."
+            },
+            {
+               "adds" : [
+                  "admirer"
+               ],
+               "count" : 3,
+               "every" : 40,
+               "first" : 25,
+               "name" : "Devoted Admirers",
+               "type" : "summon"
+            }
+         ],
+         "berserk" : 600,
+         "dmg" : 7.5,
+         "drops" : 3,
+         "entity" : "minecraft:witch",
+         "hp" : 340,
+         "kind" : "demon",
+         "loot" : [
+            "what_if_gloves",
+            "leering_mask",
+            "parlour_cushion",
+            "lusts_greasy_signet",
+            "silenebane_sabatons",
+            "midnight_road_boots",
+            "witchfire_slippers",
+            "gilded_tongue_slippers",
+            "elderroot_boots",
+            "good_tidings_boots",
+            "siege_of_acre_sabatons",
+            "maldon_boots",
+            "kings_mountain_boots",
+            "white_lightning_boots",
+            "red_bandana_boots",
+            "soldiers_joy_boots",
+            "weird_sisters_slippers",
+            "showings_slippers",
+            "hot_trod_boots"
+         ],
+         "lv_bonus" : 3,
+         "name" : "Lust",
+         "scale" : 1.5,
+         "tier_drop" : 1,
+         "tier_slots" : [
+            "feet"
+         ],
+         "title" : "The Fifth Sin",
+         "yell" : {
+            "aggro" : "Oh, you came to see me. Of course you did. Everybody does.",
+            "death" : "Don't... look at me... like that..."
+         }
+      },
+      "pride" : {
+         "abilities" : [
+            {
+               "dmg" : 3,
+               "every" : 6,
+               "name" : "Turn Your Back on Me?",
+               "r" : 20,
+               "type" : "backstab"
+            },
+            {
+               "cast" : 4,
+               "dmg" : 3.2,
+               "every" : 30,
+               "first" : 18,
+               "name" : "The Sermon",
+               "r" : 14,
+               "type" : "nova",
+               "yell" : "Hear me. HEAR ME."
+            },
+            {
+               "dmg" : 2.2,
+               "every" : 7,
+               "name" : "Contempt",
+               "r" : 6,
+               "type" : "cleave"
+            },
+            {
+               "adds" : [
+                  "votary",
+                  "acolyte"
+               ],
+               "at" : 70,
+               "count" : 2,
+               "name" : "The Faithful",
+               "type" : "summon"
+            },
+            {
+               "adds" : [
+                  "votary",
+                  "acolyte"
+               ],
+               "at" : 35,
+               "count" : 3,
+               "name" : "The Faithful",
+               "type" : "summon"
+            },
+            {
+               "at" : 15,
+               "mult" : 1.5,
+               "name" : "Wounded Pride",
+               "type" : "enrage",
+               "yell" : "You dare? You DARE?"
+            }
+         ],
+         "berserk" : 720,
+         "dmg" : 9,
+         "drops" : 4,
+         "entity" : "minecraft:vindicator",
+         "hp" : 520,
+         "kind" : "demon",
+         "loot" : [
+            "crown_of_spotless_pride",
+            "clean_hands_gloves",
+            "sanctimonious_scepter",
+            "mirror_of_vanity",
+            "prides_unblemished_legplates",
+            "silenebane_legplates",
+            "midnight_road_breeches",
+            "witchfire_leggings",
+            "gilded_tongue_leggings",
+            "elderroot_legguards",
+            "good_tidings_breeches",
+            "siege_of_acre_legplates",
+            "maldon_legguards",
+            "kings_mountain_legguards",
+            "white_lightning_breeches",
+            "red_bandana_legguards",
+            "soldiers_joy_breeches",
+            "weird_sisters_leggings",
+            "showings_leggings",
+            "hot_trod_legguards"
+         ],
+         "lv_bonus" : 3,
+         "name" : "Pride",
+         "scale" : 1.9,
+         "tier_drop" : 1,
+         "tier_slots" : [
+            "legs"
+         ],
+         "title" : "The First Sin",
+         "yell" : {
+            "aggro" : "On your knees. You are in the presence of the only one of us who has never once been wrong.",
+            "berserk" : "I will not be outshone in my own house!",
+            "death" : "Impossible. I was... I was the BEST of them..."
+         }
+      },
+      "sloth" : {
+         "abilities" : [
+            {
+               "dur" : 6,
+               "name" : "Endless Sleep",
+               "stacks" : 6,
+               "type" : "drowsy"
+            },
+            {
+               "dur" : 6,
+               "every" : 14,
+               "name" : "Yawn",
+               "r" : 30,
+               "type" : "slow"
+            },
+            {
+               "dmg" : 1.2,
+               "dur" : 14,
+               "every" : 12,
+               "name" : "Pillow of Ash",
+               "particle" : "minecraft:white_ash",
+               "r" : 3,
+               "targets" : 3,
+               "type" : "pool"
+            },
+            {
+               "adds" : [
+                  "dreamer"
+               ],
+               "count" : 2,
+               "every" : 45,
+               "first" : 30,
+               "name" : "Dreamers Wake",
+               "type" : "summon"
+            }
+         ],
+         "berserk" : 600,
+         "dmg" : 7.5,
+         "drops" : 3,
+         "entity" : "minecraft:zombie",
+         "hp" : 360,
+         "kind" : "demon",
+         "loot" : [
+            "endless_bed_linens",
+            "slumberers_sash",
+            "lullaby_ring",
+            "yawning_mace",
+            "silenebane_pauldrons",
+            "midnight_road_shoulderpads",
+            "witchfire_mantle",
+            "gilded_tongue_mantle",
+            "elderroot_spaulders",
+            "good_tidings_shoulderpads",
+            "siege_of_acre_pauldrons",
+            "maldon_spaulders",
+            "kings_mountain_spaulders",
+            "white_lightning_shoulderpads",
+            "red_bandana_spaulders",
+            "soldiers_joy_shoulderpads",
+            "weird_sisters_mantle",
+            "showings_mantle",
+            "hot_trod_spaulders"
+         ],
+         "lv_bonus" : 3,
+         "name" : "Sloth",
+         "scale" : 2,
+         "tier_drop" : 1,
+         "tier_slots" : [
+            "shoulder"
+         ],
+         "title" : "The Seventh Sin",
+         "yell" : {
+            "aggro" : "Mmm... must we? ...Fine. Lie down. It will all be over sooner.",
+            "death" : "Finally... I can... rest..."
+         }
+      },
+      "wrath" : {
+         "abilities" : [
+            {
+               "delay" : 7,
+               "dmg" : 9,
+               "every" : 22,
+               "first" : 12,
+               "name" : "Obliterate",
+               "safe" : 20,
+               "targets" : 2,
+               "type" : "mark",
+               "yell" : "You. You there. You're next."
+            },
+            {
+               "dmg" : 2.2,
+               "every" : 7,
+               "name" : "Fury",
+               "r" : 6,
+               "type" : "cleave"
+            },
+            {
+               "dmg" : 2.2,
+               "every" : 16,
+               "name" : "Blind Rage",
+               "type" : "charge"
+            },
+            {
+               "at" : 50,
+               "mult" : 1.3,
+               "name" : "Seething",
+               "type" : "enrage"
+            },
+            {
+               "at" : 20,
+               "mult" : 1.3,
+               "name" : "Boiling Over",
+               "type" : "enrage"
+            }
+         ],
+         "berserk" : 600,
+         "dmg" : 8.5,
+         "drops" : 3,
+         "entity" : "minecraft:vindicator",
+         "hp" : 400,
+         "kind" : "demon",
+         "loot" : [
+            "wraths_dark_glasses",
+            "blind_mans_cane",
+            "gray_suit_of_quiet_fury",
+            "cinder_of_the_obliterated",
+            "silenebane_breastplate",
+            "midnight_road_jerkin",
+            "witchfire_robe",
+            "gilded_tongue_robe",
+            "elderroot_hauberk",
+            "good_tidings_jerkin",
+            "siege_of_acre_breastplate",
+            "maldon_hauberk",
+            "kings_mountain_hauberk",
+            "white_lightning_jerkin",
+            "red_bandana_hauberk",
+            "soldiers_joy_jerkin",
+            "weird_sisters_robe",
+            "showings_robe",
+            "hot_trod_hauberk"
+         ],
+         "lv_bonus" : 3,
+         "name" : "Wrath",
+         "scale" : 1.6,
+         "tier_drop" : 1,
+         "tier_slots" : [
+            "chest"
+         ],
+         "title" : "The Fourth Sin",
+         "yell" : {
+            "aggro" : "I can't see you. I don't need to.",
+            "berserk" : "EVERYTHING BURNS.",
+            "death" : "Not... done... with you..."
+         }
+      }
+   },
+   "entrance" : [
+      -5760,
+      2400
+   ],
+   "id" : "sevenfold_temple",
+   "kind" : "raid",
+   "levels" : [
+      60,
+      62
+   ],
+   "lore" : "Under Pride's Throne the Seven keep their court, the seven devils the settlers named the ridge for. Each Sin holds a hall, and Pride sits in the last one. None of them has ever been beaten in their own house.",
+   "mobs" : {
+      "acolyte" : {
+         "dmg" : 4.2,
+         "elite" : true,
+         "entity" : "minecraft:pillager",
+         "hp" : 7,
+         "kind" : "humanoid",
+         "name" : "Acolyte of the Seven"
+      },
+      "admirer" : {
+         "dmg" : 4.2,
+         "elite" : true,
+         "entity" : "minecraft:witch",
+         "hp" : 7,
+         "kind" : "humanoid",
+         "name" : "Devoted Admirer"
+      },
+      "coin_hound" : {
+         "dmg" : 4.4,
+         "elite" : true,
+         "entity" : "minecraft:wolf",
+         "hp" : 7,
+         "kind" : "beast",
+         "name" : "Coin-Hound"
+      },
+      "dreamer" : {
+         "dmg" : 4.2,
+         "elite" : true,
+         "entity" : "minecraft:zombie",
+         "hp" : 8,
+         "kind" : "undead",
+         "name" : "Endless Dreamer"
+      },
+      "glutton" : {
+         "dmg" : 4.4,
+         "elite" : true,
+         "entity" : "minecraft:husk",
+         "hp" : 10,
+         "kind" : "demon",
+         "name" : "Swollen Glutton",
+         "scale" : 1.3
+      },
+      "mimic" : {
+         "dmg" : 4.4,
+         "elite" : true,
+         "entity" : "minecraft:zombie_villager",
+         "hp" : 8,
+         "kind" : "demon",
+         "name" : "Green-eyed Mimic"
+      },
+      "morsel" : {
+         "dmg" : 0.5,
+         "entity" : "minecraft:pig",
+         "hp" : 3,
+         "kind" : "beast",
+         "name" : "Banquet Morsel"
+      },
+      "votary" : {
+         "dmg" : 4.7,
+         "elite" : true,
+         "entity" : "minecraft:wither_skeleton",
+         "hp" : 9,
+         "kind" : "demon",
+         "name" : "Sevenfold Votary"
+      },
+      "zealot" : {
+         "dmg" : 4.9,
+         "elite" : true,
+         "entity" : "minecraft:vindicator",
+         "hp" : 9,
+         "kind" : "demon",
+         "name" : "Wrathful Zealot"
+      }
+   },
+   "name" : "The Sevenfold Temple",
+   "palette" : {
+      "accent" : "minecraft:crimson_hyphae",
+      "ceiling" : [
+         "minecraft:nether_bricks",
+         "minecraft:chiseled_nether_bricks"
+      ],
+      "deco" : [
+         "minecraft:candle[lit=true,candles=4]",
+         "minecraft:red_carpet",
+         "minecraft:gold_block",
+         "minecraft:soul_lantern",
+         "minecraft:crimson_roots"
+      ],
+      "floor" : [
+         "minecraft:polished_blackstone_bricks",
+         "minecraft:red_nether_bricks",
+         "minecraft:polished_blackstone"
+      ],
+      "light" : "minecraft:shroomlight",
+      "wall" : [
+         "minecraft:nether_bricks",
+         "minecraft:red_nether_bricks",
+         "minecraft:polished_blackstone_bricks"
+      ]
+   },
+   "req" : 60,
+   "rooms" : [
+      {
+         "size" : [
+            18,
+            9,
+            16
+         ]
+      },
+      {
+         "boss" : "sloth",
+         "packs" : [
+            [
+               "dreamer",
+               "dreamer",
+               "dreamer"
+            ],
+            [
+               "dreamer",
+               "dreamer"
+            ]
+         ],
+         "size" : [
+            34,
+            12,
+            30
+         ]
+      },
+      {
+         "boss" : "gluttony",
+         "packs" : [
+            [
+               "glutton",
+               "glutton"
+            ],
+            [
+               "glutton",
+               "glutton",
+               "glutton"
+            ]
+         ],
+         "size" : [
+            34,
+            12,
+            30
+         ]
+      },
+      {
+         "packs" : [
+            [
+               "acolyte",
+               "acolyte",
+               "votary"
+            ],
+            [
+               "votary",
+               "votary"
+            ],
+            [
+               "acolyte",
+               "acolyte"
+            ]
+         ],
+         "size" : [
+            30,
+            12,
+            26
+         ]
+      },
+      {
+         "boss" : "lust",
+         "packs" : [
+            [
+               "admirer",
+               "admirer"
+            ],
+            [
+               "admirer",
+               "admirer",
+               "admirer"
+            ]
+         ],
+         "size" : [
+            34,
+            12,
+            30
+         ]
+      },
+      {
+         "boss" : "wrath",
+         "packs" : [
+            [
+               "zealot",
+               "zealot"
+            ],
+            [
+               "zealot",
+               "zealot",
+               "zealot"
+            ]
+         ],
+         "size" : [
+            34,
+            13,
+            32
+         ]
+      },
+      {
+         "packs" : [
+            [
+               "acolyte",
+               "votary",
+               "votary"
+            ],
+            [
+               "zealot",
+               "acolyte",
+               "acolyte"
+            ]
+         ],
+         "size" : [
+            30,
+            12,
+            26
+         ]
+      },
+      {
+         "boss" : "envy",
+         "packs" : [
+            [
+               "mimic",
+               "mimic"
+            ]
+         ],
+         "size" : [
+            36,
+            13,
+            32
+         ]
+      },
+      {
+         "boss" : "greed",
+         "packs" : [
+            [
+               "coin_hound",
+               "coin_hound",
+               "acolyte"
+            ]
+         ],
+         "size" : [
+            36,
+            13,
+            32
+         ]
+      },
+      {
+         "boss" : "pride",
+         "pillars" : true,
+         "size" : [
+            48,
+            22,
+            44
+         ]
+      }
+   ],
+   "size" : 40,
+   "style" : "built"
+}

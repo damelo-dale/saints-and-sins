@@ -1,0 +1,16 @@
+# quest id: worm_of_the_south_fork, given by: brother_aldric
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+You have heard of the Lambton lad? He skipped church to fish, caught a little worm, and threw it down a well. Years later it came out the size of a river and ate the countryside. He killed it only by wearing armour covered in blades, and by swearing to kill the first living thing he met afterwards.
+
+The first thing he met was his own father. He would not do it, and his family was cursed for nine generations.
+
+There is a worm like that in the South Fork east of town, $N. The Saint's sword will not come to a hand that has not killed a wyrm. Kill this one. And make no rash vows on the way home.
+
+[progress]
+The worm lies in the South Fork. Strike, and do not stand still.
+
+[complete]
+It is dead? And you made no vows? Good. Then you are wiser than the Lambton lad, and luckier. This shield was carried by a Templar who was neither, God rest him.

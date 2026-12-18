@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "saintsandsins",
+  "version": "${version}",
+  "name": "Saints & Sins: Corinthio",
+  "description": "Turns Minecraft into a fable-and-legend MMORPG: over-the-shoulder camera, unit frames, quest givers, a quest log and five warring factions. Pick the 'Corinthio' world type when creating a world.",
+  "authors": ["MCMODS"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.saintsandsins.SaintsAndSins"],
+    "client": ["dev.saintsandsins.client.ClientMod"]
+  },
+  "mixins": ["saintsandsins.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

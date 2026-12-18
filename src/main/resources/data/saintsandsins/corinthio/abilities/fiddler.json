@@ -1,0 +1,41 @@
+[
+  { "id": "sawing_reel", "name": "Sawing Reel", "calling": "fiddler", "level": 1, "icon": "minecraft:note_block",
+    "cost": 15, "cast": 1.5, "range": 30, "target": "enemy", "school": "arcane",
+    "desc": "Song. Saw out a reel so sharp it cuts: 5 to 7 arcane damage.",
+    "effects": [ { "type": "damage", "min": 5, "max": 7, "coef": 0.6 } ] },
+
+  { "id": "soldiers_joy", "name": "Soldier's Joy", "calling": "fiddler", "level": 1, "icon": "minecraft:jukebox",
+    "cost": 20, "target": "self", "school": "arcane",
+    "desc": "Song. The old tune that sets feet moving: everyone within 30 yards gains 4 Strength and 4 Agility for 10 minutes.",
+    "effects": [ { "type": "buff", "party": true, "duration": 600, "stats": { "strength": 4, "agility": 4 } } ] },
+
+  { "id": "shady_grove", "name": "Shady Grove", "calling": "fiddler", "level": 4, "icon": "minecraft:oak_sapling",
+    "cost": 20, "range": 30, "target": "friendly", "school": "nature",
+    "desc": "Song. A slow air that eases the hurt: heals a friend for 14 health over 12 seconds.",
+    "effects": [ { "type": "hot", "per_tick": 3.5, "ticks": 4, "interval": 3, "coef": 0.15 } ] },
+
+  { "id": "cluck_old_hen", "name": "Cluck Old Hen", "calling": "fiddler", "level": 6, "icon": "minecraft:feather",
+    "cost": 20, "cooldown": 12, "target": "none", "school": "arcane",
+    "desc": "Song. A tune so jerky nobody can walk straight to it: enemies within 8 yards are slowed for 8 seconds.",
+    "effects": [ { "type": "slow", "duration": 8, "radius": 8 } ] },
+
+  { "id": "hangmans_reel", "name": "Hangman's Reel", "calling": "fiddler", "level": 8, "icon": "minecraft:lead",
+    "cost": 20, "cooldown": 20, "range": 20, "target": "enemy", "school": "arcane",
+    "desc": "Song. Play it fast enough and the listener cannot move: stuns an enemy for 3 seconds.",
+    "effects": [ { "type": "stun", "duration": 3 } ] },
+
+  { "id": "bonapartes_retreat", "name": "Bonaparte's Retreat", "calling": "fiddler", "level": 10, "icon": "minecraft:leather_boots",
+    "cost": 25, "cooldown": 60, "target": "self",
+    "desc": "Song. Everyone within 30 yards runs 35% faster for 8 seconds.",
+    "effects": [ { "type": "buff", "party": true, "duration": 8, "stats": { "speed": 35 } } ] },
+
+  { "id": "sally_goodin", "name": "Sally Goodin", "calling": "fiddler", "level": 12, "icon": "minecraft:cake",
+    "cost": 30, "cooldown": 60, "target": "self",
+    "desc": "Song. A breakneck breakdown: everyone within 30 yards attacks and casts 8% faster for 20 seconds.",
+    "effects": [ { "type": "buff", "party": true, "duration": 20, "stats": { "haste": 8 } } ] },
+
+  { "id": "breakdown", "name": "Breakdown", "calling": "fiddler", "level": 14, "icon": "minecraft:music_disc_cat",
+    "cost": 30, "cooldown": 10, "target": "none", "school": "arcane",
+    "desc": "Song. Every string at once: 6 to 9 arcane damage to enemies within 7 yards.",
+    "effects": [ { "type": "damage", "min": 6, "max": 9, "coef": 0.4, "radius": 7 } ] }
+]

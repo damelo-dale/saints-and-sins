@@ -1,0 +1,16 @@
+# quest id: tithe_of_the_stone, given by: hierophant_vesper
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+The Sons have set a brother-knight called Gaheris to guard the Stone day and night, and he is too pious to drink and too stubborn to sleep. Pour the ninepin flask into his canteen. If that does not drop him, drop him yourself.
+
+Then take the sword. The Stone will let it go to one who means to give it away. Greed can't believe that, and it has her trembling. Carry it to the Seven Devils, the peaks above the Watauga where the old gods stand closest. The doors will open, $N. All seven.
+
+[progress]
+The flask. The knight. The sword. The Seven Devils.
+
+[complete]
+They took it. Seven hands at once, and Greed's was first. The doors are open a crack now, and for the first time in a thousand years the Seven can smell this world.
+
+This knife was cut from the Stone itself. Seven notches, one for each god. They all know your name now.

@@ -1,0 +1,11 @@
+# quest id: daily_restless_dead
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+
+[offer]
+Same as yesterday, $N. The dead get up and the parish pays me to make them lie back down. Twelve of them. Bring me nothing; I will know.
+
+[progress]
+Twelve. I can count, even if they can't.
+
+[complete]
+That's the day's count. Come back tomorrow; they will.

@@ -1,0 +1,86 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+}
+
+loom {
+    runs {
+        client { vmArgs '-Xmx2G', '-XX:+UseSerialGC' }
+        server { vmArgs '-Xmx1G', '-XX:+UseSerialGC' }
+        floraPreview {
+            server()
+            name 'Flora preview'
+            runDir 'run-preview'
+            vmArgs '-Xmx1500m', '-XX:+UseSerialGC', '-Djava.awt.headless=true'
+            property 'sas.floraPreview', file('build/flora-preview').absolutePath
+            if (project.hasProperty('probe')) property 'sas.probe', project.property('probe')
+            ideConfigGenerated false
+        }
+    }
+}
+
+// Offline data pipeline (OpenStreetMap + elevation -> src/main/resources/corinthio/corinthio.bin).
+// Plain Java, does not touch Minecraft classes. Shares the D.C. mod's download cache (../dc-cache).
+sourceSets {
+    tools {
+        java { srcDir 'src/tools/java' }
+    }
+}
+
+tasks.register('generateCorinthioData', JavaExec) {
+    group = 'corinthio'
+    description = 'Build corinthio.bin (Banner Elk, Sugar Mountain, Blowing Rock, Boone and App State) from OSM + elevation tiles'
+    classpath = sourceSets.tools.runtimeClasspath
+    mainClass = 'dev.saintsandsins.tools.RegionDataTool'
+    args = ['corinthio', file('src/main/resources/corinthio').absolutePath, file('../dc-cache').absolutePath]
+    maxHeapSize = '1100m'
+    jvmArgs '-XX:+UseSerialGC'
+}
+
+// The map editor: a local web page (src/tools/map) for viewing Corinthio in 2D and 3D, leaving notes and reshaping
+// the terrain. Its edits go to src/main/resources/corinthio/map-edits.json, which the mod applies to new chunks.
+tasks.register('corinthioMap', JavaExec) {
+    group = 'corinthio'
+    description = 'Open the Corinthio map editor in your browser (http://127.0.0.1:8765)'
+    classpath = sourceSets.tools.runtimeClasspath
+    mainClass = 'dev.saintsandsins.tools.MapServer'
+    args = [file('src/main/resources/corinthio/corinthio.bin').absolutePath, file('src/tools/map').absolutePath,
+            file('src/main/resources/corinthio/map-edits.json').absolutePath, '424']
+    maxHeapSize = '700m'
+    jvmArgs '-XX:+UseSerialGC'
+}
+
+dependencies {
+    toolsImplementation 'com.wolt.osm:parallelpbf:0.3.1'
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+processResources {
+    inputs.property "version", project.version
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+    it.options.encoding = 'UTF-8'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}

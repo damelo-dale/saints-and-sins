@@ -1,0 +1,13 @@
+[
+  {
+    "id": "the_knob_split", "title": "The Knob Has Split", "giver": "shepherd_tobias", "turn_in": "hermit_silas",
+    "objectives": [ { "type": "explore", "target": "36.2275,-81.6930", "radius": 25, "label": "The Stone on Howard's Knob" } ],
+    "rewards": { "choice": ["iron_longsword_ox", "iron_dirk_fox", "ash_staff_owl", "iron_maul_might"], "xp": 60, "items": [ { "id": "corinthio:coin", "count": 50 } ] }
+  },
+  {
+    "id": "lights_on_the_knob", "title": "Lights on the Knob", "giver": "hermit_silas", "requires": ["the_knob_split"],
+    "objectives": [ { "type": "kill", "count": 5, "label": "Knob-lights snuffed",
+      "spawn": { "entity": "minecraft:vex", "name": "Knob-Light", "at": "36.22755,-81.69295", "level": 6, "health": 22 } } ],
+    "rewards": { "xp": 90, "items": [ { "id": "corinthio:minor_healing_draught", "count": 3 }, { "id": "corinthio:coin", "count": 80 } ] }
+  }
+]

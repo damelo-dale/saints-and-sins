@@ -1,0 +1,10 @@
+# Bounty: Wolves on the Commons  (quest id: tf_bounty_wolves, given by: tf_constable_greene)
+
+[offer]
+The wolves have been taking lambs off the commons again. The Tower pays a bounty on every one. Bring down eight and I'll pay you out of the bounty box.
+
+[progress]
+The crown pays for eight. Seven won't do.
+
+[complete]
+Eight. Here's your bounty. They'll be back tomorrow, and so will the list.

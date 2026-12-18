@@ -1,0 +1,11 @@
+[
+  {"id": "silver_ore", "name": "Silver Ore", "base": "minecraft:iron_nugget", "quality": "common", "ilvl": 20, "stack": 20, "sell": 75, "buy": 300, "drop": false},
+  {"id": "gold_ore", "name": "Gold Ore", "base": "minecraft:raw_gold", "quality": "common", "ilvl": 30, "stack": 20, "sell": 150, "buy": 600, "drop": false},
+  {"id": "silver_bar", "name": "Silver Bar", "base": "minecraft:iron_ingot", "quality": "common", "ilvl": 20, "stack": 20, "sell": 100, "buy": 400, "drop": false},
+  {"id": "gold_bar", "name": "Gold Bar", "base": "minecraft:gold_ingot", "quality": "common", "ilvl": 30, "stack": 20, "sell": 200, "buy": 800, "drop": false},
+  {"id": "creek_agate", "name": "Creek Agate", "base": "minecraft:prismarine_crystals", "quality": "uncommon", "ilvl": 10, "stack": 20, "sell": 60, "buy": 240, "drop": false},
+  {"id": "smoky_quartz", "name": "Smoky Quartz", "base": "minecraft:quartz", "quality": "uncommon", "ilvl": 20, "stack": 20, "sell": 150, "buy": 600, "drop": false},
+  {"id": "cowee_ruby", "name": "Cowee Ruby", "base": "minecraft:redstone", "quality": "uncommon", "ilvl": 30, "stack": 20, "sell": 400, "buy": 1600, "drop": false},
+  {"id": "hiddenite", "name": "Hiddenite", "base": "minecraft:emerald", "quality": "uncommon", "ilvl": 40, "stack": 20, "sell": 800, "buy": 3200, "drop": false},
+  {"id": "star_sapphire", "name": "Star Sapphire", "base": "minecraft:diamond", "quality": "rare", "ilvl": 50, "stack": 20, "sell": 1500, "buy": 6000, "drop": false}
+]

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Corinthio Map</title>
+<link rel="stylesheet" href="map.css">
+</head>
+<body>
+<header>
+  <div class="brand">Corinthio <span>map</span></div>
+  <div class="seg" id="viewSeg">
+    <button data-view="2d" class="on" title="Flat map (T)">2D</button>
+    <button data-view="3d" title="3D terrain (T)">3D</button>
+  </div>
+  <input id="search" list="places" placeholder="Go to a place…" autocomplete="off">
+  <datalist id="places"></datalist>
+  <div class="spacer"></div>
+  <button id="undo" title="Undo (Ctrl+Z)">Undo</button>
+  <button id="redo" title="Redo (Ctrl+Y)">Redo</button>
+  <button id="export" title="Download the notes and edits as a file">Export</button>
+  <button id="import" title="Load notes and edits from a file">Import</button>
+  <input type="file" id="importFile" accept=".json" hidden>
+  <button id="save" class="primary" title="Save to map-edits.json (Ctrl+S)">Save</button>
+  <button id="helpBtn" title="Help">?</button>
+</header>
+
+<aside id="tools">
+  <div class="group">Tools</div>
+  <button data-tool="select" class="on" title="Select, move and pan (V)"><b>V</b> Select</button>
+  <button data-tool="marker" title="Drop a note marker (M)"><b>M</b> Marker</button>
+  <button data-tool="path" title="Draw a route: click points, double-click or Enter to finish (P)"><b>P</b> Path</button>
+  <button data-tool="area" title="Outline a region: click points, double-click or Enter to finish (A)"><b>A</b> Area</button>
+  <div class="group">World features</div>
+  <button data-tool="rect" title="Drag out a rectangle (B)"><b>B</b> Rectangle</button>
+  <button data-tool="circle" title="Drag from the centre to the edge (C)"><b>C</b> Circle</button>
+  <button data-tool="poly" title="Click corners; double-click or Enter to finish (G)"><b>G</b> Polygon</button>
+  <button data-tool="allegiance" title="Click a feature to give it the faction chosen below (Y)"><b>Y</b> Allegiance</button>
+  <div class="picker-label" id="featPickLabel">New feature type</div>
+  <div class="picker" id="featPick"></div>
+  <div class="picker-label">Faction (new features &amp; Allegiance tool)</div>
+  <div class="picker" id="facPick"></div>
+  <div class="group">Terrain</div>
+  <button data-tool="raise" title="Raise the ground (R)"><b>R</b> Raise</button>
+  <button data-tool="lower" title="Lower the ground (L)"><b>L</b> Lower</button>
+  <button data-tool="flatten" title="Flatten to the height where the stroke starts (F)"><b>F</b> Flatten</button>
+  <button data-tool="smooth" title="Smooth out bumps (S)"><b>S</b> Smooth</button>
+  <label class="slider">Brush radius <output id="radiusOut"></output>
+    <input type="range" id="radius" min="8" max="400" step="4" value="48"></label>
+  <label class="slider">Strength <output id="strengthOut"></output>
+    <input type="range" id="strength" min="1" max="100" value="30"></label>
+  <div class="group">Layers</div>
+  <label><input type="checkbox" data-layer="shade" checked> Relief</label>
+  <label><input type="checkbox" data-layer="contours" checked> Contours (50 m)</label>
+  <label><input type="checkbox" data-layer="landuse" checked> Land use</label>
+  <label><input type="checkbox" data-layer="water" checked> Water</label>
+  <label><input type="checkbox" data-layer="roads" checked> Roads &amp; trails</label>
+  <label><input type="checkbox" data-layer="buildings" checked> Buildings</label>
+  <label><input type="checkbox" data-layer="labels" checked> Place names</label>
+  <label><input type="checkbox" data-layer="features" checked> World features</label>
+  <label><input type="checkbox" data-layer="legend" checked> Legend</label>
+  <label><input type="checkbox" data-layer="notes" checked> My notes</label>
+  <label><input type="checkbox" data-layer="edited" checked> Show terrain edits</label>
+  <label class="slider">3D height <output id="exagOut"></output>
+    <input type="range" id="exag" min="1" max="3" step="0.25" value="1"></label>
+</aside>
+
+<main id="stage">
+  <canvas id="map2d"></canvas>
+  <canvas id="gl3d" hidden></canvas>
+  <canvas id="overlay3d" hidden></canvas>
+  <div id="legend"></div>
+  <div id="loading">Loading Corinthio…</div>
+</main>
+
+<aside id="panel">
+  <div id="editor" hidden>
+    <div class="group">Selected <span id="selKind"></span></div>
+    <label>Name <input id="fName"></label>
+    <div id="featFields">
+      <label>Feature type <select id="fFeature"></select></label>
+      <div class="picker-label">Allegiance</div>
+      <div class="picker" id="fFaction"></div>
+    </div>
+    <label id="fKindLabel">Kind <input id="fKind" list="kinds"></label>
+    <datalist id="kinds"><option>note</option><option>quest</option><option>npc</option><option>landmark</option><option>faction</option><option>dungeon</option><option>danger</option><option>change</option></datalist>
+    <label id="fColorLabel">Colour <input id="fColor" type="color"></label>
+    <label>Notes <textarea id="fNote" rows="7"></textarea></label>
+    <div class="meta" id="fMeta"></div>
+    <div class="row">
+      <button id="fTp" title="Copy a teleport command for Minecraft">Copy /tp</button>
+      <button id="fGo">Zoom to</button>
+      <button id="fDel" class="danger">Delete</button>
+    </div>
+  </div>
+  <div class="group">Features &amp; notes <span id="noteCount"></span></div>
+  <input id="noteFilter" placeholder="Filter notes…">
+  <ul id="noteList"></ul>
+</aside>
+
+<footer id="status">
+  <span id="sPos">—</span>
+  <span id="sHover"></span>
+  <span class="spacer"></span>
+  <span id="sDirty"></span>
+</footer>
+
+<div id="help" hidden>
+  <div class="card">
+    <h2>Corinthio map</h2>
+    <p>This is the world of Corinthio as the mod generates it: 1 block = 1 metre, in all three directions.</p>
+    <ul>
+      <li><b>Move around:</b> drag with the mouse (right-drag also pans), scroll to zoom. In 3D, left-drag turns the view and right-drag moves it.</li>
+      <li><b>Notes:</b> drop a <b>Marker</b>, draw a <b>Path</b> or outline an <b>Area</b>, then give it a name, a kind, a colour and notes on the right. Click a note to edit it, drag a marker to move it.</li>
+      <li><b>World features:</b> draw a <b>Rectangle</b>, <b>Circle</b> or <b>Polygon</b>. Its fill colour shows the feature type (castle, dungeon, village…), chosen before you draw or changed later. Its outline shows the faction that holds it: pick a faction and click shapes with the <b>Allegiance</b> tool, or click a shape and choose on the right. Drag a shape to move it. The types and colours live in <code>legend.js</code>.</li>
+      <li><b>Reshape the land:</b> Raise, Lower, Flatten and Smooth paint the terrain. <b>[</b> and <b>]</b> change the brush size. Edited ground is tinted purple.</li>
+      <li><b>Save</b> (Ctrl+S) writes <code>src/main/resources/corinthio/map-edits.json</code>. Undo with Ctrl+Z.</li>
+      <li>Terrain edits shape the game after the mod is rebuilt, in chunks that have not been generated yet (a new world, or land nobody has visited).</li>
+      <li><b>Copy /tp</b> on a note gives a command to jump there in Minecraft.</li>
+    </ul>
+    <p class="keys">V select · M marker · P path · A area · B rectangle · C circle · G polygon · Y allegiance · R raise · L lower · F flatten · S smooth · T 2D/3D · Del delete · Esc cancel</p>
+    <button id="helpClose" class="primary">Got it</button>
+  </div>
+</div>
+
+<script src="legend.js"></script>
+<script src="map.js"></script>
+</body>
+</html>

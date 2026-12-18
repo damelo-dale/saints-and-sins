@@ -1,0 +1,5 @@
+# Tobias Wren, Weaponsmith and Fletcher  (npc id: tobias_wren)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+Iron, steel, or silvered, $N? Iron for wolves, steel for men, silver for what the hills send down after dark. Bows on the left, handgonnes on the right, and don't point the handgonnes at the bows. Or at me.

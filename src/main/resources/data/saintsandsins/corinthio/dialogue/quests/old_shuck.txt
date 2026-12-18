@@ -1,0 +1,14 @@
+# quest id: old_shuck, given by: nan_coggins
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+# A blank line starts a new paragraph.
+
+[offer]
+Black dog on the greenway, $N, by the river east of town. Big as a calf, one red eye like a coal in a grate. The old folk back across the water called him Shuck, or Barghest, and said if you saw him you'd be dead within the year.
+
+He's taken three sheep and a tinker's mule, and the tinker's not been himself since. Put him down and bring me his collar for proof. Don't look him in the eye.
+
+[progress]
+The greenway along the South Fork. Follow the howling.
+
+[complete]
+That's his collar, right enough. Rust and dog-stink. Here's your bounty. And the eye; it fell out when you killed him, the tinker says. Wear it if you dare. It only glows when someone's about to die.

@@ -1,0 +1,13 @@
+# quest id: shadow_over_linn_cove
+# Lines starting with # are notes and are ignored. $N is replaced by the player's name.
+
+[offer]
+The watch at Linn Cove reports more dead walking under Grandfather every night, $N, and more spiders in the laurel than any brother can count. We cannot cut the shadow out at the root yet. We can thin it.
+
+Go to Linn Cove and put down whatever crawls out of the dark. The watch will tell me when the road is clear again.
+
+[progress]
+The watch says the road is not clear yet. Keep at it.
+
+[complete]
+The watch sent word this morning: two nights quiet. That is the first time since the thaw. Well fought, $N.

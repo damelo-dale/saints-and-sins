@@ -1,0 +1,5 @@
+# Hob Slowfoot, Royal Courier  (npc id: hob_slowfoot)
+# What they say when you talk to them. $N is replaced by the player's name.
+
+[greeting]
+Slow and steady, that's the Slowfoot way. Raced a hare once, you know. Won, too. Mind you, the hare had a nap.

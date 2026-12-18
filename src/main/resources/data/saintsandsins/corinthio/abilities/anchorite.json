@@ -1,0 +1,41 @@
+[
+  { "id": "vision_of_light", "name": "Vision of Light", "calling": "anchorite", "level": 1, "icon": "minecraft:glowstone_dust",
+    "cost": 15, "cast": 2.5, "range": 30, "target": "enemy", "school": "holy",
+    "desc": "Show an enemy what you saw in the dark: 6 to 8 holy damage.",
+    "effects": [ { "type": "damage", "min": 6, "max": 8, "coef": 0.8 } ] },
+
+  { "id": "peace_of_the_cell", "name": "Peace of the Cell", "calling": "anchorite", "level": 1, "icon": "minecraft:candle",
+    "cost": 15, "target": "self", "school": "holy",
+    "desc": "Carry the stillness of your cell with you: 5 Spirit and 3 Intellect for 10 minutes.",
+    "effects": [ { "type": "buff", "duration": 600, "stats": { "spirit": 5, "intellect": 3 } } ] },
+
+  { "id": "vigil", "name": "Vigil", "calling": "anchorite", "level": 4, "icon": "minecraft:clock",
+    "cost": 0, "cooldown": 60, "target": "self", "gcd": false,
+    "desc": "A night's watch kept in a heartbeat: restores 25 Mana.",
+    "effects": [ { "type": "gain", "amount": 25 } ] },
+
+  { "id": "lamentation", "name": "Lamentation", "calling": "anchorite", "level": 6, "icon": "minecraft:ghast_tear",
+    "cost": 20, "range": 30, "target": "enemy", "school": "shadow",
+    "desc": "Grief eats the enemy from within: 15 shadow damage over 15 seconds.",
+    "effects": [ { "type": "dot", "per_tick": 3, "ticks": 5, "interval": 3, "coef": 0.12 } ] },
+
+  { "id": "squint_window", "name": "Squint Window", "calling": "anchorite", "level": 8, "icon": "minecraft:glass_pane",
+    "cost": 15, "cooldown": 15, "range": 30, "target": "enemy", "school": "holy",
+    "desc": "Fix an enemy with the stare from the anchorhold window. It is rooted in place for 5 seconds.",
+    "effects": [ { "type": "root", "duration": 5 } ] },
+
+  { "id": "desert_wind", "name": "Desert Wind", "calling": "anchorite", "level": 10, "icon": "minecraft:sand",
+    "cost": 30, "cooldown": 12, "range": 30, "target": "enemy", "school": "holy",
+    "desc": "The hot wind of the Fathers' wilderness: 5 to 7 holy damage to all enemies within 6 yards of your target.",
+    "effects": [ { "type": "damage", "min": 5, "max": 7, "coef": 0.4, "radius": 6, "around": "target" } ] },
+
+  { "id": "all_shall_be_well", "name": "All Shall Be Well", "calling": "anchorite", "level": 12, "icon": "minecraft:golden_apple",
+    "cost": 20, "cooldown": 30, "target": "self", "gcd": false, "school": "holy",
+    "desc": "\"All shall be well, and all manner of thing shall be well.\" Heals you for 8 and absorbs 15 damage for 15 seconds.",
+    "effects": [ { "type": "heal", "self": true, "min": 8, "max": 8, "coef": 0.3 }, { "type": "absorb", "self": true, "amount": 15, "coef": 0.4, "duration": 15 } ] },
+
+  { "id": "ecstasy", "name": "Ecstasy", "calling": "anchorite", "level": 14, "icon": "minecraft:nether_star",
+    "cost": 35, "cast": 3.0, "cooldown": 12, "range": 30, "target": "enemy", "school": "holy",
+    "desc": "Pour out the whole of the vision at once: 11 to 15 holy damage.",
+    "effects": [ { "type": "damage", "min": 11, "max": 15, "coef": 1.0 } ] }
+]
