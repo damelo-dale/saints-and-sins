@@ -176,7 +176,7 @@ public final class Prologue {
             case AQUILLAR -> "Eastwatch. Sister Maud said to find the Warden in the yard.";
             case ASHEN -> "Free Fork, at the bottom of Brushy Fork. Somebody here knows who pulled you out.";
             case MISHI -> d.sin != null ? "The shrine of " + d.sin.displayName + ". Its priests are waiting." : "The Seven Devils.";
-            case SONS_OF_ST_GEORGE -> "Holy Cross Preceptory. General Aelfred is expecting you.";
+            case SONS_OF_ST_GEORGE -> "Holy Cross camp, held by the Sons for the Aquillar crown. General Aelfred is expecting you.";
             case WHEEL -> "Banner Elk, the Elders' city. The hooded man is waiting.";
         }).formatted(Formatting.YELLOW), false);
         QuestService.sync(p);
@@ -203,9 +203,9 @@ public final class Prologue {
     static int[] startOf(Faction f, Sin sin) {
         return switch (f) {
             case AQUILLAR -> new int[]{12151, -5101, 0};
-            case ASHEN -> new int[]{11877, -6905, 0};
+            case ASHEN -> Camps.sited("Free Fork", 11877, -6905, 22);
             case SONS_OF_ST_GEORGE -> new int[]{-1900, -4306, 0};
-            case WHEEL -> new int[]{-10031, 1303, 0};
+            case WHEEL -> Camps.sited("the Wheel's waystation", -10031, 1303, 21);
             case MISHI -> {
                 if (sin == null) yield new int[]{-5500, 2994, 0};
                 yield switch (sin) {
@@ -538,7 +538,8 @@ public final class Prologue {
                 float yaw = (float) Math.toDegrees(Math.atan2(-(r.o.getX() + x - e.getX()), r.o.getZ() + z - e.getZ()));
                 e.setYaw(yaw); e.setHeadYaw(yaw); e.setBodyYaw(yaw); });
         }
-        Run remove(String id) { return then(r -> { Entity e = r.actors.remove(id); if (e != null) { LIVE.remove(e.getUuid()); e.stopRiding(); e.discard(); } }); }
+        Run remove(String id) { return then(r -> r.removeNow(id)); }
+        void removeNow(String id) { Entity e = actors.remove(id); if (e != null) { LIVE.remove(e.getUuid()); e.stopRiding(); e.discard(); } }
         /**
          * Walks an actor to (x, z) over the given ticks, feet on the ground the whole way (up steps, over hills); a
          * dragon, a display or a lying body moves in a straight line instead. arc lifts the middle of the path (a jump).
@@ -556,8 +557,54 @@ public final class Prologue {
             if (e.getVehicle() != null) e = e.getVehicle();   // a rider goes where the horse goes
             final Entity mover = e;
             tweens.removeIf(tw -> tw.e == mover);
+            // solid things on the stage (a scaffold, a tower): a walk on the ground goes round them, never through
+            if (onFoot && arc == 0 && !solids.isEmpty() && !free.contains(id) && Math.abs(y) < 0.6 && e.getY() - o.getY() < 0.6) {
+                double sx = e.getX() - o.getX(), sz = e.getZ() - o.getZ(), pad = e.getWidth() / 2 + 0.15;
+                for (double[] b : solids) {
+                    double x0 = b[0] - pad, x1 = b[1] + pad, z0 = b[2] - pad, z1 = b[3] + pad;
+                    if (x > x0 && x < x1 && z > z0 && z < z1) {   // a mark inside it: stop at its nearest side instead
+                        double dl = x - x0, dr = x1 - x, dn = z - z0, ds = z1 - z, m = Math.min(Math.min(dl, dr), Math.min(dn, ds));
+                        if (m == dl) x = x0; else if (m == dr) x = x1; else if (m == dn) z = z0; else z = z1;
+                    }
+                    if (!crosses(sx, sz, x, z, x0 + 0.05, x1 - 0.05, z0 + 0.05, z1 - 0.05)) continue;
+                    // round the corner that makes the shorter walk, with neither leg cutting through
+                    double[][] corners = {{x0, z0}, {x1, z0}, {x0, z1}, {x1, z1}};
+                    double bestLen = 1e9; double[] via = null;
+                    for (double[] c : corners) {
+                        if (crosses(sx, sz, c[0], c[1], x0 + 0.05, x1 - 0.05, z0 + 0.05, z1 - 0.05) || crosses(c[0], c[1], x, z, x0 + 0.05, x1 - 0.05, z0 + 0.05, z1 - 0.05)) continue;
+                        double len = Math.hypot(c[0] - sx, c[1] - sz) + Math.hypot(x - c[0], z - c[1]);
+                        if (len < bestLen) { bestLen = len; via = c; }
+                    }
+                    if (via == null) via = corners[sx < (x0 + x1) / 2 ? (sz < (z0 + z1) / 2 ? 0 : 2) : (sz < (z0 + z1) / 2 ? 1 : 3)];
+                    double total = Math.max(0.01, Math.hypot(x - sx, z - sz)), pace = ticks / total;   // keep the same walking speed
+                    int t1 = Math.max(2, (int) Math.round(Math.hypot(via[0] - sx, via[1] - sz) * pace)), t2 = Math.max(2, (int) Math.round(Math.hypot(x - via[0], z - via[1]) * pace));
+                    final double fx = x, fz = z;
+                    final double[] v = via;
+                    tweens.add(new Tween(e, e.getPos(), new Vec3d(o.getX() + v[0], o.getY() + y, o.getZ() + v[1]), t, t1, 0, turn, false, (e instanceof CorinthioNpcEntity || e instanceof HorseEntity)));
+                    Scripts.later(this, t1, r -> { if (r.tweens.stream().noneMatch(tw -> tw.e == mover)) r.goNow(id, fx, y, fz, t2, 0, turn, true); });
+                    return;
+                }
+            }
             boolean walk = onFoot && arc == 0 && (e instanceof CorinthioNpcEntity || e instanceof HorseEntity) && e.getPose() != EntityPose.SLEEPING;
             tweens.add(new Tween(e, e.getPos(), new Vec3d(o.getX() + x, o.getY() + y, o.getZ() + z), t, ticks, arc, turn, e instanceof EnderDragonEntity, walk));
+        }
+
+        /** Boxes nobody walks through, as {x0, x1, z0, z1} in stage coordinates, and the actors allowed inside them. */
+        final List<double[]> solids = new ArrayList<>();
+        final Set<String> free = new HashSet<>();
+        Run solid(double x0, double x1, double z0, double z1) { return then(r -> r.solids.add(new double[]{x0, x1, z0, z1})); }
+        Run freeOf(String id) { return then(r -> r.free.add(id)); }
+        /** Whether the segment from (ax,az) to (bx,bz) passes through the open box. */
+        static boolean crosses(double ax, double az, double bx, double bz, double x0, double x1, double z0, double z1) {
+            double t0 = 0, t1 = 1, dx = bx - ax, dz = bz - az;
+            double[] p = {-dx, dx, -dz, dz}, q = {ax - x0, x1 - ax, az - z0, z1 - az};
+            for (int i = 0; i < 4; i++) {
+                if (p[i] == 0) { if (q[i] <= 0) return false; continue; }
+                double s = q[i] / p[i];
+                if (p[i] < 0) { if (s > t1) return false; if (s > t0) t0 = s; }
+                else { if (s < t0) return false; if (s < t1) t1 = s; }
+            }
+            return t0 < t1;
         }
 
         /** Where feet rest at (x, z) near height y (absolute): climbs out of up to `up` blocks of ground, drops down to the next floor. */

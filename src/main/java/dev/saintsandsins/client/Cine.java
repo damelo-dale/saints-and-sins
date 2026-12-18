@@ -167,7 +167,8 @@ public final class Cine {
             // without AI the dragon never follows its server position on the client, so it is eased there here
             double tx = d.getLerpTargetX(), ty = d.getLerpTargetY(), tz = d.getLerpTargetZ();
             d.setPosition(d.getX() + (tx - d.getX()) * 0.5, d.getY() + (ty - d.getY()) * 0.5, d.getZ() + (tz - d.getZ()) * 0.5);
-            d.setYaw(d.getLerpTargetYaw());
+            if (d.isSilent()) { float dy = net.minecraft.util.math.MathHelper.wrapDegrees(d.getLerpTargetYaw() - d.getYaw()); d.setYaw(d.getYaw() + dy * 0.2f); }   // netted: no sudden turns
+            else d.setYaw(d.getLerpTargetYaw());
             if ((CUT.get(d.getId()) & 4) != 0) {   // slain: it lies where it fell, wings spread flat, neck and tail along the ground
                 d.prevWingPosition = d.wingPosition = 0.52f;
                 for (double[] seg : d.segmentCircularBuffer) { seg[0] = d.getYaw(); seg[1] = d.getY(); }

@@ -94,6 +94,12 @@ final class Commands {
                     c.getSource().sendFeedback(() -> net.minecraft.text.Text.literal("See survey.txt"), false);
                     return 1;
                 }))
+                // testing: /corinthio join <faction> [sin] swears you to a faction and sends you to its start
+                .then(literal("join").requires(s -> s.hasPermissionLevel(2))
+                        .then(argument("faction", com.mojang.brigadier.arguments.StringArgumentType.word())
+                                .executes(c -> join(c, null))
+                                .then(argument("sin", com.mojang.brigadier.arguments.StringArgumentType.word())
+                                        .executes(c -> join(c, com.mojang.brigadier.arguments.StringArgumentType.getString(c, "sin"))))))
                 .then(literal("prologue").requires(s -> s.hasPermissionLevel(2))
                         .executes(c -> { Prologue.start(c.getSource().getPlayerOrThrow(), null); return 1; })
                         .then(argument("faction", com.mojang.brigadier.arguments.StringArgumentType.word()).executes(c -> {
@@ -161,6 +167,20 @@ final class Commands {
         if (d.faction == null) { Net.ui(p, "faction", new JsonObject()); return 1; }
         p.sendMessage(Text.literal("You serve ").append(Text.literal(d.faction.displayName).withColor(d.faction.color & 0xFFFFFF))
                 .append(d.sin != null ? Text.literal(" (patron: " + d.sin.displayName + ")") : Text.empty()), false);
+        return 1;
+    }
+
+    private static int join(CommandContext<ServerCommandSource> c, String sinId) throws com.mojang.brigadier.exceptions.CommandSyntaxException {
+        if (!active(c)) return 0;
+        Faction f = Faction.byId(com.mojang.brigadier.arguments.StringArgumentType.getString(c, "faction"));
+        if (f == null) { c.getSource().sendError(Text.literal("Factions: sons_of_st_george, ashen, mishi, aquillar, wheel")); return 0; }
+        Sin sin = sinId == null ? null : Sin.byId(sinId);
+        if (sinId != null && sin == null) { c.getSource().sendError(Text.literal("Sins: pride, greed, wrath, gluttony, envy, sloth, lust")); return 0; }
+        ServerPlayerEntity p = c.getSource().getPlayerOrThrow();
+        PlayerData d = QuestService.data(p);
+        d.faction = null;   // pickFaction only swears an unsworn character
+        QuestService.pickFaction(p, d, f.id, sin != null ? sin.name().toLowerCase(java.util.Locale.ROOT) : "later");
+        Prologue.finish(p, f, false);
         return 1;
     }
 

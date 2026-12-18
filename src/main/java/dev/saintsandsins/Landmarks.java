@@ -20,7 +20,7 @@ public final class Landmarks {
 
     /** The Stone with the sword in it, on the summit of Howard's Knob above Boone. */
     public static final double STONE_LAT = 36.2275, STONE_LON = -81.6930;
-    private static final int VERSION = 4;
+    private static final int VERSION = 8;
 
     /** Block x and z for a latitude and longitude, in the same projection the terrain was built with. */
     public static double[] toBlock(double lat, double lon) {
@@ -62,6 +62,8 @@ public final class Landmarks {
         if (st.landmarks >= VERSION) return;
         ServerWorld w = s.getOverworld();
         buildStone(w);
+        SonsCamp.build(w);
+        Camps.buildAll(w);
         spawnWildNpcs(w);
         st.landmarks = VERSION;
         st.markDirty();

@@ -798,9 +798,11 @@ final class Scripts {
 
     // ================================================================== Sons of St. George: the dragon at Thornwatch
 
+    /** The top of the netted wyrm's head as it lies (stage height), where the Lord Marshal lands. */
+    static final double HEAD_TOP = 2.4;
     static final String WHEEL_SOLDIER = L("roman", 2, 1, 0, 1, 0, 1, 6, 3, 0, 1), SON = L("saxon", 1, 1, 3, 1, 4, 2, 9, 2, 0, 4);
     /** The five battle leaders of the Sons, on diamond-barded horses (the rest ride iron, the Lord Marshal gold). */
-    static final java.util.Set<String> LEADERS = java.util.Set.of("s2", "s5", "s9", "r3", "r11");
+    static final java.util.Set<String> LEADERS = java.util.Set.of("s2", "s5", "s9", "r3", "r8");
     /** Wheel soldiers still standing when the Sons arrive (w1 and w3 burn). */
     static final int[] ALIVE = {0, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13};
     /** Where the five rings stand: centre of ring g. */
@@ -808,9 +810,10 @@ final class Scripts {
 
     static void sons(Run r) {
         r.fade(1, 0).stage(0, 0).build(Scripts::scaffold).mood(10600, 0.88f, 0x162A3A50, 0.4f, 0);
-        // the condemned: two already kneel on the gallows platform; you are marched up the road between two gaolers
+        // nobody walks through the scaffold (with its steps) or the tower; only you, crawling, get under the boards
+        r.solid(-4, 5, -3, 6).solid(14, 20, -6, 0).freeOf("you");
+        // the condemned: one man already kneels on the platform; you are marched up the road between two gaolers
         r.actor("prisoner", "Condemned man", L("saxon", 1, 3, 3, 1, 5, 2, 0, 1, 0, 0), -2.5, 2, 1.5, 180).pose("prisoner", EntityPose.CROUCHING);
-        r.actor("prisoner2", "Condemned woman", L("briton", 2, 2, 2, 3, 3, 0, 1, 1, 1, 0), 3.0, 2, 1.5, 180).pose("prisoner2", EntityPose.CROUCHING);
         r.actor("headsman", "Hangman", L("nephilim", 1, 1, 0, 6, 0, 0, 3, 3, 0, 0), 0.5, 2, -1.5, 0)
                 .gear("headsman", ModContent.HEADSMAN_AXE, null, null, null, Items.LEATHER_LEGGINGS, Items.LEATHER_BOOTS, 0x202020).scale("headsman", 1.1);
         r.actor("magistrate", "Wheel magistrate", L("greek", 0, 1, 5, 6, 0, 0, 6, 3, 0, 1), 3.5, 2, -2.5, 45);
@@ -829,19 +832,40 @@ final class Scripts {
         r.pov(0.5, 5, 0, 0).fade(0, 60);
         r.move("you", 0.5, 0, 7.5, 110).move("g0", -0.5, 0, 8.7, 110).move("g1", 1.5, 0, 8.7, 110);
         r.waitT(60);
-        r.say("Wheel magistrate", "Hear the judgement of the High Draconic Elders. These three ate of the Elders' herb-right and walked unbidden on the sacred hill.");
+        r.say("Wheel magistrate", "Hear the judgement of the High Draconic Elders. This man ate of the Elders' herb-right and walked unbidden on the sacred hill.");
         r.waitT(10);
-        // up onto the platform and under the rope; the gaolers stand at the top of the steps
-        r.move("you", 0.5, 2, 0.5, 50).move("g0", -0.5, 2, 2.6, 50).move("g1", 1.5, 2, 2.6, 50);
-        r.pov(0.5, 5, -3, 50).waitT(52);
-        r.face("you", 0).face("g0", 180).face("g1", 180);
-        r.say("Wheel magistrate", "The Wheel turns. Let it turn on them. This one first.");
-        // the hangman comes up behind you with the noose
-        r.hold("headsman", Items.LEAD).move("headsman", 0.5, 2, -0.4, 30);
-        r.cam(0.5, 3.5, 3.2, 0.5, 3.4, 0.4, 0).waitT(32).face("headsman", 0);
+        // up onto the platform: you are held at the side, under the second rope, to watch
+        r.move("you", 1.5, 2, 1.6, 50).move("g0", 2.9, 2, 2.6, 50).move("g1", 2.9, 2, 1.0, 50);
+        r.pov(-0.5, 3, 0.5, 50).waitT(52);
+        r.faceTo("you", -0.5, 0.5).face("g0", 0).face("g1", 0);
+        // the first hanging: the hangman stands the man up under his rope and puts the noose on him
+        r.say("Wheel magistrate", "The Wheel turns. Let it turn on him.");
+        r.pose("prisoner", EntityPose.STANDING).move("prisoner", -0.5, 2, 0.5, 30).hold("headsman", Items.LEAD).move("headsman", -0.5, 2, -0.5, 30).waitT(30);
+        r.face("prisoner", 0).face("headsman", 0);
+        r.cam(-0.5, 3.3, 7.0, -0.5, 3.0, 0.5, 0);   // from the front, between the gallows posts
+        r.use("headsman", true).sound(SoundEvents.ENTITY_LEASH_KNOT_PLACE, -0.5, 3.5, 0.5, 1f, 0.8f).waitT(25);
+        r.use("headsman", false).hold("headsman", null);
+        r.cam(-0.5, 3.0, 6.0, -0.5, 2.8, 0.5, 60).waitT(20);
+        r.say("Wheel magistrate", "Drop him.", 30);
+        // the trap opens and the rope runs down after him
+        r.move("headsman", 0.6, 2, -1.2, 10).waitT(8);
+        r.then(x -> { x.w.setBlockState(x.o.add(-1, 1, 0), Blocks.AIR.getDefaultState()); x.w.setBlockState(x.o.add(-1, 3, 0), Blocks.CHAIN.getDefaultState()); });   // the trap falls open; the rope pays out a length
+        r.sound(SoundEvents.BLOCK_WOODEN_TRAPDOOR_OPEN, -0.5, 1.5, 0.5, 1.6f, 0.7f).sound(SoundEvents.BLOCK_CHAIN_PLACE, -0.5, 2.5, 0.5, 1.4f, 0.6f);
+        r.then(x -> { Entity b = x.actors.get("prisoner"); if (b != null) b.setNoGravity(true); });
+        r.go("prisoner", -0.5, 1.75, 0.5, 4, 0, false, false).shake(0.4f, 8).waitT(6);
+        r.cam(-3.0, 3.6, 6.5, -0.5, 2.0, 0.5, 0);   // the rope taut, his head and shoulders at the boards
+        r.then(x -> { Entity b = x.actors.get("prisoner"); if (b != null) { b.setPitch(35); if (b instanceof net.minecraft.entity.LivingEntity le) le.setHeadYaw(b.getYaw() + 25); } });
+        r.every(4000, x -> { Entity b = x.actors.get("prisoner"); if (b == null) return; float yaw = (float) (Math.sin(x.t * 0.05) * 9); b.setYaw(yaw); b.setBodyYaw(yaw); b.setPitch(35); });
+        // a beat of silence: under the boards his feet turn slowly on the rope; then they come for you
+        r.waitT(30).cam(-0.5, 2.9, 7.0, -0.5, 2.6, 0.5, 0).cam(-0.5, 2.8, 4.6, -0.5, 2.6, 0.5, 60).waitT(50);
+        r.cam(-0.5, 3.3, 7.0, 1.0, 3.0, 0.5, 0);
+        r.say("Wheel magistrate", "And this one. Sedition against the Elders, and invasion of their land. Rope.");
+        r.move("you", 1.5, 2, 0.5, 20).waitT(20).face("you", 0);
+        r.hold("headsman", Items.LEAD).move("headsman", 1.5, 2, -0.4, 30);
+        r.cam(1.5, 3.5, 3.2, 1.5, 3.4, 0.4, 0).waitT(32).face("headsman", 0);
         r.use("headsman", true);
-        r.sound(SoundEvents.ENTITY_LEASH_KNOT_PLACE, 0.5, 3.5, 0.5, 1f, 0.8f);
-        r.cam(0.5, 3.6, 2.0, 0.5, 3.6, 0.3, 90).waitT(40);
+        r.sound(SoundEvents.ENTITY_LEASH_KNOT_PLACE, 1.5, 3.5, 0.5, 1f, 0.8f);
+        r.cam(1.5, 3.6, 2.0, 1.5, 3.6, 0.3, 90).waitT(40);
         // the roar: the hangman freezes with the rope in his hands and looks east
         r.sound(SoundEvents.ENTITY_ENDER_DRAGON_GROWL, 30, 20, -20, 5f, 0.8f).shake(0.5f, 30);
         r.faceTo("magistrate", 40, -30).faceTo("headsman", 40, -30).faceTo("g0", 40, -30).faceTo("g1", 40, -30);
@@ -868,8 +892,8 @@ final class Scripts {
         // while every eye is on the wyrm, you slip the hangman, drop off the side of the platform and crawl under it
         r.hold("headsman", null).use("headsman", false);
         r.then(x -> { routeNow(x, "g0", 0.28, new double[]{-1, 9}, new double[]{-9, 14}); routeNow(x, "g1", 0.28, new double[]{2, 9}, new double[]{10, 14}); });
-        r.move("you", -3.6, 2, 0.5, 12).waitT(12);
-        r.go("you", -5.6, 0, 0.5, 12, 0.9, true, false).waitT(12);
+        r.move("you", 1.5, 2, 2.6, 8).waitT(8).move("you", -3.6, 2, 2.6, 14).waitT(14);   // round the open trap, not over it
+        r.go("you", -5.6, 0, 2.6, 12, 0.9, true, false).waitT(12);
         r.pose("you", EntityPose.SWIMMING).move("you", -2.0, 0, 0.5, 40);
         r.cam(-7.5, 1.4, 3.5, -3.0, 0.3, 0.5, 0).waitT(40);
         r.face("you", 0);
@@ -896,7 +920,7 @@ final class Scripts {
         for (int k = 0; k < 12; k++)
             r.actor("s" + k, "Son of St. George", SON, -11 + k * 2, 0, -70 - (k % 3) * 2, 0)
                     .gear("s" + k, Items.IRON_SWORD, Items.SHIELD, Items.IRON_HELMET, null, null, Items.IRON_BOOTS, -1).mount("s" + k, LEADERS.contains("s" + k) ? "diamond" : "iron");
-        for (int k = 0; k < 15; k++)
+        for (int k = 0; k < 10; k++)
             r.actor("r" + k, "Son of St. George", SON, -14 + (k % 8) * 4, 0, -80 - (k / 8) * 3, 0)
                     .gear("r" + k, Items.IRON_SWORD, Items.SHIELD, Items.IRON_HELMET, null, null, Items.IRON_BOOTS, -1).mount("r" + k, LEADERS.contains("r" + k) ? "diamond" : "iron");
         for (int g = 0; g < 5; g++)
@@ -906,7 +930,7 @@ final class Scripts {
         r.sound(SoundEvents.ENTITY_HORSE_GALLOP, -2, 1, -60, 3f, 1f);
         r.move("horse", -2, 0, -30, 60);
         for (int k = 0; k < 12; k++) r.move("s" + k, -11 + k * 2, 0, -38 - (k % 3) * 2, 70);
-        for (int k = 0; k < 15; k++) r.move("r" + k, -14 + (k % 8) * 4, 0, -50 - (k / 8) * 3, 80);
+        for (int k = 0; k < 10; k++) r.move("r" + k, -14 + (k % 8) * 4, 0, -50 - (k / 8) * 3, 80);
         for (int g = 0; g < 5; g++) r.move("a" + g, -8 + g * 4, 0, -56, 80);
         r.chase("marshal", 5, 24, 1, 11, 520).chaseFocus(0, 1, -8).waitT(60);
         r.sound(SoundEvents.EVENT_RAID_HORN, 10, 4, -30, 4f, 0.8f);
@@ -933,13 +957,12 @@ final class Scripts {
                     .gear("w" + k, j % 3 == 0 ? ModContent.SPEAR : j % 3 == 1 ? Items.IRON_AXE : Items.IRON_SWORD, j % 4 == 0 ? Items.SHIELD : null, Items.CHAINMAIL_HELMET, null, Items.LEATHER_LEGGINGS, Items.LEATHER_BOOTS, 0x2E5A30);
             routeAround(r, "w" + k, 0.34, side * (8 + (n % 6) * 2.2), -9 + (n / 6) * 3.2, 5.5, 4.5);
         }
-        r.pose("prisoner", EntityPose.STANDING);
         r.use("headsman", false).move("headsman", 0.5, 1, -2.5, 10);
         r.waitT(36);
         r.say("Wheel serjeant", "Shields! Lock them! Let them come to us!", 45);
         // the Sons come on at a walk; the reserve splits to go round both ends of the wall, and the Marshal rides out in front of the line
         for (int k = 0; k < 12; k++) r.move("s" + k, -11 + k * 2 + (k % 2) * 0.6, 0, -24 - (k % 3) * 0.8, 50);
-        for (int k = 0; k < 15; k++) { boolean west = k < 8; r.move("r" + k, west ? -22 + (k % 4) * 1.6 : 15 + (k % 4) * 1.6, 0, -30 - (k % 8 / 4) * 2.5, 60); }
+        for (int k = 0; k < 10; k++) { boolean west = k < 5; r.move("r" + k, west ? -22 + (k % 4) * 1.6 : 15 + (k % 4) * 1.6, 0, -30 - (k % 8 / 4) * 2.5, 60); }
         for (int g = 0; g < 5; g++) r.move("a" + g, -8 + g * 4, 0, -36, 50);
         r.move("horse", 0.5, 0, -21.5, 60);
         r.chaseFocus(0, 1, -10).waitT(50);
@@ -961,7 +984,7 @@ final class Scripts {
         r.sound(SoundEvents.EVENT_RAID_HORN, 0, 4, -26, 4f, 1f);
         r.say("Lord Marshal Wystan", "For the Cross and St. George!", 30);
         for (int k = 0; k < 12; k++) r.move("s" + k, -9.6 + (k * 18.0 / 11) + (k % 2) * 0.3, 0, -11.3, 22 + (k % 3) * 2);
-        for (int k = 0; k < 15; k++) { boolean west = k < 8; r.move("r" + k, west ? -14 - (k % 3) * 1.4 : 14 + (k % 3) * 1.4, 0, -14 + (k % 5) * 2, 40); }
+        for (int k = 0; k < 10; k++) { boolean west = k < 5; r.move("r" + k, west ? -14 - (k % 3) * 1.4 : 14 + (k % 3) * 1.4, 0, -14 + (k % 5) * 2, 40); }
         r.move("horse", 0.5, 0, -12.6, 20);   // he leads it, a length ahead of his men
         r.waitT(22);
         r.sound(SoundEvents.ENTITY_PLAYER_ATTACK_KNOCKBACK, -4, 1, -11, 3f, 0.6f).sound(SoundEvents.ITEM_SHIELD_BLOCK, 3, 1, -11, 3f, 0.6f).sound(SoundEvents.ENTITY_IRON_GOLEM_HURT, 0, 1, -11, 2f, 0.5f).shake(0.6f, 14);
@@ -972,7 +995,7 @@ final class Scripts {
         // then it is a press: every man for himself, the line bending, the Sons coming round the ends
         List<String> sons = new ArrayList<>(), wheel = new ArrayList<>();
         for (int k = 0; k < 12; k++) sons.add("s" + k);
-        for (int k = 0; k < 15; k++) sons.add("r" + k);
+        for (int k = 0; k < 10; k++) sons.add("r" + k);
         for (int i = 0; i < ALIVE.length; i++) wheel.add("w" + ALIVE[i]);
         for (int k = 14; k < 45; k++) wheel.add("w" + k);
         wheel.add("g0"); wheel.add("g1");   // the gaolers who fled the wyrm come back to fight
@@ -996,33 +1019,37 @@ final class Scripts {
         r.waitT(56);
         r.kill("magistrate", "s0").then(x -> melee.busy.remove("s0"));
         r.waitT(70);
-        // the Wheel breaks: the last of them throw down their shields and run, and the Sons ride them down
-        r.then(x -> melee.routed = true);
-        r.say("Wheel serjeant", "Back! Back to the tower!", 35);
-        r.waitT(110);
-        r.then(melee::finish).then(x -> { for (String id : new String[]{"s3", "s8"}) if (melee.alive(x, id)) x.killNow(id, null); }).waitT(20);
+        // the Wheel breaks: the serjeant calls the retreat and every man still standing runs for the woods, east and west
+        r.then(x -> { melee.flee = new double[][]{{-70, 16}, {70, 24}}; melee.routed = true; });
+        r.say("Wheel serjeant", "RETREAT!", 30);
+        r.waitT(90);
+        r.then(x -> { melee.on = false; for (String id : new String[]{"s3", "s8"}) if (melee.alive(x, id)) x.killNow(id, null); });
+        // the Sons let them go; the last of the Wheel disappear into the trees
+        r.then(x -> { for (String id : wheel) if (melee.alive(x, id)) { Vec3d p = x.pos(id); double side = p.x < 0 ? -1 : 1; x.goNow(id, side * 80, 0, p.z + 8, 140, 0, true, true); } });
+        at(r, 140, x -> { for (String id : wheel) if (melee.alive(x, id)) x.removeNow(id); });
         r.use("marshal", false);
         // the field is theirs
         r.chase("marshal", 13, 18, 4, 8, 80).chaseFocus(0, 1, 22);
         r.mood(11200, 0.95f, 0x1C1C2838, 0.55f, 200);
-        r.say("Lord Marshal Wystan", "The wyrm will come round again! Archers! The net!", 70);
-        // no horse will stand under a wyrm: they get down, and the grooms lead the horses back up the road
+        r.waitT(40);
+        // the riders get down, and the grooms lead the horses over to stand by the tower
         List<String> riders = new ArrayList<>();
         for (int k = 0; k < 3; k++) riders.add("h" + k);
         for (int k = 0; k < 12; k++) riders.add("s" + k);
-        for (int k = 0; k < 15; k++) riders.add("r" + k);
+        for (int k = 0; k < 10; k++) riders.add("r" + k);
         for (int g = 0; g < 5; g++) riders.add("a" + g);
-        r.dismountAll(riders, 0, -22).waitT(12);
+        r.dismountAll(riders, 28, 4).waitT(40);
+        r.say("Lord Marshal Wystan", "The wyrm will come round again! Archers! The net!", 70);
         // the rings: every Son runs south into the field and forms round a kneeling archer
         List<String> ringMen = new ArrayList<>();
         for (int k : new int[]{0, 1, 2, 4, 5, 6, 7, 9, 10, 11}) ringMen.add("s" + k);
-        for (int k = 0; k < 15; k++) ringMen.add("r" + k);
+        for (int k = 0; k < 10; k++) ringMen.add("r" + k);
         for (int g = 0; g < 5; g++) {
             double[] c = ringCentre(g);
             routeAround(r, "a" + g, 0.34, c[0], c[1], 5.5, 4.5);
-            for (int m = 0; m < 5; m++) {
-                double ma = m * Math.PI * 2 / 5;
-                routeAround(r, ringMen.get(g * 5 + m), 0.34, c[0] + Math.sin(ma) * 2, c[1] + Math.cos(ma) * 2, 5.5, 4.5);
+            for (int m = 0; m < 4; m++) {
+                double ma = m * Math.PI * 2 / 4;
+                routeAround(r, ringMen.get(g * 4 + m), 0.34, c[0] + Math.sin(ma) * 2, c[1] + Math.cos(ma) * 2, 5.5, 4.5);
             }
         }
         r.move("horse", -6, 0, 6, 80);
@@ -1031,13 +1058,12 @@ final class Scripts {
         double[] cA = ringCentre(0);
         r.cam(cA[0] + 3.6, 0.8, cA[1] - 3.2, cA[0], 0.9, cA[1], 0).waitT(90);
         for (int g = 0; g < 5; g++) { double[] c = ringCentre(g); r.faceTo("a" + g, c[0] * 2, c[1]).pose("a" + g, EntityPose.CROUCHING); }
-        for (int g = 0; g < 5; g++) for (int m = 0; m < 5; m++) { double[] c = ringCentre(g); double ma = m * Math.PI * 2 / 5; r.faceTo(ringMen.get(g * 5 + m), c[0] + Math.sin(ma) * 9, c[1] + Math.cos(ma) * 9); }
+        for (int g = 0; g < 5; g++) for (int m = 0; m < 4; m++) { double[] c = ringCentre(g); double ma = m * Math.PI * 2 / 4; r.faceTo(ringMen.get(g * 4 + m), c[0] + Math.sin(ma) * 9, c[1] + Math.cos(ma) * 9); }
         // the archers pray hard, heads bobbing over their bows
         r.every(120, x -> { for (int g = 0; g < 5; g++) { Entity a = x.actors.get("a" + g); if (a != null) { a.setPitch(25 + (float) (Math.sin(x.t * 0.45 + g) * 22)); a.setHeadYaw(a.getYaw()); } } });
         r.cam(cA[0] + 2.2, 0.9, cA[1] - 2.0, cA[0], 0.7, cA[1], 0);
         r.cam(cA[0] + 2.0, 0.9, cA[1] - 2.3, cA[0], 0.7, cA[1], 90);   // a slow creep in
         r.say("Archer", "Lord of hosts, who taught my hands to war: steady them now. Let not one arrow fly astray.", 90);
-        r.pose("prisoner2", EntityPose.STANDING);
         // the wyrm comes back from the west
         r.dragon("dragon2", -130, 30, 26, 90);
         // cut: wide and low from the south, the whole field, the rings and the sky the wyrm comes back through
@@ -1074,9 +1100,8 @@ final class Scripts {
         // cut back to the Marshal: he gets down to finish it on foot
         r.chase("marshal", 9, 10, 3, 3, 1).chaseFocus(0, 2, 24);
         r.dismount("marshal", -5, 0, 8);
-        r.move("horse", 30, 0, -10, 120);
+        r.move("horse", 24, 0, 10, 120);   // his horse goes to stand with the others by the tower
         r.chaseFocus(0, 2, 24).waitT(60);
-        r.remove("horse");
         r.chase("marshal", 10, 7, 3, 2, 90).chaseFocusOn("dragon2");
         // the rings close round the wyrm, swords out
         r.then(x -> {
@@ -1085,8 +1110,8 @@ final class Scripts {
             for (int g = 0; g < 5; g++) all.add("a" + g);
             for (String id : all) {
                 double ang = (n++) * Math.PI * 2 / all.size() + 0.3;
-                double tx = Math.sin(ang) * 10.5, tz = 24 + Math.cos(ang) * 10.5;
-                if (tz < 18 && Math.abs(tx) < 4) tx += tx < 0 ? -4 : 4;   // leave the wyrm's head clear
+                double tx = Math.sin(ang) * 22, tz = 24 + Math.cos(ang) * 22;   // ten blocks back from the net's edge
+                if (tz < 12 && Math.abs(tx) < 7) tx += tx < 0 ? -7 : 7;   // leave the Marshal's lane to the head clear
                 routeNow(x, id, 0.12, new double[]{tx, tz});
             }
         });
@@ -1095,7 +1120,7 @@ final class Scripts {
         r.every(1600, x -> {
             var d = x.actors.get("dragon2");
             if (d == null || wyrmDead[0]) return;   // dead: no more thrashing or growls
-            if (x.t % 6 == 0) { float y = 0 + (float) (Math.sin(x.t * 0.7) * 6); d.setYaw(y); d.setBodyYaw(y); }
+            { float y = (float) (Math.sin(x.t * 0.06) * 4); d.setYaw(y); d.setBodyYaw(y); }   // a slow strain against the chain, side to side
             if (x.t % 70 == 0) x.snd(SoundEvents.ENTITY_ENDER_DRAGON_GROWL, 0, 2, 19, 2f, 1.4f);
         });
         r.waitT(70);
@@ -1104,44 +1129,58 @@ final class Scripts {
         r.say("", "(Pinned under the chain, the wyrm can't lift its head more than a few inches.)", 70);
         // the tower shield, set down before the jaws
         r.hold("marshal", ModContent.TOWER_SHIELD);
-        r.chaseFocus(0.5, 1.5, 14);
-        r.move("marshal", 0.5, 0, 14.6, 70).waitT(70).face("marshal", 0);
+        r.chaseFocus(0.5, 1.5, 7.2);
+        r.move("marshal", 0.5, 0, 6.5, 70).waitT(70).face("marshal", 0);
         r.hold("marshal", null);
-        prop(r, "shield", ModContent.TOWER_SHIELD, 0.5, 1.5, 16.0, yawQ(0), 2.6f, false);
-        r.sound(SoundEvents.ITEM_ARMOR_EQUIP_IRON.value(), 0.5, 1, 16, 2f, 0.6f);
+        prop(r, "shield", ModContent.TOWER_SHIELD, 0.5, 1.5, 7.2, yawQ(0), 2.6f, false);
+        r.sound(SoundEvents.ITEM_ARMOR_EQUIP_IRON.value(), 0.5, 1, 7.2, 2f, 0.6f);
         r.pose("marshal", EntityPose.CROUCHING);
-        r.chaseFocus(0.5, 1.6, 16);
+        r.chaseFocus(0.5, 1.6, 7.2);
         r.say("Lord Marshal Wystan", "Lord, you were a shield to David and a wall to Daniel. Be one now to your servant.", 80);
         // the wyrm breathes on the shield; it heats red, then white
-        r.sound(SoundEvents.ENTITY_ENDER_DRAGON_SHOOT, 0, 2, 20, 4f, 0.6f);
+        r.sound(SoundEvents.ENTITY_ENDER_DRAGON_SHOOT, 0.5, 2, 17.5, 4f, 0.6f);
         r.every(170, x -> {
-            for (int k = 0; k < 5; k++) { double f = x.rng.nextDouble(); x.fx(ParticleTypes.FLAME, 0.5, 1.3 + x.rng.nextDouble() * 0.8, 19.0 - f * 2.8, 2, 0.3, 0.3, 0.1, 0.02); }
-            x.fx(ParticleTypes.DRAGON_BREATH, 0.5, 1.5, 17.0, 5, 0.6, 0.7, 0.2, 0.02);
-            if (x.t % 3 == 0) { x.fx(ParticleTypes.LAVA, 0.5, 1.8, 15.8, 1, 0.6, 0.7, 0.05, 0); x.fx(ParticleTypes.LARGE_SMOKE, 0.5, 3.6, 15.8, 1, 0.6, 0.2, 0.1, 0.02); }
-            if (x.t % 20 == 0) x.snd(SoundEvents.BLOCK_FIRE_AMBIENT, 0.5, 1.5, 16, 3f, 0.6f);
+            for (int k = 0; k < 5; k++) { double f = x.rng.nextDouble(); x.fx(ParticleTypes.FLAME, 0.5, 1.3 + x.rng.nextDouble() * 0.8, 17.4 - f * 9.8, 2, 0.3, 0.3, 0.1, 0.02); }
+            x.fx(ParticleTypes.DRAGON_BREATH, 0.5, 1.5, 9.0, 5, 0.6, 0.7, 0.2, 0.02);
+            if (x.t % 3 == 0) { x.fx(ParticleTypes.LAVA, 0.5, 1.8, 7.4, 1, 0.6, 0.7, 0.05, 0); x.fx(ParticleTypes.LARGE_SMOKE, 0.5, 3.6, 7.4, 1, 0.6, 0.2, 0.1, 0.02); }
+            if (x.t % 20 == 0) x.snd(SoundEvents.BLOCK_FIRE_AMBIENT, 0.5, 1.5, 7.2, 3f, 0.6f);
         });
-        r.chaseFocus(0.5, 1.6, 17).waitT(45);
-        r.reitem("shield", ModContent.TOWER_SHIELD_HOT, true).sound(SoundEvents.BLOCK_LAVA_POP, 0.5, 1.5, 16, 2f, 0.8f).waitT(55);
-        r.reitem("shield", ModContent.TOWER_SHIELD_WHITE_HOT, true).sound(SoundEvents.BLOCK_LAVA_POP, 0.5, 1.5, 16, 2f, 1.2f);
-        r.chaseFocus(0.5, 1.6, 16).waitT(50);
-        // the leap: spear in hand, a run, over the shield and down onto the wyrm's head, spear first
+        r.chaseFocus(0.5, 1.6, 9.5).waitT(45);
+        r.reitem("shield", ModContent.TOWER_SHIELD_HOT, true).sound(SoundEvents.BLOCK_LAVA_POP, 0.5, 1.5, 7.2, 2f, 0.8f).waitT(55);
+        r.reitem("shield", ModContent.TOWER_SHIELD_WHITE_HOT, true).sound(SoundEvents.BLOCK_LAVA_POP, 0.5, 1.5, 7.2, 2f, 1.2f);
+        r.chaseFocus(0.5, 1.6, 12).waitT(50);
+        // the leap: spear in hand, over the shield, a run in under the chain, and up onto the wyrm's head
         r.pose("marshal", EntityPose.STANDING).hold("marshal", ModContent.SPEAR);
-        r.go("marshal", 0.5, 0, 9.0, 34, 0, false, true).waitT(36);
-        r.chaseFocus(0.5, 2.4, 16);
-        r.move("marshal", 0.5, 0, 14.2, 14).waitT(14);
+        // where the head really lies: the wyrm's own head part, read as it lies in the chain
+        double[] hd = {0.5, HEAD_TOP, 17.4};
+        r.then(x -> {
+            if (x.actors.get("dragon2") instanceof net.minecraft.entity.boss.dragon.EnderDragonEntity d) {
+                // the head lies six and a half blocks out along its facing, as the game places it; its top is a block and a half up (drawn half again as big)
+                double yr = Math.toRadians(d.getYaw());
+                hd[0] = d.getX() - x.o.getX() + Math.sin(yr) * 6.5; hd[1] = d.getY() - x.o.getY() + 1.3; hd[2] = d.getZ() - x.o.getZ() - Math.cos(yr) * 6.5;
+            }
+            SaintsAndSins.LOG.info("Marshal lands on the wyrm's head at {} {} {}", hd[0], hd[1], hd[2]);
+            x.chaseFocus = new Vec3d(hd[0], hd[1], hd[2]); x.chaseFocusId = null;
+        });
+        r.go("marshal", 0.5, 0, 9.4, 14, 1.8, true, false).waitT(14);
+        // a run in to the side of the head, then a jump up onto it
+        r.then(x -> { double dx = hd[0] - 0.5, dz = hd[2] - 9.4, h = Math.max(0.01, Math.hypot(dx, dz)); x.goNow("marshal", hd[0] - dx / h * 2.2, 0, hd[2] - dz / h * 2.2, 22, 0, true, true); }).waitT(22);
         r.use("marshal", true);
-        r.go("marshal", 0.5, 3.8, 21.0, 18, 3.4, true, false).waitT(18);
-        r.use("marshal", false).swing("marshal").sound(SoundEvents.ENTITY_PLAYER_ATTACK_CRIT, 0.5, 3.2, 21.4, 3f, 0.7f).sound(SoundEvents.ENTITY_ENDER_DRAGON_HURT, 0.5, 3, 21.4, 5f, 0.4f)
-                .then(x -> { x.fx(ParticleTypes.CRIT, 0.5, 3.0, 21.6, 40, 0.6, 0.6, 0.6, 0.4); x.fx(dust(0x6A0A0A, 1.6f), 0.5, 2.9, 21.6, 30, 0.4, 0.4, 0.4, 0); x.hurtNow(x.actors.get("dragon2")); })
+        r.then(x -> x.goNow("marshal", hd[0], hd[1], hd[2], 14, 2.4, true, false)).waitT(16);
+        // standing on its head, he drives the spear down into the neck behind it
+        r.use("marshal", false).swing("marshal")
+                .then(x -> { x.snd(SoundEvents.ENTITY_PLAYER_ATTACK_CRIT, hd[0], hd[1], hd[2] + 1.5, 3f, 0.7f); x.snd(SoundEvents.ENTITY_ENDER_DRAGON_HURT, hd[0], hd[1], hd[2] + 1.5, 5f, 0.4f);
+                    x.fx(ParticleTypes.CRIT, hd[0], hd[1] - 0.3, hd[2] + 1.5, 40, 0.6, 0.6, 0.6, 0.4); x.fx(dust(0x6A0A0A, 1.6f), hd[0], hd[1] - 0.4, hd[2] + 1.5, 30, 0.4, 0.4, 0.4, 0); x.hurtNow(x.actors.get("dragon2")); })
                 .shake(1f, 20);
         r.hold("marshal", null);
-        prop(r, "spear", ModContent.SPEAR, 0.6, 3.4, 21.6, new Quaternionf().rotationX((float) Math.toRadians(165)), 1.0f, false);
+        prop(r, "spear", ModContent.SPEAR, 0.6, HEAD_TOP + 0.1, 19.6, new Quaternionf().rotationX((float) Math.toRadians(165)), 1.0f, false);
+        r.then(x -> { Entity s = x.actors.get("spear"); if (s != null) s.refreshPositionAndAngles(x.o.getX() + hd[0] + 0.1, x.o.getY() + hd[1] + 0.1, x.o.getZ() + hd[2] + 1.4, 0, 0); });
         r.sound(SoundEvents.ENTITY_ENDER_DRAGON_DEATH, 0, 3, 22, 1.2f, 1.6f).cut("dragon2", 4).silence("dragon2");
         r.then(x -> wyrmDead[0] = true);
         r.move("dragon2", 0, 0.4, 24, 30, 0, false);   // the body slumps into the chain
         r.then(x -> { x.effects.removeIf(e -> e.tied == null && e.until - x.t > 1000); });
         r.remove("shield");
-        r.chaseFocus(0.5, 3.2, 21.5).waitT(40);
+        r.then(x -> x.chaseFocus = new Vec3d(hd[0], hd[1], hd[2] + 1)).waitT(40);
         // it takes a long while: he draws his sword and hacks the head from the neck, then the left claw
         r.go("marshal", 2.4, 0, 18.2, 14, 1.2, true, false).waitT(16).faceTo("marshal", 0.5, 19).hold("marshal", Items.IRON_SWORD);
         r.chaseFocus(1.0, 1.8, 19);
@@ -1235,7 +1274,7 @@ final class Scripts {
         r.povOn("marshal", 1.6, 30);
         r.say("Lord Marshal Wystan", "Sir Osric! This one rides back to camp with us. See them fed, and see them to General Aelfred.");
         r.say("Sir Osric", "At once, my lord. Up with you, friend. You'll ride behind me.", 60);
-        r.fade(1, 40).waitT(45).card("Holy Cross Preceptory, the Sons' stronghold in Valle Crucis", 70).waitT(60).then(Run::finish);
+        r.fade(1, 40).waitT(45).card("Holy Cross camp, the Sons' fort in Valle Crucis, on Aquillar land", 70).waitT(60).then(Run::finish);
     }
 
     static void scaffold(Stage s) {
@@ -1250,7 +1289,8 @@ final class Scripts {
         s.fill(-2, 2, 0, -2, 5, 0, B(Blocks.DARK_OAK_LOG));
         s.fill(2, 2, 0, 2, 5, 0, B(Blocks.DARK_OAK_LOG));
         s.fill(-2, 6, 0, 2, 6, 0, Blocks.DARK_OAK_LOG.getDefaultState().with(Properties.AXIS, net.minecraft.util.math.Direction.Axis.X));
-        s.fill(0, 4, 0, 0, 5, 0, B(Blocks.CHAIN));
+        s.fill(-1, 4, 0, -1, 5, 0, B(Blocks.CHAIN));   // two ropes: one for the man before you, one for you
+        s.fill(1, 4, 0, 1, 5, 0, B(Blocks.CHAIN));
         // the Wheel's watchtower to the east, with its banners
         s.fill(14, 0, -6, 19, 14, -1, B(Blocks.STONE_BRICKS));
         s.fill(15, 0, -5, 18, 13, -2, B(Blocks.AIR));
