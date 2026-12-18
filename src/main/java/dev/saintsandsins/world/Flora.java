@@ -285,6 +285,29 @@ final class Flora {
         }
     }
 
+    private static final BlockState GRASS_B = b(Blocks.GRASS_BLOCK), PODZOL_B = b(Blocks.PODZOL), COARSE_B = b(Blocks.COARSE_DIRT), MOSS_B = b(Blocks.MOSS_BLOCK);
+
+    /**
+     * The woods floor at one spot. Under the crowns it is a continuous litter layer that suits the community: needle
+     * duff and moss under spruce and fir and hemlock, oak leaves on the dry slopes, a green herb layer mixed with litter
+     * in the rich hardwoods and coves. In the gaps where sun reaches the ground it is grass. Patches come from smooth
+     * noise so the floor reads as drifts, not single speckled blocks. Bogs, boulderfields and summits keep their ground.
+     */
+    static BlockState floor(C c, int x, int z, boolean shaded, BlockState now) {
+        double n = noise(x, z, 4, 0xF100 + c.ordinal()), m = noise(x, z, 7, 0xD0FF);
+        switch (c) {
+            case BOG, BOULDERFIELD, ROCKY_SUMMIT, GRASSY_BALD, HEATH_BALD -> { return now; }
+            default -> {}
+        }
+        if (!shaded) return m > 0.8 && c != C.ALLUVIAL ? PODZOL_B : GRASS_B;   // a drift of blown leaves at the edge of a gap
+        return switch (c) {
+            case FRASER_FIR, SPRUCE_FIR -> n < 0.45 ? MOSS_B : PODZOL_B;
+            case HEMLOCK, ACIDIC_COVE -> n < 0.3 ? MOSS_B : PODZOL_B;
+            case RED_OAK, MONTANE_OAK, CHESTNUT_OAK, PINE_OAK_HEATH -> n < 0.15 ? COARSE_B : n > 0.85 ? GRASS_B : PODZOL_B;
+            default -> n < 0.5 ? PODZOL_B : GRASS_B;   // northern hardwoods, beech gaps, rich coves, bottomland
+        };
+    }
+
     static boolean tall(BlockState s) { return s.getBlock() instanceof TallPlantBlock; }
 
     static BlockState upper(BlockState s) { return s.with(TallPlantBlock.HALF, DoubleBlockHalf.UPPER); }

@@ -461,6 +461,13 @@ public final class CorinthioWorld {
                     continue;
                 }
                 Flora.C c = comm[(lz >> 2) * 4 + (lx >> 2)];
+                if (top == GRASS || top == PODZOL || top == COARSE || top == MOSS) {
+                    // leaf litter and needle duff where the crowns shade the ground, grass where the sun gets in
+                    boolean shaded = false;
+                    for (int y = gy + 2; y <= gy + 16 && !shaded; y++) shaded = !buf.empty(lx, y, lz);
+                    BlockState floor = Flora.floor(c, x, z, shaded, top);
+                    if (floor != top) { buf.set(lx, gy, lz, floor); top = floor; }
+                }
                 if (c == Flora.C.BOG && h % 100 < 9) {           // open pools in the sphagnum, where no water can run off
                     int n = (lz + 1) * 18 + lx + 1;
                     if (g18[n - 1] >= gy && g18[n + 1] >= gy && g18[n - 18] >= gy && g18[n + 18] >= gy) { buf.set(lx, gy, lz, WATER); continue; }
